@@ -161,10 +161,10 @@ if(focus==='system') return {
 order:['tms-ds','guestweb','ai-butler','aca-ai'],
 pairs:true,
 headline:'Design infrastructure\nfor complex products.',
-tagline:'Luna・UI/UX Designer・Design Infra & AI Workflow',
-heroLine:'I’m Luna, a UI/UX designer with 5 years of experience. I build design infrastructure, from tokens and component specs to AI workflows, that keeps complex hardware–software products consistent and fast to ship.',
-aboutIntro:'UI/UX designer with 5 years of experience in hardware–software AI products, B2B back offices and design systems. I treat the design system as the team’s design infrastructure: design tokens and scenario-based component specs keep multiple product lines consistent, while a Figma plugin I built, Figma MCP and Claude Code connect the live product, Figma and code, so design ships faster and fits how engineers build.',
-career:{'Aiello':'Built the design infrastructure for four hardware–software and SaaS product lines: design tokens, a component library, a Figma plugin that imports live components, and AI-built prototypes'}
+tagline:'Luna・UI/UX Designer・Design Infra & AI Problem Solving',
+heroLine:'I’m Luna, a UI/UX designer with 5 years of experience who solves problems with AI. I build design infrastructure, make small tools that fix workflows, and turn client needs directly into the rules AI agents follow.',
+aboutIntro:'UI/UX designer with 5 years of experience in hardware–software AI products, B2B back offices and design systems. I’m not only a designer but someone who solves problems with AI. I treat the design system as the team’s design infrastructure, keeping multiple product lines consistent with design tokens and scenario-based component specs. When a workflow slows the team down, I build the tool myself: a Figma plugin that imports live components, a crawler that audits the live product, and a Claude Skill that checks what each AI reply was based on in seconds. When a client’s need is unclear, I clarify it and write it straight into the AI agent’s rules, flows and test scenarios.',
+career:{'Aiello':'Built design infrastructure for four hardware–software and SaaS product lines, made AI tools that speed up the team’s workflow, and wrote the rules, flows and test scenarios the AI voice agent follows'}
 };
 // ?focus=prototype: leads with rapid prototyping, research-driven AI work and multi-role tools, for enterprise / internal-product UX roles.
 if(focus==='prototype') return {
