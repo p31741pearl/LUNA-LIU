@@ -156,9 +156,9 @@ heroLine:'I’m Luna, a UI/UX designer with 5 years of experience, designing whe
 // ?focus=automotive: the hardware variant with a motion-focused tagline, for in-vehicle / embedded UI roles.
 return focus==='automotive'?{...hw,tagline:'Luna・UI/UX Designer・Hardware–Software UI & Motion',heroLine:'I’m Luna, a UI/UX designer with 5 years of experience in hardware–software interfaces and motion design.'}:hw;
 }
-// ?focus=system: leads with design-system work (TMS, GuestWeb, merchant back office) for design-system roles.
+// ?focus=system: leads with design-system work (TMS), then AI problem solving (AI voice agent), hardware (smart speaker) and GuestWeb, for design-infra roles.
 if(focus==='system') return {
-order:['tms-ds','guestweb','ai-butler','aca-ai'],
+order:['tms-ds','aca-ai','ai-butler','guestweb'],
 pairs:true,
 headline:'More than a designer.\nA problem solver.',
 tagline:'Luna・UI/UX Designer・Design Infra & AI Problem Solving',
