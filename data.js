@@ -182,11 +182,12 @@ heroLine:'I’m Luna, a UI/UX designer with 5 years of experience, designing con
 aboutIntro:'5 years of UI/UX experience, focused on AI voice and hospitality SaaS products. I specialize in translating engineering constraints and real-world usage into scalable design systems.'
 };
 return {
-order:['aca-ai','guestweb','ai-butler','tms-ds'],
+order:['aca-ai','ai-butler','tms-ds','guestweb'],
 pairs:true,
 headline:'Clarity between\npeople and AI.',
-tagline:'Luna・UI/UX Designer・AI SaaS Products',
-heroLine:'I’m Luna, a UI/UX designer with 5 years of experience, taking projects end to end from research to launch.',
-career:{'Aiello':'Design systems, back offices and AI voice products for hospitality SaaS, taking projects end to end from research to launch'}
+tagline:'Luna・UI/UX Designer・AI Experience Design',
+heroLine:'I’m Luna, a UI/UX designer with 5 years of experience. I design AI people can understand and trust, and use AI to build it faster.',
+aboutIntro:'UI/UX designer with 5 years of experience, focused on AI people can understand and trust. I’ve designed how AI voice agents, smart speakers and knowledge bases act, speak and hand off to people, so everyday users know what the AI is doing. I also bring AI into my own workflow, turning design systems into AI-readable specs and working prototypes, to get from idea to something people can try much faster.',
+career:{'Aiello':'AI voice agents, smart speakers and AI knowledge tools for hospitality SaaS, deciding how the AI acts, speaks and hands off to people, from research to launch'}
 };
 })();
