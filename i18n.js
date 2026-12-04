@@ -12,6 +12,10 @@ window.ZH_TEXT={
 'AI products, multi-role back-office tools and design systems, from user research to working HTML prototypes and launch':'負責 AI 產品、多角色管理後台與設計系統，從使用者研究、可操作的 HTML 原型到上線',
 'Luna・UI/UX Designer・Design Systems & AI Workflow':'Luna・UI/UX 設計師・設計系統 × AI 工作流程',
 'Luna・UI/UX Designer・AI SaaS Products':'Luna・UI/UX 設計師・AI SaaS 產品',
+'Luna・UI/UX Designer・AI Experience Design':'Luna・UI/UX 設計師・AI 體驗設計',
+'I’m Luna, a UI/UX designer with 5 years of experience. I design AI people can understand and trust, and use AI to build it faster.':'我是 Luna，5 年經驗的 UI/UX 設計師。\n我設計人看得懂、信得過的 AI，並用 AI 更快把它做出來。',
+'UI/UX designer with 5 years of experience, focused on AI people can understand and trust. I’ve designed how AI voice agents, smart speakers and knowledge bases act, speak and hand off to people, so everyday users know what the AI is doing. I also bring AI into my own workflow, turning design systems into AI-readable specs and working prototypes, to get from idea to something people can try much faster.':'5 年經驗的 UI/UX 設計師，專注在讓人看得懂、信得過的 AI。我設計過 AI 語音客服、智慧音箱和知識庫，決定 AI 怎麼行動、怎麼說話、什麼時候交還給人，讓一般使用者知道 AI 正在做什麼。我也把 AI 帶進自己的工作流程，把設計系統轉成 AI 看得懂的規格和可操作的原型，更快把想法做成大家能試用的東西。',
+'AI voice agents, smart speakers and AI knowledge tools for hospitality SaaS, deciding how the AI acts, speaks and hands off to people, from research to launch':'負責飯店 SaaS 的 AI 語音客服、智慧音箱與 AI 知識工具，決定 AI 怎麼行動、怎麼說話、什麼時候交還給人，獨立完成從研究到上線的完整專案',
 
 // ---- Header / Footer / Contact ----
 'Work':'作品',
