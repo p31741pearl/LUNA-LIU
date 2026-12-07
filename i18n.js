@@ -8,6 +8,7 @@ window.ZH_TEXT={
 // ?focus=visual variant, plus the beeinventor, twycc, ava-festive and dugu projects
 'Storyboards':'分鏡',
 'Before animating, I drew every scene by hand, with the narration above and the camera and motion notes below.':'動畫開始前，我先手繪每一個畫面，上方寫旁白，下方寫鏡頭和動態的說明。',
+'DasLoop storyboard: it opens with a site manager’s question, walks through each feature, then shows an alert stopping a worker from entering a danger zone.':'DasLoop 分鏡：先拋出工地管理者的疑問，再逐一呈現每項功能，最後用警報阻止工人走進危險區域。',
 'DasTrack storyboard: a near-collision on site, then the warning that prevents it.':'DasTrack 分鏡：先呈現工地差點發生的碰撞，再說明警示怎麼避免它。',
 'DasPower storyboard: data travels from the clamp to the cloud, then becomes charts.':'DasPower 分鏡：數據從電流計傳到雲端，最後變成圖表。',
 'Volunteer social cards that turned a climate march’s demands, data and call to action into one visual series':'志工設計的社群圖卡，把氣候遊行的訴求、數據和號召做成一整個視覺系列',
