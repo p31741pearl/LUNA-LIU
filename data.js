@@ -135,6 +135,31 @@ blocks:[
 {heading:'Final Product',pin:2,type:'text-image',items:[{imgId:'bs-final-1',natural:true},{imgId:'bs-final-2',natural:true},{imgId:'bs-final-3',natural:true},{imgId:'bs-final-4',natural:true},{imgId:'bs-final-5',natural:true}]},
 {heading:'Results',type:'text',items:['The back office was still an MVP, so the impact was internal: leadership adopted my proposal, the Design Guideline went company-wide, and the visual designer used it for marketing.']},
 {heading:'Reflection',type:'text',items:['A redesign wins on its reasoning, not just its screens. Explaining layout through reading order, visual flow and risk is what convinced leadership, and turned one redesign into a company-wide guideline.']}
+]},
+{id:'motion',highlight:'Scripted, storyboarded and animated three product explainers for an IoT startup on my own',projectType:'Motion Graphics · Explainer Video',timeline:'2020 – Now',platform:'Product explainer videos + smart speaker and controller screens',timelineFirst:true,labels:['Motion Graphics','Explainer Video','After Effects'],title:'Motion Graphics',coverHeadline:'Turning technology you can’t see into motion anyone can follow',coverSub:'From IoT product explainers to holiday animations on a smart speaker, I plan each piece around one question: what does the viewer need to understand first?',
+scope:'• Wrote the scripts, drew the storyboards and animated three product explainers on my own\n• Designed holiday animations, table cards and a meditation animation for the AVA smart speaker\n• Animated the NEXUS controller’s boot screen and scripted its LED lighting',collaborators:'Freelance client BeeInventor · Aiello · AVerMedia',
+oneLiner:'From IoT product explainers to holiday animations on a smart speaker, I plan each piece around one question: what does the viewer need to understand first?',
+blocks:[
+{heading:'Overview',type:'text',items:['**What it is:** Three product explainers for the IoT startup BeeInventor, holiday animations, table cards and a meditation animation for the AVA smart speaker, and the boot animation for the NEXUS streaming controller.\n\n**How I work:** I start from what the viewer needs to understand first, then decide the order of scenes, the pacing and where text appears.\n\n**Tools:** After Effects and Illustrator.']},
+{heading:'IoT Product Explainers',type:'text-image',items:[{noImage:true,text:'BeeInventor makes IoT devices for construction sites. In 2022 I made three Japanese-language product videos for them as a freelancer, from script and storyboard to animation, on my own. Each one explains a technology viewers can’t see.'},
+{noImage:true,youtube:'rAAXVSlgHXI',title:'DasLoop smart helmet',text:'Shows how the helmet tracks a worker’s heart rate and body temperature, detects falls and shares their location.'},
+{noImage:true,youtube:'Upv3pciVMkA',title:'DasTrack smart detector',text:'Shows how the detector helps prevent collisions between heavy machinery and workers.'},
+{noImage:true,youtube:'SB7LIXJPll8',title:'DasPower smart ammeter',text:'Shows how a smart ammeter makes a site’s power use visible.'}]},
+{heading:'Smart Speaker Animations',type:'text-image',items:[{noImage:true,text:'For the AVA in-room smart speaker, I designed holiday animations that play when guests say a phrase, such as setting off fireworks or celebrating the Moon Festival. Each one has to tell its story in a few seconds on a small screen. I also designed the table cards beside the speaker, which tell guests what to say.'},{pairIds:['ai-butler-festive-anim','ai-butler-festive-anim-2','ai-butler-festive-anim-3','ai-butler-festive-anim-4'],caption:'Holiday animations and table cards: Moon Festival, fireworks, Songkran and afternoon tea.'},{imgId:'ai-butler-wellness-video',natural:true,caption:'Meditation animation for the AVA smart speaker.'}]},
+{heading:'Boot Animation & Lighting',type:'text-image',items:[{imgId:'nexus-boot',natural:true,title:'Live Streamer NEXUS',text:'For AVerMedia’s streaming controller, I animated the logo for the boot screen and scripted LED effects that flash in sync, timed to the millisecond.'}]},
+{type:'text',items:['**What ties them together:** Whether it’s a helmet, a holiday or a boot screen, the viewer only has a few seconds. I decide what they need to see first, and cut the rest.']}
+]},
+{id:'dugu',highlight:'A bird science video reached 16,000 views in three weeks, on a channel with 45 subscribers',projectType:'Science Communication · Video · AI Workflow',timeline:'2026 – Now',platform:'YouTube',timelineFirst:true,labels:['Science Communication','Video Production','AI Workflow'],title:'Dugu Bird Science Channel',coverHeadline:'Explaining Taiwan’s common birds in two minutes',coverSub:'I run a YouTube channel that turns bird knowledge into two-minute videos. Each video starts from a question viewers already have, then answers it with visuals and captions.',
+scope:'• Planned every video, found the images and recorded the voiceover\n• Built the visuals and animation with Claude\n• Wrote the titles, and learned from the viewer data',collaborators:'Solo project',
+oneLiner:'I run a YouTube channel that turns bird knowledge into two-minute videos. Each video starts from a question viewers already have, then answers it with visuals and captions.',
+blocks:[
+{heading:'Overview',type:'text',items:['**The situation:** Many people walk past birds every day without knowing what they are. I love birds, so I started a channel to change that.\n\n**The key decision:** Start each video from a question viewers already have, such as why a heron stands still for so long, and answer it in about two minutes.\n\n**The result:** With 45 subscribers, one video reached 16,000 views in three weeks. In the last 28 days, 90.9% of views came from YouTube’s browse features, such as the home feed.']},
+{heading:'Impact',type:'cards',items:[{compact:true,noImage:true,stat:'16K',statUnit:'views in three weeks',title:'The most-viewed video'},{compact:true,noImage:true,stat:'90.9%',statUnit:'of views, last 28 days',title:'Recommended by YouTube’s browse features'},{compact:true,noImage:true,stat:'69%',statUnit:'still watching at 0:30',title:'Retention on the nightjar video'}]},
+{heading:'Videos',type:'text-image',items:[{noImage:true,youtube:'mSnUC3H_cKs',title:'Stop calling it a dumb bird! Why does the Malayan night heron stand still?',text:'The most-viewed video: 16,000 views in three weeks.'},
+{noImage:true,youtube:'R7sLeXGbL3w',title:'A penguin by the stream? The police arrived, and it was a night heron',text:'A real news story turned into a quick bird ID lesson.'},
+{noImage:true,youtube:'ZyzM1X98VOI',title:'Pigeon or dove? Check the neck and the wings',text:'Two birds people mix up, told apart by two features.'}]},
+{heading:'Process & the Role of AI',type:'text',items:['Pick a question viewers have → plan the story → find images → record the voiceover → build visuals and animation with Claude → publish and read the viewer data\n\n• **What AI did:** Built the visuals and animation, so I can make videos on my own.\n• **What I decided:** The topic, the question each video answers, the order of the story and the title.\n• **What I owned:** Planning, image research and the voiceover.']},
+{type:'text',items:['**What I’m learning:** The first 30 seconds decide whether people stay. Titles that turn a fact into a question or a surprise get far more clicks than titles that only name the bird.']}
 ]}
 ];
 // Page variant, picked by URL: ?focus=ai leads with the AI voice work; ?focus=hardware leads with
@@ -165,6 +190,17 @@ tagline:'Luna・UI/UX Designer・Design Infra & AI Problem Solving',
 heroLine:'I’m Luna, a UI/UX designer with 5 years of experience. I build design infrastructure, and use AI to make tools and write rules that solve problems.',
 aboutIntro:'UI/UX designer with 5 years of experience in hardware–software AI products, B2B back offices and design systems. I’m not only a designer but someone who solves problems with AI. I treat the design system as the team’s design infrastructure, keeping multiple product lines consistent with design tokens and scenario-based component specs. When a workflow slows the team down, I build the tool myself: a Figma plugin that imports live components, a crawler that audits the live product, and a Claude Skill that checks what each AI reply was based on in seconds. When a client’s need is unclear, I clarify it and write it straight into the AI agent’s rules, flows and test scenarios.',
 career:{'Aiello':'Built design infrastructure for four hardware–software and SaaS product lines, made AI tools that speed up the team’s workflow, and wrote the rules, flows and test scenarios the AI voice agent follows'}
+};
+// ?focus=visual: leads with motion graphics and the bird science channel, for motion / information design roles.
+if(focus==='visual') return {
+order:['motion','dugu','ai-butler','nexus'],
+pairs:true,
+contactLine:'Open to motion graphics and information design roles. Happy to walk through any project in detail.',
+headline:'Making complex\ninformation clear.',
+tagline:'Luna・Designer・Motion Graphics & Information Design',
+heroLine:'I’m Luna, a designer with 5 years of experience. I turn complex information into motion and visuals people understand at a glance.',
+aboutIntro:'Designer with 5 years of experience across motion graphics, product interfaces and science videos. Whatever the format, I start from what the viewer needs to know first, then show it as directly as I can. I animate in After Effects, run a bird science YouTube channel, and use AI to make videos faster.',
+career:{'Aiello':'Sole designer for four product lines, including the AVA smart speaker’s interface, state animations, and holiday and meditation animations'}
 };
 // ?focus=prototype: leads with rapid prototyping, research-driven AI work and multi-role tools, for enterprise / internal-product UX roles.
 if(focus==='prototype') return {
