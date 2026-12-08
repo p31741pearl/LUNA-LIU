@@ -46,7 +46,7 @@
 @keyframes caseModalBlurFadeOut{0%{opacity:1;filter:blur(0)}100%{opacity:0;filter:blur(16px)}}
 @keyframes caseModalBackdropIn{0%{opacity:0}100%{opacity:1}}
 @keyframes caseModalBackdropOut{0%{opacity:1}100%{opacity:0}}
-</style><script src="./image-slot.js?v=20261025c"></script><script src="./data.js?v=20261211e"></script><script src="./i18n.js?v=20261211e"></script></helmet>
+</style><script src="./image-slot.js?v=20261025c"></script><script src="./data.js?v=20261212b"></script><script src="./i18n.js?v=20261212b"></script></helmet>
 <div style="background:var(--surface);font-family:var(--font-sans);min-height:100vh">
 <x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261122a" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
 <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
@@ -61,7 +61,7 @@
 <sc-if value="{{isCase}}" hint-placeholder-val="{{false}}">
 <div style="position:fixed;inset:0;z-index:1100;overscroll-behavior:none;background:rgba(20,20,22,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:{{backdropAnim}}" onClick="{{backToWork}}">
 <div style="position:absolute;top:56px;left:0;right:0;bottom:0;background:{{caseBg}};overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-radius:20px 20px 0 0;animation:{{modalAnim}}" onClick="{{stopPropagation}}">
-<x-import component-from-global-scope="PortfolioCaseStudy" from="./CaseStudy.jsx?v=20261211e" project="{{project}}" onBack="{{backToWork}}" onOpenOther="{{openProject}}" hint-size="100%,800px"></x-import>
+<x-import component-from-global-scope="PortfolioCaseStudy" from="./CaseStudy.jsx?v=20261212a" project="{{project}}" onBack="{{backToWork}}" onOpenOther="{{openProject}}" hint-size="100%,800px"></x-import>
 </div>
 </div>
 </sc-if>
