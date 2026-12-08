@@ -1,6 +1,6 @@
 function Contact(){
 const link={display:'inline-block',fontSize:15,fontWeight:500,padding:'12px 24px',borderRadius:999,textDecoration:'none',lineHeight:1.2};
-return React.createElement('section',{id:'contact-section',style:{position:'relative',zIndex:3,background:'#fff',padding:'48px 24px 112px',textAlign:'center'}},
+return React.createElement('section',{id:'contact-section',style:{position:'relative',zIndex:3,background:'#F5F5F7',padding:'48px 24px 112px',textAlign:'center'}},
 React.createElement('div',{'aria-hidden':true,style:{position:'absolute',left:'50%',top:'46%',width:'min(640px,92vw)',height:280,transform:'translate(-50%,-50%)',pointerEvents:'none',background:'radial-gradient(50% 50% at 50% 50%, rgba(241,110,62,0.38) 0%, rgba(251,196,178,0.28) 45%, rgba(251,196,178,0) 100%)',filter:'blur(28px)'}}),
 React.createElement('div',{style:{position:'relative',maxWidth:560,margin:'0 auto'}},
 React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:28,fontWeight:600,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:'var(--ink-900)',marginBottom:20}},window.t('Contact')),

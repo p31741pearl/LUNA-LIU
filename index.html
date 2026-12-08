@@ -47,16 +47,16 @@
 @keyframes caseModalBackdropIn{0%{opacity:0}100%{opacity:1}}
 @keyframes caseModalBackdropOut{0%{opacity:1}100%{opacity:0}}
 </style><script src="./image-slot.js?v=20261025c"></script><script src="./data.js?v=20261220a"></script><script src="./i18n.js?v=20261219a"></script></helmet>
-<div style="background:var(--surface);font-family:var(--font-sans);min-height:100vh">
-<x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261220f" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
+<div style="background:#F5F5F7;font-family:var(--font-sans);min-height:100vh">
+<x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261220h" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
 <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
 <x-import component-from-global-scope="PortfolioHero" from="./Hero.jsx?v=20261220g" onNav="{{nav}}" hint-size="100%,480px"></x-import>
-<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261025c" onOpen="{{openProject}}" compact="1" hint-size="100%,700px"></x-import>
-<x-import component-from-global-scope="WhatIBring" from="./WhatIBring.jsx?v=20261220c" onOpen="{{openProject}}" hint-size="100%,260px"></x-import>
-<x-import component-from-global-scope="Contact" from="./Contact.jsx?v=20261220b" hint-size="100%,320px"></x-import>
+<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261220i" onOpen="{{openProject}}" compact="1" hint-size="100%,700px"></x-import>
+<x-import component-from-global-scope="WhatIBring" from="./WhatIBring.jsx?v=20261220h" onOpen="{{openProject}}" hint-size="100%,260px"></x-import>
+<x-import component-from-global-scope="Contact" from="./Contact.jsx?v=20261220h" hint-size="100%,320px"></x-import>
 </sc-if>
 <sc-if value="{{isWork}}" hint-placeholder-val="{{false}}">
-<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261025c" onOpen="{{openProject}}" hint-size="100%,700px"></x-import>
+<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261220i" onOpen="{{openProject}}" hint-size="100%,700px"></x-import>
 </sc-if>
 <sc-if value="{{isCase}}" hint-placeholder-val="{{false}}">
 <div style="position:fixed;inset:0;z-index:1100;overscroll-behavior:none;background:rgba(20,20,22,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:{{backdropAnim}}" onClick="{{backToWork}}">
@@ -68,7 +68,7 @@
 <sc-if value="{{isAbout}}" hint-placeholder-val="{{false}}">
 <x-import component-from-global-scope="SiteAbout" from="./About.jsx?v=20261220b" hint-size="100%,500px"></x-import>
 </sc-if>
-<x-import component-from-global-scope="SiteFooter" from="./Footer.jsx?v=20261025c" hint-size="100%,72px"></x-import>
+<x-import component-from-global-scope="SiteFooter" from="./Footer.jsx?v=20261220h" hint-size="100%,72px"></x-import>
 </div>
 
 </x-dc>
@@ -119,7 +119,7 @@ class Component extends DCLogic {
     return {
       screen,
       project,
-      caseBg: project && project.dark ? '#0E0E10' : 'var(--surface)',
+      caseBg: project && project.dark ? '#0E0E10' : '#F5F5F7',
       nav: this.nav,
       stopPropagation: this.stopPropagation,
       openProject: this.openProject,
