@@ -197,6 +197,60 @@ on?React.createElement('video',{src,poster,autoPlay:true,muted:true,loop:true,pl
 :React.createElement('img',{src:poster,alt:label,style:{display:'block',width:'100%',height:'100%',objectFit:'cover'}}));
 }
 
+// ---- Data story: a news-style reading section that breaks out of the two-column case layout ----
+const ST={ink:'#1F1E1B',body:'#33312C',muted:'#77736A',rule:'#1F1E1B',hl:'#C26A00',base:'#D8D3C8',paper:'#FBFAF6',serif:"'Noto Serif TC','Instrument Serif',Georgia,serif"};
+function useInView(){const ref=React.useRef(null);const [on,setOn]=React.useState(false);
+React.useEffect(()=>{const el=ref.current;if(!el)return;if(!('IntersectionObserver' in window)){setOn(true);return;}
+const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){setOn(true);io.disconnect();}},{threshold:0.25});io.observe(el);return ()=>io.disconnect();},[]);return [ref,on];}
+function StoryFrame({c,children,refEl}){
+return React.createElement('figure',{ref:refEl,style:{margin:'40px 0',paddingTop:14,borderTop:'2px solid '+ST.rule}},
+c.title&&React.createElement('figcaption',{style:{fontSize:17,fontWeight:700,color:ST.ink,lineHeight:1.5,marginBottom:20}},window.t(c.title)),
+children,
+c.note&&React.createElement('div',{style:{fontSize:13,lineHeight:1.6,color:ST.muted,marginTop:18}},window.t(c.note)));}
+function StoryFunnel({c}){const [ref,on]=useInView();const max=c.rows[0].value;
+return React.createElement(StoryFrame,{c,refEl:ref},React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:16}},c.rows.map((r,j)=>React.createElement('div',{key:j},
+React.createElement('div',{style:{display:'flex',alignItems:'baseline',gap:10,marginBottom:6}},
+React.createElement('span',{style:{fontSize:28,fontWeight:700,color:j===c.rows.length-1?ST.hl:ST.ink,fontVariantNumeric:'tabular-nums',letterSpacing:'-0.02em'}},r.value.toLocaleString('en-US')),
+React.createElement('span',{style:{fontSize:15,color:ST.body}},window.t(r.label))),
+React.createElement('div',{style:{height:14,background:'#EEEBE4',borderRadius:2}},React.createElement('div',{style:{height:'100%',width:(on?r.value/max*100:0)+'%',background:j===c.rows.length-1?ST.hl:(j===0?'#3A3832':'#8C877C'),borderRadius:2,transition:'width 1s cubic-bezier(.2,.7,.2,1) '+(j*0.15)+'s'}}))))));}
+function StoryBars({c}){const [ref,on]=useInView();const phone=window.__csPhone;const max=c.max||100;
+return React.createElement(StoryFrame,{c,refEl:ref},React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:phone?14:10}},c.rows.map((r,j)=>{const col=r.hl?ST.hl:ST.base;
+const label=React.createElement('span',{style:{width:phone?'auto':170,flexShrink:0,fontSize:15,color:r.hl?ST.ink:ST.body,fontWeight:r.hl?700:400,textAlign:phone?'left':'right'}},window.t(r.label));
+const bar=React.createElement('div',{style:{flex:1,display:'flex',alignItems:'center',gap:10,minWidth:0}},
+React.createElement('div',{style:{height:18,width:(on?r.value/max*100:0)+'%',background:col,borderRadius:2,transition:'width .9s cubic-bezier(.2,.7,.2,1) '+(j*0.05)+'s'}}),
+React.createElement('span',{style:{fontSize:15,fontWeight:700,color:r.hl?ST.hl:ST.ink,fontVariantNumeric:'tabular-nums',whiteSpace:'nowrap',opacity:on?1:0,transition:'opacity .4s ease '+(0.6+j*0.05)+'s'}},r.value+(c.unit||'')));
+return React.createElement('div',{key:j},React.createElement('div',{style:{display:'flex',flexDirection:phone?'column':'row',alignItems:phone?'stretch':'center',gap:phone?4:14}},label,bar),
+r.hl&&r.annot&&React.createElement('div',{style:{marginLeft:phone?0:184,marginTop:6,paddingLeft:10,borderLeft:'2px solid '+ST.hl,fontSize:14,lineHeight:1.6,color:ST.body}},window.t(r.annot)));})));}
+function StoryMultiples({c}){const [ref,on]=useInView();const phone=window.__csPhone;
+return React.createElement(StoryFrame,{c,refEl:ref},React.createElement('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'repeat('+c.cols.length+',minmax(0,1fr))',gap:phone?28:24}},c.cols.map((col,ci)=>React.createElement('div',{key:ci},
+React.createElement('div',{style:{fontSize:16,fontWeight:700,color:ST.ink}},window.t(col.label)),
+React.createElement('div',{style:{fontSize:13,color:ST.muted,marginBottom:12}},window.t(col.sub)),
+React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:9}},c.rows.map((r,ri)=>{const v=r.values[ci];const hl=r.hl===ci;return React.createElement('div',{key:ri},
+React.createElement('div',{style:{display:'flex',justifyContent:'space-between',fontSize:13,color:hl?ST.ink:ST.body,fontWeight:hl?700:400,marginBottom:3}},React.createElement('span',null,window.t(r.label)),React.createElement('span',{style:{fontVariantNumeric:'tabular-nums',color:hl?ST.hl:ST.ink,fontWeight:700}},v+'%')),
+React.createElement('div',{style:{height:8,background:'#EEEBE4',borderRadius:2}},React.createElement('div',{style:{height:'100%',width:(on?v:0)+'%',background:hl?ST.hl:'#A9A398',borderRadius:2,transition:'width .9s cubic-bezier(.2,.7,.2,1) '+(ri*0.04)+'s'}})));}))))));}
+function StoryItem(it,j){
+const P={fontSize:18,lineHeight:1.95,color:ST.body,margin:'0 0 24px',textWrap:'pretty'};
+if(it.h)return React.createElement('h3',{key:j,style:{fontFamily:ST.serif,fontSize:'clamp(23px,2.6vw,28px)',fontWeight:700,lineHeight:1.4,color:ST.ink,margin:'56px 0 18px',letterSpacing:'-0.01em'}},window.t(it.h));
+if(it.p)return React.createElement('p',{key:j,style:P},inl(window.t(it.p)));
+if(it.stat)return React.createElement('div',{key:j,style:{display:'flex',gap:20,alignItems:'baseline',margin:'36px 0',padding:'22px 0',borderTop:'1px solid '+ST.base,borderBottom:'1px solid '+ST.base,flexWrap:window.__csPhone?'wrap':'nowrap'}},
+React.createElement('span',{style:{fontFamily:ST.serif,fontSize:'clamp(48px,6vw,64px)',fontWeight:700,color:ST.hl,lineHeight:1,letterSpacing:'-0.02em',flexShrink:0}},it.stat),
+React.createElement('span',{style:{fontSize:17,lineHeight:1.7,color:ST.body}},window.t(it.text)));
+if(it.chart==='funnel')return React.createElement(StoryFunnel,{key:j,c:it});
+if(it.chart==='bars')return React.createElement(StoryBars,{key:j,c:it});
+if(it.chart==='multiples')return React.createElement(StoryMultiples,{key:j,c:it});
+if(it.img)return React.createElement('figure',{key:j,style:{margin:'32px 0 40px'}},React.createElement('div',{style:{borderRadius:8,overflow:'hidden'}},React.createElement('image-slot',{id:'block-'+it.img,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'})),
+it.caption&&React.createElement('figcaption',{style:{fontSize:14,lineHeight:1.6,color:ST.muted,marginTop:10}},window.t(it.caption)));
+if(it.method)return React.createElement('div',{key:j,style:{marginTop:56,padding:'20px 22px',background:'#F1EEE7',borderRadius:6,fontSize:14,lineHeight:1.8,color:ST.body}},
+React.createElement('div',{style:{fontWeight:700,color:ST.ink,marginBottom:6}},window.t('About the data')),window.t(it.method));
+return null;}
+function StorySection({story,narrow}){
+return React.createElement('section',{style:{background:ST.paper,borderTop:'1px solid #E6E2D8',borderBottom:'1px solid #E6E2D8',padding:narrow?'56px 20px 64px':'88px 48px 96px'}},
+React.createElement('article',{style:{maxWidth:720,margin:'0 auto'}},
+React.createElement('div',{style:{fontSize:13,fontWeight:700,letterSpacing:'0.12em',textTransform:'uppercase',color:ST.hl,marginBottom:16}},window.t(story.kicker)),
+React.createElement('h2',{style:{fontFamily:ST.serif,fontSize:'clamp(30px,4.2vw,46px)',fontWeight:700,lineHeight:1.3,color:ST.ink,margin:'0 0 20px',letterSpacing:'-0.01em',textWrap:'balance'}},window.t(story.headline)),
+React.createElement('p',{style:{fontSize:20,lineHeight:1.75,color:'#55524A',margin:'0 0 24px'}},window.t(story.dek)),
+React.createElement('div',{style:{fontSize:13,lineHeight:1.6,color:ST.muted,paddingBottom:28,marginBottom:36,borderBottom:'1px solid '+ST.base}},window.t(story.source)),
+story.items.map(StoryItem)));}
 function SideItem(label,value){
 if(!value)return null;
 return React.createElement('div',null,
@@ -213,6 +267,20 @@ const [hover,setHover]=React.useState(false);
 return React.createElement('button',{onClick,onMouseEnter:()=>setHover(true),onMouseLeave:()=>setHover(false),style:{fontFamily:'var(--font-sans)',fontSize:12,fontWeight:'var(--fw-medium)',border:'none',borderRadius:'var(--radius-sm)',cursor:'pointer',background:hover?'rgba(255,255,255,0.08)':'transparent',color:hover?'var(--text)':'var(--text-muted)',transition:'all var(--dur-base) var(--ease-expo-out)',...style}},window.t('← Back to all work'));
 }
 
+function KeepReading(project,onOpenOther){
+return React.createElement('div',{style:{marginTop:24,paddingTop:40,borderTop:'1px solid var(--border)'}},
+React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#E3A33B':'#A66A00',marginBottom:20}},window.t('Keep Reading')),
+React.createElement('div',{style:{display:'grid',gridTemplateColumns:window.__csPhone?'minmax(0,1fr)':'repeat(2,minmax(0,1fr))',gap:24}},
+window.SITE_VARIANT.order.filter(id=>id!==project.id).map(id=>(window.PROJECTS_DATA||[]).find(p=>p.id===id)).filter(Boolean).map(p=>React.createElement('div',{key:p.id,onClick:()=>onOpenOther(p),style:{cursor:'pointer',display:'flex',flexDirection:'column',gap:12},onMouseEnter:e=>{e.currentTarget.style.transform='translateY(-4px)';},onMouseLeave:e=>{e.currentTarget.style.transform='translateY(0)';}},
+React.createElement('div',{style:{position:'relative',width:'100%',aspectRatio:'4/3',overflow:'hidden',borderRadius:16,background:window.__csDark?'#18181B':'#F4F4F6',boxShadow:'0 6px 18px -12px color-mix(in srgb, var(--ink-900) 18%, transparent)',pointerEvents:'none'}},
+React.createElement('image-slot',{id:'cover-'+p.id+(p.id==='aca-ai'?'-v3':''),shape:'rect',placeholder:'Add a lifestyle photo for '+p.title})
+),
+React.createElement('div',{style:{display:'flex',flexWrap:'wrap',gap:6}},(p.labels||[]).map(l=>React.createElement('div',{key:l,style:{fontSize:12,fontWeight:500,color:'var(--ink-700,#3a3935)',background:'color-mix(in srgb, var(--ink-900) 6%, transparent)',padding:'5px 10px',borderRadius:8,whiteSpace:'nowrap'}},l))),
+React.createElement('div',{style:{fontSize:17,fontWeight:600,letterSpacing:'-0.01em',color:'var(--ink-900)',lineHeight:1.4}},p.title)
+))
+)
+);
+}
 function CaseStudy({project,onBack,hideCover,onOpenOther}){
 const rootRef=React.useRef(null);
 React.useEffect(()=>{let el=rootRef.current&&rootRef.current.parentElement;while(el&&el!==document.body){const oy=getComputedStyle(el).overflowY;if(oy==='auto'||oy==='scroll'){el.scrollTop=0;break;}el=el.parentElement;}},[project&&project.id]);
@@ -242,20 +310,11 @@ project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3v
 project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginTop:-28,marginBottom:40,maxWidth:760}},project.coverSub),
 // Results and the finished product come first, so the page opens on outcomes and visuals before the story.
 project.blocks.map((b,i)=>[b,i]).sort((x,y)=>((x[0].pin||9)-(y[0].pin||9))||(x[1]-y[1])).map(([b,i])=>CaseBlock(b,i,project.id)),
-onOpenOther&&React.createElement('div',{style:{marginTop:24,paddingTop:40,borderTop:'1px solid var(--border)'}},
-React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#E3A33B':'#A66A00',marginBottom:20}},window.t('Keep Reading')),
-React.createElement('div',{style:{display:'grid',gridTemplateColumns:window.__csPhone?'minmax(0,1fr)':'repeat(2,minmax(0,1fr))',gap:24}},
-window.SITE_VARIANT.order.filter(id=>id!==project.id).map(id=>(window.PROJECTS_DATA||[]).find(p=>p.id===id)).filter(Boolean).map(p=>React.createElement('div',{key:p.id,onClick:()=>onOpenOther(p),style:{cursor:'pointer',display:'flex',flexDirection:'column',gap:12},onMouseEnter:e=>{e.currentTarget.style.transform='translateY(-4px)';},onMouseLeave:e=>{e.currentTarget.style.transform='translateY(0)';}},
-React.createElement('div',{style:{position:'relative',width:'100%',aspectRatio:'4/3',overflow:'hidden',borderRadius:16,background:window.__csDark?'#18181B':'#F4F4F6',boxShadow:'0 6px 18px -12px color-mix(in srgb, var(--ink-900) 18%, transparent)',pointerEvents:'none'}},
-React.createElement('image-slot',{id:'cover-'+p.id+(p.id==='aca-ai'?'-v3':''),shape:'rect',placeholder:'Add a lifestyle photo for '+p.title})
+!project.story&&KeepReading(project,onOpenOther)
+)
 ),
-React.createElement('div',{style:{display:'flex',flexWrap:'wrap',gap:6}},(p.labels||[]).map(l=>React.createElement('div',{key:l,style:{fontSize:12,fontWeight:500,color:'var(--ink-700,#3a3935)',background:'color-mix(in srgb, var(--ink-900) 6%, transparent)',padding:'5px 10px',borderRadius:8,whiteSpace:'nowrap'}},l))),
-React.createElement('div',{style:{fontSize:17,fontWeight:600,letterSpacing:'-0.01em',color:'var(--ink-900)',lineHeight:1.4}},p.title)
-))
-)
-)
-)
-)
+project.story&&React.createElement(StorySection,{story:project.story,narrow}),
+project.story&&onOpenOther&&React.createElement('div',{style:{padding:narrow?'40px 20px 72px':'56px 48px 96px',maxWidth:1120,margin:'0 auto'}},KeepReading(project,onOpenOther))
 );
 }
 window.PortfolioCaseStudy=CaseStudy;
