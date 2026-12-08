@@ -8,7 +8,7 @@ React.useEffect(()=>{const f=()=>{setNarrow(window.innerWidth<640);setTiny(windo
 return React.createElement(React.Fragment,null,
 React.createElement('header',{style:{position:'fixed',top:0,left:0,right:0,zIndex:1000,display:'flex',alignItems:'center',justifyContent:'space-between',padding:tiny?'20px 16px':narrow?'20px 20px':'20px 48px',gap:16,background:solid?'#FFFFFF':'rgba(255,255,255,0)',transition:'background-color 0.3s ease'}},
 React.createElement('div',{'data-site-logo':'',style:{position:'relative',isolation:'isolate',fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:13,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',whiteSpace:'nowrap',flexShrink:0,cursor:'pointer'},onClick:()=>onNav('Home')},
-React.createElement('span',{'data-site-moon':'','aria-hidden':true,style:{position:'absolute',left:-6,top:'50%',width:24,height:24,transform:'translateY(-50%)',borderRadius:'50%',background:'#F0642D',opacity:0,zIndex:-1,pointerEvents:'none',transition:'opacity 0.15s linear'}}),
+React.createElement('span',{'data-site-moon':'','aria-hidden':true,style:{position:'absolute',left:-6,top:'50%',width:24,height:24,transform:'translateY(-50%)',borderRadius:'50%',background:'#F8B39B',opacity:0,zIndex:-1,pointerEvents:'none',transition:'opacity 0.15s linear'}}),
 'Luna Liu'),
 React.createElement('nav',{style:{display:'flex',alignItems:'center',gap:tiny?10:narrow?14:32,flexShrink:0}},
 links.map(l=>React.createElement('span',{key:l,onClick:()=>onNav(l),style:{fontSize:14,fontWeight:500,whiteSpace:'nowrap',cursor:'pointer',color:active===l?'var(--text)':'var(--text-muted)',transition:'color var(--dur-fast) var(--ease-expo-out)'}},window.t(l))),
