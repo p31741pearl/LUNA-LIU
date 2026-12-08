@@ -6,10 +6,10 @@ window.SITE_LANG=new URLSearchParams(window.location.search).get('lang')==='zh'?
 window.ZH_TEXT={
 // ---- Site variant (data.js) ----
 // ?focus=visual variant, plus the beeinventor, twycc, ava-festive and dugu projects
+'Human staff understand the context of a call, so they rarely need to repeat everything, and repeating it would sound tedious. An AI is different. It lacks a person’s all-round judgment, and its actions are black and white: once a booking is sent, it is sent. So when confirming, checking and submitting details, the AI has to be especially careful and read every booking back to the guest.':'真人客服聽得懂上下文，所以不太需要每次都覆述，一直重複反而讓人覺得囉嗦。AI 不一樣：它少了真人全方位的判斷力，而且一旦做決定就是非黑即白，訂位送出就是送出了。所以在確認、檢查、送出資料這幾步，AI 要特別小心，每一筆都要覆述給客人確認。',
 'Where the data comes from':'資料從哪裡來',
-'Of the 11,100 recorded calls to the reservation line, 6,036 were about bookings: new bookings, changes, cancellations, confirmations and availability checks. 3,203 of them were guests booking a new table.':'訂位專線的 11,100 通錄音裡，有 6,036 通和訂位有關，包括新訂位、修改、取消、確認和查空位。其中 3,203 通是客人打來訂新的位子。',
 'How the AI rebuilds a human booking call':'AI 怎麼還原真人的訂位流程',
-'The AI agent follows the same order as human staff: the date comes first, contact details come last. On the right of each step is the share of human calls where that step appeared. Every call is different, so no step reaches 100%. But a step every call should have, like reading the booking back, appearing this rarely is where the AI has to fill the gap.':'AI 的流程照著真人客服的順序走：先問日期，最後才留聯絡資料。每一步右邊，是這一步出現在多少比例的真人通話裡。每通電話的情境不同，比例本來就不會是 100%；但像覆述這種每通都該有的步驟，比例卻偏低，就是 AI 要補上的地方。',
+'From more than ten thousand human calls, I looked for the steps that repeat again and again, and turned them into a flow the AI can follow. Next to each step is how many calls it appeared in.':'從一萬多通真人通話中，找出一再重複的共通步驟，整理成 AI 可以照著走的流程。每一步旁邊，是它出現在多少通電話裡。',
 'Date':'日期',
 'Guests':'人數',
 'Availability':'查空位',
@@ -34,7 +34,7 @@ window.ZH_TEXT={
 'The AI agent’s seven steps, and how often each appeared in human calls':'AI 訂位的七個步驟，以及每一步出現在多少通真人通話裡',
 'Share of 3,203 new-booking calls, detected by keywords. The steps follow the AI agent’s call script.':'以 3,203 通新訂位電話為分母，依關鍵字偵測。步驟依照 AI 客服的通話腳本。',
 'What staff often skip, the AI must always do':'真人常省略的，AI 一定要做',
-'Reading the booking back is the step staff skip most. It happens in only 31% of new bookings, and in only 20% of changed bookings, even though a change replaces the date, time or number of guests.':'覆述訂位內容，是真人客服最常省略的一步。新訂位只有 31% 會覆述；修改訂位更只有 20%，即使日期、時間或人數剛換過。',
+'Reading the booking back is the step human staff skip most: it appears in only 31% of new-booking calls and 20% of changed-booking calls.':'覆述訂位內容，是真人客服最常省略的一步：只出現在 31% 的新訂位電話，和 20% 的修改訂位電話。',
 'How often staff read the booking back':'客服有沒有把訂位內容再唸一次',
 'Share of calls in each group: 1,046 confirm, 3,203 new, 951 change and 292 cancel calls.':'以各組通話數為分母：確認 1,046 通、新訂位 3,203 通、修改 951 通、取消 292 通。',
 'New booking':'新訂位',
