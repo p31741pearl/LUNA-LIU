@@ -27,7 +27,7 @@ narrow?null:title,
 React.createElement('p',{style:{margin:'0 0 36px',fontSize:17,lineHeight:1.7,color:'var(--text)',textWrap:'pretty'}},window.t(window.SITE_VARIANT.aboutIntro||'5 years of UI/UX experience across design systems, back offices and AI products. I take projects end to end on my own, from research to launch, and bring AI into my daily workflow to get from idea to prototype faster.')),
 React.createElement('h3',{style:{fontSize:20,fontWeight:600,letterSpacing:'-0.01em',margin:'0 0 20px'}},window.t(window.SITE_VARIANT.careerHeading||'Experience')),
 React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:20,marginBottom:48}},career.map(c=>React.createElement('div',{key:c.co,style:{display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'96px minmax(0,1fr)',gap:narrow?4:20}},
-React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:14,color:'#A66A00',paddingTop:2}},window.t(c.y)),
+React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:14,color:'#F0642D',paddingTop:2}},window.t(c.y)),
 React.createElement('div',{style:{fontSize:16,lineHeight:1.6,color:'var(--text)',textWrap:'pretty'}},React.createElement('span',{style:{fontWeight:600,display:'block',marginBottom:2}},c.co),window.t((window.SITE_VARIANT.career||{})[c.co]||c.d))
 ))),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:'var(--text-muted)',marginBottom:12}},window.t('Tools')),

@@ -5,7 +5,7 @@ function inl(s){const parts=String(s).split(/\*\*(.+?)\*\*/);return parts.length
 function caseText(s,style){
 const parts=String(s).split('\n\n');
 if(parts.length<2||!parts.some(p=>HMW_RE.test(p)))return React.createElement('p',{style},inl(s));
-const acc=window.__csDark?'#E3A33B':'#A66A00';
+const acc=window.__csDark?'#F47A4C':'#F0642D';
 return React.createElement('div',{style},parts.map((p,i)=>HMW_RE.test(p)
 ?React.createElement('div',{key:i,style:{margin:i?'18px 0':'0 0 18px',paddingLeft:14,borderLeft:'3px solid '+acc,fontSize:17,fontWeight:600,lineHeight:1.55,color:'var(--text)'}},p)
 :React.createElement('div',{key:i,style:{marginBottom:i<parts.length-1?14:0}},inl(p))));
@@ -36,7 +36,7 @@ function CaseBlock(b,i,pid){
 const cont=!b.heading;
 const uid=(j,suf)=>'block-'+(pid||'p')+'-'+i+'-'+j+(suf||'');
 return React.createElement('div',{key:i,style:{marginBottom:40,marginTop:cont?-24:0}},
-b.heading&&React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#E3A33B':'#A66A00',marginBottom:14}},b.heading),
+b.heading&&React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#F47A4C':'#F0642D',marginBottom:14}},b.heading),
 b.type==='text'&&b.title&&React.createElement('div',{style:{fontSize:19,fontWeight:600,color:'var(--text)',marginBottom:14,lineHeight:1.5}},b.title),
 React.createElement('div',{style:(b.sideImgId||b.sideChart)?{display:'flex',flexDirection:window.__csNarrow?'column':'row',gap:window.__csNarrow?24:32,alignItems:'stretch'}:null},
 React.createElement('div',{style:{flex:1,minWidth:0}},
@@ -62,7 +62,7 @@ const wide=!!window.__csWide;const n=b.items.length;const nStat=b.items.filter(x
 const splitRows=nStat>=1&&nStat<n&&(nStat>=2||n<=3);const cols=splitRows?nStat:(n===4?2:Math.min(n,3));
 const cardStyle={background:window.__csDark?'#18181B':'#FFFFFF',border:'1px solid color-mix(in srgb, var(--ink-900) 7%, transparent)',borderRadius:16,padding:wide?'24px':'22px 24px',display:'flex',flexDirection:wide?'column':'row',flexWrap:wide?'nowrap':'wrap',alignItems:wide?'stretch':'center',gap:wide?14:'12px 32px',minWidth:0,boxShadow:(window.__csDark?'inset 0 1px 0 rgba(255,255,255,0.06)':'inset 0 1px 0 rgba(255,255,255,0.8)')+', 0 4px 14px -8px color-mix(in srgb, var(--ink-900) 14%, transparent)'};
 const statEl=it=>React.createElement('div',{style:{flex:wide?'none':(window.__csPhone?'0 0 auto':'0 0 176px'),display:'flex',flexDirection:'column',gap:2}},
-React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:window.__csPhone?36:44,fontWeight:600,letterSpacing:'-0.03em',lineHeight:1,color:window.__csDark?'#E3A33B':'#A66A00',whiteSpace:'nowrap'}},String(it.stat).split(/\s*([\u4e00-\u9fff]+)/).map((part,k)=>/[\u4e00-\u9fff]/.test(part)?React.createElement('span',{key:k,style:{fontSize:'0.55em',marginLeft:'0.1em'}},part):part)),
+React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:window.__csPhone?36:44,fontWeight:600,letterSpacing:'-0.03em',lineHeight:1,color:window.__csDark?'#F47A4C':'#F0642D',whiteSpace:'nowrap'}},String(it.stat).split(/\s*([\u4e00-\u9fff]+)/).map((part,k)=>/[\u4e00-\u9fff]/.test(part)?React.createElement('span',{key:k,style:{fontSize:'0.55em',marginLeft:'0.1em'}},part):part)),
 React.createElement('div',{style:{fontSize:13,color:'var(--text-muted)',lineHeight:1.4}},it.statUnit)
 );
 return React.createElement('div',{style:wide?{display:'grid',gridTemplateColumns:'repeat('+cols+',minmax(0,1fr))',gap:16}:{display:'flex',flexDirection:'column',gap:16}},b.items.map((it,j)=>React.createElement('div',{key:j,style:wide&&splitRows&&!it.stat?{...cardStyle,gridColumn:'1 / -1'}:cardStyle},
@@ -109,7 +109,7 @@ React.createElement('image-slot',{id:it.imgId?'block-'+it.imgId:uid(j),shape:'re
 )),
 it.compare&&(()=>{
 const cols={display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:window.__csPhone?8:16};
-const tagStyle=tag=>({textAlign:'center',fontSize:13,fontWeight:600,color:tag==='New UI'?(window.__csDark?'#E3A33B':'#A66A00'):'var(--text-muted)'});
+const tagStyle=tag=>({textAlign:'center',fontSize:13,fontWeight:600,color:tag==='New UI'?(window.__csDark?'#F47A4C':'#F0642D'):'var(--text-muted)'});
 return React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:window.__csPhone?8:16}},
 React.createElement('div',{style:cols},['Old UI','New UI'].map(tag=>React.createElement('div',{key:tag,style:tagStyle(tag)},window.t(tag)))),
 it.compare.filter(c=>c.before&&c.after).map(c=>React.createElement('div',{key:c.before,style:cols},[['Old UI',c.before],['New UI',c.after]].map(([tag,src])=>React.createElement('div',{key:tag,style:{minWidth:0,borderRadius:window.__csPhone?8:12,overflow:'hidden',background:'#111',aspectRatio:'16/9'}},
@@ -149,7 +149,7 @@ React.createElement('image-slot',{id:'block-'+b.sideImgId,shape:'rect',fit:'cove
 // Before/after AI replies for several conversation scenarios, switched with tabs.
 function ChatScenarios({scenarios}){
 const [cur,setCur]=React.useState(0);
-const dark=window.__csDark,accent=dark?'#E3A33B':'#A66A00';
+const dark=window.__csDark,accent=dark?'#F47A4C':'#F0642D';
 const sc=scenarios[cur]||scenarios[0];
 const bubble=(l,k,good)=>{const ai=l.who==='ai';return React.createElement('div',{key:k,style:{display:'flex',flexDirection:'column',alignItems:ai?'flex-start':'flex-end',gap:3}},
 !ai&&React.createElement('div',{style:{fontSize:11,color:'var(--text-faint)'}},window.t('Guest')),
@@ -172,7 +172,7 @@ lines.filter(l=>l.who==='ai').map((l,k)=>bubble(l,k,good))
 function Carousel({images}){
 const ref=React.useRef(null);
 const [cur,setCur]=React.useState(0);
-const dark=window.__csDark,accent=dark?'#E3A33B':'#A66A00';
+const dark=window.__csDark,accent=dark?'#F47A4C':'#F0642D';
 const go=k=>{const el=ref.current;if(!el)return;const n=Math.max(0,Math.min(images.length-1,k));el.scrollTo({left:n*el.clientWidth,behavior:'smooth'});};
 const onScroll=()=>{const el=ref.current;if(el)setCur(Math.round(el.scrollLeft/el.clientWidth));};
 const arrow=(dir)=>React.createElement('button',{'aria-label':dir<0?'Previous':'Next',onClick:()=>go(cur+dir),disabled:dir<0?cur===0:cur===images.length-1,style:{position:'absolute',top:'50%',[dir<0?'left':'right']:10,transform:'translateY(-50%)',width:40,height:40,borderRadius:20,border:'none',cursor:'pointer',background:'rgba(255,255,255,0.92)',boxShadow:'0 4px 14px -6px rgba(19,26,36,0.35)',color:'#131A24',padding:0,display:window.__csPhone?'none':'flex',alignItems:'center',justifyContent:'center',opacity:(dir<0?cur===0:cur===images.length-1)?0:1,transition:'opacity 0.2s'}},React.createElement('svg',{width:18,height:18,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor',strokeWidth:2.2,strokeLinecap:'round',strokeLinejoin:'round','aria-hidden':true},React.createElement('path',{d:dir<0?'M15 6l-6 6 6 6':'M9 6l6 6-6 6'})));
@@ -198,7 +198,7 @@ on?React.createElement('video',{src,poster,autoPlay:true,muted:true,loop:true,pl
 }
 
 // ---- Data story: a news-style reading section that breaks out of the two-column case layout ----
-const ST={ink:'#1C1C1E',body:'#3A3A3C',muted:'#8E8E93',rule:'#1C1C1E',hl:'#C26A00',base:'#D1D1D6',track:'#E9E9EC',paper:'#FAFAFB',line:'#E3E3E8',sans:"'Albert Sans','Noto Sans TC','PingFang TC','Microsoft JhengHei',var(--font-sans,sans-serif)"};
+const ST={ink:'#1C1C1E',body:'#3A3A3C',muted:'#8E8E93',rule:'#1C1C1E',hl:'#F0642D',base:'#D1D1D6',track:'#E9E9EC',paper:'#FAFAFB',line:'#E3E3E8',sans:"'Albert Sans','Noto Sans TC','PingFang TC','Microsoft JhengHei',var(--font-sans,sans-serif)"};
 function useInView(){const ref=React.useRef(null);const [on,setOn]=React.useState(false);
 React.useEffect(()=>{const el=ref.current;if(!el)return;if(!('IntersectionObserver' in window)){setOn(true);return;}
 const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){setOn(true);io.disconnect();}},{threshold:0.25});io.observe(el);return ()=>io.disconnect();},[]);return [ref,on];}
@@ -276,7 +276,7 @@ React.createElement('p',{style:{fontSize:19,lineHeight:1.75,color:ST.body,fontWe
 React.createElement('div',{style:{fontSize:13,lineHeight:1.6,color:ST.muted,paddingBottom:28,marginBottom:36,borderBottom:'1px solid '+ST.line}},window.t(story.source)),
 story.items.map(StoryItem)));}
 // ---- Deck story: the report deck rebuilt as responsive web sections ----
-const DK={bg:'#F3F1EE',ink:'#141414',or:'#F25C0A',g1:'#D9D5D0',g2:'#8E8A85',mut:'#5A5753',line:'rgba(20,20,20,.14)',dline:'rgba(255,255,255,.16)'};
+const DK={bg:'#F5F5F7',ink:'#141414',or:'#F0642D',g1:'#DADAE0',g2:'#8E8E93',mut:'#5A5A5F',line:'rgba(20,20,20,.14)',dline:'rgba(255,255,255,.16)'};
 const DI={phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',hello:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',person:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',tag:'<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',repeat:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',bye:'<path d="M5 12h14M13 6l6 6-6 6"/>',users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 6 5"/>',card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',baby:'<circle cx="12" cy="7" r="4"/><path d="M6 21v-3a6 6 0 0 1 12 0v3"/><path d="M10 7h.01M14 7h.01"/>',cake:'<path d="M4 21V12h16v9M2 21h20M4 16c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 4 0"/><path d="M12 12V8M12 5v.5"/>',leaf:'<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15z"/><path d="M5 19 13 11"/>',full:'<circle cx="12" cy="12" r="9"/><path d="m5.5 5.5 13 13"/>',room:'<path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/>',menu:'<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h4"/>',alert:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/>',box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',upset:'<circle cx="12" cy="12" r="9"/><path d="M8 16c2.5-2 5.5-2 8 0M9 9.5h.01M15 9.5h.01"/>',ear:'<path d="M6 9a6 6 0 1 1 12 0c0 4-4 4.5-4 8a3 3 0 0 1-6 0"/><path d="M9.5 9a2.5 2.5 0 1 1 5 0"/>',brain:'<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3V4zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3V4z"/>',bot:'<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/>',send:'<path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4z"/>',db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',moon:'<path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/>',route:'<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',hand:'<path d="M7 11V5a1.5 1.5 0 0 1 3 0v5M10 10V4a1.5 1.5 0 0 1 3 0v6M13 10V5a1.5 1.5 0 0 1 3 0v6M16 11V8a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a1.5 1.5 0 0 1 2.5-1.6L7 14"/>',sparkle:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>'};
 const dh=React.createElement;
 function DIcon({n,size,color}){return dh('svg',{width:size||28,height:size||28,viewBox:'0 0 24 24',fill:'none',stroke:color||'currentColor',strokeWidth:1.8,strokeLinecap:'round',strokeLinejoin:'round',style:{flexShrink:0},dangerouslySetInnerHTML:{__html:DI[n]||''}});}
@@ -413,7 +413,7 @@ dh('div',{style:dNum(qs.length<2?120:96,DK.or),'aria-hidden':true},'“'),
 dh('blockquote',{style:{margin:qs.length<2?'-40px 0 0':'-32px 0 0',fontSize:qs.length<2?'clamp(22px,2.6vw,32px)':'clamp(19px,1.9vw,24px)',lineHeight:1.6,fontWeight:700,color:DK.ink,textWrap:'pretty'}},window.t(q.quote)),
 dh('div',{style:{marginTop:20,fontSize:15,fontWeight:800,color:DK.mut}},'— '+window.t(q.by)))));}
 const DTYPES={cover:DCover,summary:DSummary,bars:DBars,chapter:DChapter,steps:DSteps,rings:DRings,compare:DCompare,dots:DDots,tiles:DTiles,questions:DQuestions,cols:DCols,images:DImages,list:DList,shift:DShift,cards:DCards,decisions:DDecisions,process:DProcess,block:DBlock,closing:DClosing,case:DCase,quote:DQuote};
-function DeckSection({deck,narrow}){const phone=window.__csPhone;DK.or=deck.accent||'#F25C0A';DK.bg=deck.bg||'#F3F1EE';DK.g1=deck.bg?'#DADAE0':'#D9D5D0';DK.bd=deck.bg?'#E2E2E7':'#E3DFDA';
+function DeckSection({deck,narrow}){const phone=window.__csPhone;DK.or=deck.accent||'#F0642D';DK.bg=deck.bg||'#F5F5F7';DK.g1='#DADAE0';DK.bd='#E2E2E7';
 return dh('div',{style:{fontFamily:"'Albert Sans','Noto Sans TC',sans-serif"}},deck.sections.map((s,i)=>{const dark=!!s.dark;const C=DTYPES[s.type];
 return dh('section',{key:i,style:{background:dark?DK.ink:(s.white?'#fff':DK.bg),color:dark?'#fff':DK.ink,position:'relative',borderTop:'1px solid '+(dark?DK.ink:DK.bd)}},
 !narrow&&s.side&&dh('div',{style:{position:'absolute',left:0,top:0,bottom:0,width:64,borderRight:'1px solid '+(dark?DK.dline:DK.line)}},dh('div',{style:{position:'absolute',left:-1,top:64,width:3,height:80,background:DK.or}}),
@@ -428,7 +428,7 @@ React.createElement('div',{style:{fontSize:14,lineHeight:window.__csNarrow?1.5:1
 }
 
 // Dark theme for projects with dark:true: these tokens override the light ones for everything inside the case study.
-const CASE_DARK_VARS={'--surface':'#0E0E10','--text':'#EDEDEF','--text-muted':'#A3A3AA','--text-faint':'#7A7A82','--ink-900':'#F4F4F6','--ink-700':'#D4D4D8','--border':'rgba(255,255,255,0.12)','--primary-strong':'#E3A33B'};
+const CASE_DARK_VARS={'--surface':'#0E0E10','--text':'#EDEDEF','--text-muted':'#A3A3AA','--text-faint':'#7A7A82','--ink-900':'#F4F4F6','--ink-700':'#D4D4D8','--border':'rgba(255,255,255,0.12)','--primary-strong':'#F47A4C'};
 
 function DarkBackButton({onClick,style}){
 const [hover,setHover]=React.useState(false);
@@ -437,7 +437,7 @@ return React.createElement('button',{onClick,onMouseEnter:()=>setHover(true),onM
 
 function KeepReading(project,onOpenOther){
 return React.createElement('div',{style:{marginTop:24,paddingTop:40,borderTop:'1px solid var(--border)'}},
-React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#E3A33B':'#A66A00',marginBottom:20}},window.t('Keep Reading')),
+React.createElement('div',{style:{fontFamily:'var(--font-mono)',fontSize:16,letterSpacing:'var(--tracking-wide)',textTransform:'uppercase',color:window.__csDark?'#F47A4C':'#F0642D',marginBottom:20}},window.t('Keep Reading')),
 React.createElement('div',{style:{display:'grid',gridTemplateColumns:window.__csPhone?'minmax(0,1fr)':'repeat(2,minmax(0,1fr))',gap:24}},
 window.SITE_VARIANT.order.filter(id=>id!==project.id).map(id=>(window.PROJECTS_DATA||[]).find(p=>p.id===id)).filter(Boolean).map(p=>React.createElement('div',{key:p.id,onClick:()=>onOpenOther(p),style:{cursor:'pointer',display:'flex',flexDirection:'column',gap:12},onMouseEnter:e=>{e.currentTarget.style.transform='translateY(-4px)';},onMouseLeave:e=>{e.currentTarget.style.transform='translateY(0)';}},
 React.createElement('div',{style:{position:'relative',width:'100%',aspectRatio:'4/3',overflow:'hidden',borderRadius:16,background:window.__csDark?'#18181B':'#F4F4F6',boxShadow:'0 6px 18px -12px color-mix(in srgb, var(--ink-900) 18%, transparent)',pointerEvents:'none'}},
