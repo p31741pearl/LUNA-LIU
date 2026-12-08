@@ -229,34 +229,6 @@ React.createElement('div',{style:{height:18,width:(on?r.value/max*100:0)+'%',bac
 React.createElement('span',{style:{fontSize:15,fontWeight:700,color:r.hl?ST.hl:ST.ink,fontVariantNumeric:'tabular-nums',whiteSpace:'nowrap',opacity:on?1:0,transition:'opacity .3s ease '+(j*0.05)+'s'}},React.createElement(CountUp,{to:r.value,on,suffix:c.unit||'',delay:j*0.05,dur:900})));
 return React.createElement('div',{key:j},React.createElement('div',{style:{display:'flex',flexDirection:phone?'column':'row',alignItems:phone?'stretch':'center',gap:phone?4:14}},label,bar),
 r.hl&&r.annot&&React.createElement('div',{style:{marginLeft:phone?0:184,marginTop:6,paddingLeft:10,borderLeft:'2px solid '+ST.hl,fontSize:14,lineHeight:1.6,color:ST.body}},window.t(r.annot)));})));}
-function StoryDots({c}){const [ref,on]=useInView();const phone=window.__csPhone;const LW=phone?0:170;
-const dot=(v,col,k,big)=>React.createElement('span',{key:k,style:{position:'absolute',top:'50%',left:(on||ST_RM?v:0)+'%',width:big?14:12,height:big?14:12,marginLeft:big?-7:-6,marginTop:big?-7:-6,borderRadius:'50%',background:col,border:'2px solid '+ST.paper,boxSizing:'content-box',transition:'left 1s cubic-bezier(.2,.7,.2,1) '+(k*0.08)+'s',zIndex:big?2:1}});
-let lastG=null;
-return React.createElement(StoryFrame,{c,refEl:ref},
-React.createElement('div',{style:{display:'flex',flexWrap:'wrap',gap:'8px 20px',marginBottom:22}},c.cols.map((col,i)=>React.createElement('span',{key:i,style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:14,color:ST.body}},
-React.createElement('span',{style:{width:12,height:12,borderRadius:'50%',background:col.color}}),React.createElement('b',{style:{color:ST.ink}},window.t(col.label)),React.createElement('span',{style:{color:ST.muted}},window.t(col.sub))))),
-React.createElement('div',{style:{position:'relative'}},
-!phone&&React.createElement('div',{style:{display:'flex',marginLeft:LW+14,marginRight:76,paddingLeft:0,fontSize:12,color:ST.muted,justifyContent:'space-between',marginBottom:6}},['0%','50%','100%'].map(x=>React.createElement('span',{key:x},x))),
-c.rows.map((r,ri)=>{const vals=r.values;const mn=Math.min(...vals),mx=Math.max(...vals);const head=r.group!==lastG;lastG=r.group;const g=c.groups[r.group];
-const right=r.hl>=0?React.createElement('span',{style:{color:c.cols[r.hl].color,fontWeight:700}},window.t(c.cols[r.hl].short)+' '+vals[r.hl]+'%'):React.createElement('span',{style:{color:ST.muted}},mn+'–'+mx+'%');
-return React.createElement(React.Fragment,{key:ri},
-head&&React.createElement('div',{style:{display:'flex',alignItems:'baseline',gap:10,margin:ri?'26px 0 10px':'4px 0 10px',paddingBottom:6,borderBottom:'1px solid '+ST.line}},
-React.createElement('span',{style:{fontSize:15,fontWeight:700,color:ST.ink}},window.t(g.label)),React.createElement('span',{style:{fontSize:14,color:ST.muted}},window.t(g.sub))),
-React.createElement('div',{style:{display:'flex',flexDirection:phone?'column':'row',alignItems:phone?'stretch':'center',gap:phone?6:14,padding:'7px 0'}},
-React.createElement('div',{style:{display:'flex',justifyContent:'space-between',width:phone?'auto':LW,flexShrink:0,fontSize:15,color:r.hl>=0?ST.ink:ST.body,fontWeight:r.hl>=0?700:400,textAlign:phone?'left':'right'}},React.createElement('span',{style:{flex:1}},window.t(r.label)),phone&&React.createElement('span',{style:{fontSize:13,fontVariantNumeric:'tabular-nums'}},right)),
-React.createElement('div',{style:{flex:1,position:'relative',height:18,margin:'0 8px'}},
-React.createElement('div',{style:{position:'absolute',left:0,right:0,top:'50%',height:1,background:ST.line}}),
-React.createElement('div',{style:{position:'absolute',left:'50%',top:2,bottom:2,width:1,background:ST.line}}),
-React.createElement('div',{style:{position:'absolute',top:'50%',height:4,marginTop:-2,borderRadius:2,background:'#C7C7CC',left:(on||ST_RM?mn:0)+'%',width:(on||ST_RM?mx-mn:0)+'%',transition:'all 1s cubic-bezier(.2,.7,.2,1)'}}),
-vals.map((v,k)=>dot(v,c.cols[k].color,k,k===r.hl))),
-!phone&&React.createElement('span',{style:{width:62,flexShrink:0,fontSize:13,fontVariantNumeric:'tabular-nums',textAlign:'right',opacity:on||ST_RM?1:0,transition:'opacity .4s ease .8s'}},right)));})));}
-function StoryMultiples({c}){const [ref,on]=useInView();const phone=window.__csPhone;
-return React.createElement(StoryFrame,{c,refEl:ref},React.createElement('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'repeat('+c.cols.length+',minmax(0,1fr))',gap:phone?28:24}},c.cols.map((col,ci)=>React.createElement('div',{key:ci},
-React.createElement('div',{style:{fontSize:16,fontWeight:700,color:ST.ink}},window.t(col.label)),
-React.createElement('div',{style:{fontSize:13,color:ST.muted,marginBottom:12}},window.t(col.sub)),
-React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:9}},c.rows.map((r,ri)=>{const v=r.values[ci];const hl=r.hl===ci;return React.createElement('div',{key:ri},
-React.createElement('div',{style:{display:'flex',justifyContent:'space-between',fontSize:13,color:hl?ST.ink:ST.body,fontWeight:hl?700:400,marginBottom:3}},React.createElement('span',null,window.t(r.label)),React.createElement('span',{style:{fontVariantNumeric:'tabular-nums',color:hl?ST.hl:ST.ink,fontWeight:700}},React.createElement(CountUp,{to:v,on,suffix:'%',delay:ri*0.04,dur:900}))),
-React.createElement('div',{style:{height:8,background:ST.track,borderRadius:2}},React.createElement('div',{style:{height:'100%',width:(on?v:0)+'%',background:hl?ST.hl:'#AEAEB2',borderRadius:2,transition:'width .9s cubic-bezier(.2,.7,.2,1) '+(ri*0.04)+'s'}})));}))))));}
 function StoryStat({it}){const [ref,on]=useInView();const m=String(it.stat).match(/^([\d.,]+)(.*)$/);
 return React.createElement('div',{ref,style:{display:'flex',gap:20,alignItems:'baseline',margin:'36px 0',padding:'22px 0',borderTop:'1px solid '+ST.line,borderBottom:'1px solid '+ST.line,flexWrap:window.__csPhone?'wrap':'nowrap'}},
 React.createElement('span',{style:{fontFamily:ST.sans,fontSize:'clamp(44px,5.5vw,58px)',fontWeight:700,color:ST.hl,lineHeight:1,letterSpacing:'-0.02em',flexShrink:0,fontVariantNumeric:'tabular-nums',minWidth:'2.6ch'}},m?React.createElement(CountUp,{to:parseFloat(m[1].replace(/,/g,'')),on,suffix:m[2],dur:1200,fmt:true}):it.stat),
@@ -268,8 +240,6 @@ if(it.p)return React.createElement(Reveal,{key:j,as:'p',style:P},inl(window.t(it
 if(it.stat)return React.createElement(StoryStat,{key:j,it});
 if(it.chart==='funnel')return React.createElement(StoryFunnel,{key:j,c:it});
 if(it.chart==='bars')return React.createElement(StoryBars,{key:j,c:it});
-if(it.chart==='multiples')return React.createElement(StoryMultiples,{key:j,c:it});
-if(it.chart==='dots')return React.createElement(StoryDots,{key:j,c:it});
 if(it.img)return React.createElement('figure',{key:j,style:{margin:'32px 0 40px'}},React.createElement('div',{style:{borderRadius:8,overflow:'hidden'}},React.createElement('image-slot',{id:'block-'+it.img,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'})),
 it.caption&&React.createElement('figcaption',{style:{fontSize:14,lineHeight:1.6,color:ST.muted,marginTop:10}},window.t(it.caption)));
 if(it.list)return React.createElement('ol',{key:j,style:{listStyle:'none',padding:0,margin:'8px 0 24px',display:'flex',flexDirection:'column',gap:22}},it.list.map((x,k)=>React.createElement(Reveal,{key:k,as:'li',style:{display:'flex',gap:16}},
