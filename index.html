@@ -19,7 +19,7 @@
 </head>
 <body>
 <x-dc>
-<helmet><script src="./ds-base.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Michroma&family=Red+Hat+Display:wght@300..700&family=Valley+Sans&family=Instrument+Serif:ital@0;1&family=Noto+Serif+TC:wght@700&display=swap"><style>body{margin:0}
+<helmet><script src="./ds-base.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Michroma&family=Red+Hat+Display:wght@300..700&family=Valley+Sans&family=Instrument+Serif:ital@0;1&display=swap"><style>body{margin:0}
 @keyframes floatBlob{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-20px) rotate(1deg)}}
 @keyframes bgPan{0%{transform:scale(1.08) translate(0,0)}50%{transform:scale(1.16) translate(-1.5%,-1%)}100%{transform:scale(1.08) translate(0,0)}}
 @keyframes sheenSlide{0%{transform:translateX(-40%) rotate(10deg)}100%{transform:translateX(140%) rotate(10deg)}}
@@ -61,7 +61,7 @@
 <sc-if value="{{isCase}}" hint-placeholder-val="{{false}}">
 <div style="position:fixed;inset:0;z-index:1100;overscroll-behavior:none;background:rgba(20,20,22,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:{{backdropAnim}}" onClick="{{backToWork}}">
 <div style="position:absolute;top:56px;left:0;right:0;bottom:0;background:{{caseBg}};overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-radius:20px 20px 0 0;animation:{{modalAnim}}" onClick="{{stopPropagation}}">
-<x-import component-from-global-scope="PortfolioCaseStudy" from="./CaseStudy.jsx?v=20261210c" project="{{project}}" onBack="{{backToWork}}" onOpenOther="{{openProject}}" hint-size="100%,800px"></x-import>
+<x-import component-from-global-scope="PortfolioCaseStudy" from="./CaseStudy.jsx?v=20261210e" project="{{project}}" onBack="{{backToWork}}" onOpenOther="{{openProject}}" hint-size="100%,800px"></x-import>
 </div>
 </div>
 </sc-if>
