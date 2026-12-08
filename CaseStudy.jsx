@@ -413,9 +413,9 @@ dh('div',{style:dNum(qs.length<2?120:96,DK.or),'aria-hidden':true},'“'),
 dh('blockquote',{style:{margin:qs.length<2?'-40px 0 0':'-32px 0 0',fontSize:qs.length<2?'clamp(22px,2.6vw,32px)':'clamp(19px,1.9vw,24px)',lineHeight:1.6,fontWeight:700,color:DK.ink,textWrap:'pretty'}},window.t(q.quote)),
 dh('div',{style:{marginTop:20,fontSize:15,fontWeight:800,color:DK.mut}},'— '+window.t(q.by)))));}
 const DTYPES={cover:DCover,summary:DSummary,bars:DBars,chapter:DChapter,steps:DSteps,rings:DRings,compare:DCompare,dots:DDots,tiles:DTiles,questions:DQuestions,cols:DCols,images:DImages,list:DList,shift:DShift,cards:DCards,decisions:DDecisions,process:DProcess,block:DBlock,closing:DClosing,case:DCase,quote:DQuote};
-function DeckSection({deck,narrow}){const phone=window.__csPhone;DK.or=deck.accent||'#F25C0A';
+function DeckSection({deck,narrow}){const phone=window.__csPhone;DK.or=deck.accent||'#F25C0A';DK.bg=deck.bg||'#F3F1EE';DK.g1=deck.bg?'#DADAE0':'#D9D5D0';DK.bd=deck.bg?'#E2E2E7':'#E3DFDA';
 return dh('div',{style:{fontFamily:"'Albert Sans','Noto Sans TC',sans-serif"}},deck.sections.map((s,i)=>{const dark=!!s.dark;const C=DTYPES[s.type];
-return dh('section',{key:i,style:{background:dark?DK.ink:(s.white?'#fff':DK.bg),color:dark?'#fff':DK.ink,position:'relative',borderTop:'1px solid '+(dark?DK.ink:'#E3DFDA')}},
+return dh('section',{key:i,style:{background:dark?DK.ink:(s.white?'#fff':DK.bg),color:dark?'#fff':DK.ink,position:'relative',borderTop:'1px solid '+(dark?DK.ink:DK.bd)}},
 !narrow&&s.side&&dh('div',{style:{position:'absolute',left:0,top:0,bottom:0,width:64,borderRight:'1px solid '+(dark?DK.dline:DK.line)}},dh('div',{style:{position:'absolute',left:-1,top:64,width:3,height:80,background:DK.or}}),
 dh('div',{style:{position:'absolute',left:'50%',top:'50%',transform:'translate(-50%,-50%) rotate(-90deg)',whiteSpace:'nowrap',fontSize:12,fontWeight:700,letterSpacing:'.24em',color:dark?'rgba(255,255,255,.45)':DK.mut}},s.side)),
 dh('div',{style:{maxWidth:1120,margin:'0 auto',padding:phone?'56px 20px':(narrow?'72px 32px':'96px 64px 96px 112px')}},C?dh(C,{s}):null));}));}
