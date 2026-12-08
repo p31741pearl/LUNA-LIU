@@ -198,7 +198,7 @@ on?React.createElement('video',{src,poster,autoPlay:true,muted:true,loop:true,pl
 }
 
 // ---- Data story: a news-style reading section that breaks out of the two-column case layout ----
-const ST={ink:'#1C1C1E',body:'#3A3A3C',muted:'#8E8E93',rule:'#1C1C1E',hl:'#C26A00',base:'#D1D1D6',track:'#E9E9EC',paper:'#F5F5F7',line:'#E3E3E8',sans:"'Albert Sans','Noto Sans TC','PingFang TC','Microsoft JhengHei',var(--font-sans,sans-serif)"};
+const ST={ink:'#1C1C1E',body:'#3A3A3C',muted:'#8E8E93',rule:'#1C1C1E',hl:'#C26A00',base:'#D1D1D6',track:'#E9E9EC',paper:'#FAFAFB',line:'#E3E3E8',sans:"'Albert Sans','Noto Sans TC','PingFang TC','Microsoft JhengHei',var(--font-sans,sans-serif)"};
 function useInView(){const ref=React.useRef(null);const [on,setOn]=React.useState(false);
 React.useEffect(()=>{const el=ref.current;if(!el)return;if(!('IntersectionObserver' in window)){setOn(true);return;}
 const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){setOn(true);io.disconnect();}},{threshold:0.25});io.observe(el);return ()=>io.disconnect();},[]);return [ref,on];}
@@ -240,7 +240,11 @@ if(it.chart==='bars')return React.createElement(StoryBars,{key:j,c:it});
 if(it.chart==='multiples')return React.createElement(StoryMultiples,{key:j,c:it});
 if(it.img)return React.createElement('figure',{key:j,style:{margin:'32px 0 40px'}},React.createElement('div',{style:{borderRadius:8,overflow:'hidden'}},React.createElement('image-slot',{id:'block-'+it.img,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'})),
 it.caption&&React.createElement('figcaption',{style:{fontSize:14,lineHeight:1.6,color:ST.muted,marginTop:10}},window.t(it.caption)));
-if(it.method)return React.createElement('div',{key:j,style:{marginTop:56,padding:'20px 22px',background:'#ECECEF',borderRadius:6,fontSize:14,lineHeight:1.8,color:ST.body}},
+if(it.list)return React.createElement('ol',{key:j,style:{listStyle:'none',padding:0,margin:'8px 0 24px',display:'flex',flexDirection:'column',gap:22}},it.list.map((x,k)=>React.createElement('li',{key:k,style:{display:'flex',gap:16}},
+React.createElement('span',{style:{fontFamily:'var(--font-mono,monospace)',fontSize:14,fontWeight:700,color:ST.hl,paddingTop:3,flexShrink:0,width:22}},String(k+1).padStart(2,'0')),
+React.createElement('div',null,React.createElement('div',{style:{fontSize:17,fontWeight:700,color:ST.ink,lineHeight:1.5,marginBottom:4}},window.t(x.t)),
+React.createElement('div',{style:{fontSize:16,lineHeight:1.8,color:ST.body}},window.t(x.d))))));
+if(it.method)return React.createElement('div',{key:j,style:{marginTop:56,padding:'20px 22px',background:'#F0F0F3',borderRadius:6,fontSize:14,lineHeight:1.8,color:ST.body}},
 React.createElement('div',{style:{fontWeight:700,color:ST.ink,marginBottom:6}},window.t('About the data')),window.t(it.method));
 return null;}
 function StorySection({story,narrow}){

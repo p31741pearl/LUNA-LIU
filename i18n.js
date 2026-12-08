@@ -6,6 +6,20 @@ window.SITE_LANG=new URLSearchParams(window.location.search).get('lang')==='zh'?
 window.ZH_TEXT={
 // ---- Site variant (data.js) ----
 // ?focus=visual variant, plus the beeinventor, twycc, ava-festive and dugu projects
+'Judgments behind the report':'設計報告時做的判斷',
+'How I designed the original report, so the team could read it in minutes and trust every number.':'我怎麼設計這份原始報告，讓團隊幾分鐘就能看懂，也信得過每一個數字。',
+'Readable in minutes, checkable when needed':'幾分鐘看懂，需要時再查證',
+'The report replaces flipping between Excel tabs. There is only one path, from the flow to the conclusions to the evidence. I removed a summary and a flow bar at the top because they repeated what came later.':'這份報告取代在 Excel 分頁之間來回翻找。頁面只有一條路：流程、結論、證據。最上方的摘要和橫向流程條跟後面重複，所以我拿掉了。',
+'Conclusions sorted by what happens next':'結論依「下一步」分類',
+'Every finding falls into one of three groups: add it to the knowledge base, write it into the AI agent’s rules, or confirm it with the client. Each team knows which part is theirs.':'每一個發現都歸到三類之一：上傳到知識庫、寫進 AI 的規範，或要跟客戶確認。每個角色都知道哪些是自己要處理的。',
+'Only two kinds of interaction':'只保留兩種互動',
+'Expand and collapse, and a side drawer with the call transcript. No links that jump around the page, so readers never lose their place.':'展開收合，以及側邊的逐字稿抽屜。沒有跳到頁面其他地方的連結，讀者不會不知道自己在哪裡。',
+'Every number leads back to a real call':'每個數字都能回到原始通話',
+'Readers check the numbers one by one, so each one links to its source rows. The drawer highlights the exact sentence that proves the point. Evidence and honesty matter more than looks.':'讀者會逐一核對數字，所以每個數字都能回到原始檔案的列號。抽屜會標亮證明論點的那一句話。證據和誠實比美觀重要。',
+'Flag where staff disagree':'標出真人客服回答不一致的地方',
+'When staff gave different answers to the same question, the report marks it with its source rows. Those became the questions to confirm with the hotel.':'同一個問題，客服給了不同的答案，報告會標出來並附上來源列號。這些後來變成要跟飯店確認的問題。',
+'Bars, not a pie':'用長條圖，不用圓餅圖',
+'One call goes through several steps, so the shares don’t add up to 100% and a pie chart would mislead. Horizontal bars compare lengths at a glance and keep long step names readable on the left.':'一通電話會經過好幾個步驟，比例加總不是 100%，用圓餅圖會誤導。橫向長條一眼就能比較長短，也能把較長的步驟名稱完整放在左邊。',
 'Three thousand new bookings out of eleven thousand calls':'從一萬多通電話，篩出三千通新訂位',
 'Of the 11,100 recorded calls to the reservation line, 6,036 were about bookings: new bookings, changes, cancellations, confirmations and availability checks. 3,203 of them were guests booking a new table, and they are the focus of this analysis.':'訂位專線的 11,100 通錄音裡，有 6,036 通和訂位有關，包括新訂位、修改、取消、確認和查空位。其中 3,203 通是客人打來訂新的位子，也是這次分析的主角。',
 'From all calls to new bookings':'從所有通話到新訂位',
