@@ -65,7 +65,7 @@ window.ZH_TEXT={
 'Of 1,425 calls mentioning one-for-one, about 555 asked whether it was still available or mentioned the cap.':'提到買一送一的 1,425 通電話中，約 555 通在問還有沒有名額，或提到名額上限。',
 'Bookings with a deposit: does the same cancellation rule apply?':'有付訂金的訂位，也適用同樣的取消規定嗎？',
 'The script uses one cancellation rule for every booking and leaves the deposit terms blank.':'腳本對所有訂位都用同一條取消規定，訂金條款則是空白。',
-'Before an AI takes booking calls: what we learned from 11,100 human ones':'讓 AI 接訂位電話之前：我們從一萬通真人通話學到的事',
+'How do we get an AI to handle a booking call as smoothly as human staff?':'如何讓 AI 像真人客服一樣，順利接完一通訂位電話？',
 'A hotel client wanted an AI voice agent to take restaurant bookings. Before it went live, we listened to how human staff handle the calls, then decided what the AI should do and what to watch out for.':'飯店客戶想讓 AI 語音客服接手餐廳訂位。在 AI 上線前，我們先聽真人客服怎麼接，再決定 AI 該怎麼做、要注意什麼。',
 '**The situation:** A hotel client wanted an AI agent to take restaurant bookings. First, we needed to know how human staff handle the calls.\n\n**My role:** I used AI to detect each call’s steps, decided how the report presents them, then rewrote the internal report as the story below.':'**情境**：飯店客戶想讓 AI 接手餐廳訂位，我們要先知道真人客服怎麼接電話。\n\n**我的角色**：用 AI 逐通偵測步驟，決定報告的呈現方式，再把內部報告改寫成下方這篇報導。',
 'I turned 11,100 calls to a hotel’s reservation line into a report for the team, then into a story anyone can read.':'我把飯店訂位專線的 11,100 通電話，整理成給團隊的報告，再改寫成人人都看得懂的報導。',
