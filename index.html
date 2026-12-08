@@ -48,9 +48,9 @@
 @keyframes caseModalBackdropOut{0%{opacity:1}100%{opacity:0}}
 </style><script src="./image-slot.js?v=20261025c"></script><script src="./data.js?v=20261220a"></script><script src="./i18n.js?v=20261219a"></script></helmet>
 <div style="background:var(--surface);font-family:var(--font-sans);min-height:100vh">
-<x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261220b" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
+<x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261220d" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
 <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
-<x-import component-from-global-scope="PortfolioHero" from="./Hero.jsx?v=20261220b" onNav="{{nav}}" hint-size="100%,480px"></x-import>
+<x-import component-from-global-scope="PortfolioHero" from="./Hero.jsx?v=20261220e" onNav="{{nav}}" hint-size="100%,480px"></x-import>
 <x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261025c" onOpen="{{openProject}}" compact="1" hint-size="100%,700px"></x-import>
 <x-import component-from-global-scope="WhatIBring" from="./WhatIBring.jsx?v=20261220c" onOpen="{{openProject}}" hint-size="100%,260px"></x-import>
 <x-import component-from-global-scope="Contact" from="./Contact.jsx?v=20261220b" hint-size="100%,320px"></x-import>
