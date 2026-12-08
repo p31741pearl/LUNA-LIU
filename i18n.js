@@ -6,6 +6,7 @@ window.SITE_LANG=new URLSearchParams(window.location.search).get('lang')==='zh'?
 window.ZH_TEXT={
 // ---- Site variant (data.js) ----
 // ?focus=visual variant, plus the beeinventor, twycc, ava-festive and dugu projects
+'A new booking in seven steps, changing or cancelling a booking, when to hand the call to staff, and open questions for the hotel, each backed by call data.':'新訂位的七個步驟、修改或取消訂位、什麼時候轉接真人，以及待飯店確認的問題（每一題都附上通話數據）。',
 'Turned 11,100 reservation calls into a data report and slides the team and hotel could act on':'把 11,100 通訂位電話，整理成團隊和飯店能直接討論的數據報告與簡報',
 'Data Visualization · Information Design':'數據視覺化 · 資訊設計',
 'Interactive HTML report + meeting slides':'互動式 HTML 報告＋會議簡報',
@@ -30,10 +31,6 @@ window.ZH_TEXT={
 'Out of 6,036 booking-related calls, 28% asked about membership discounts, 22% about one-for-one deals and 13% were groups of ten or more. These became the first rules to put into the AI’s knowledge base.':'在 6,036 通與訂位相關的電話中，28% 問到會員折扣，22% 問到買一送一優惠，13% 是 10 人以上的大團體。這些成為最先放進 AI 知識庫的規則。',
 'Slides for the Meeting':'會議簡報',
 'For the meeting, I cut the report down to four slides. Color tells the situation apart: green for a new booking, blue for changes, red for cancellations and yellow for exceptions.':'為了開會，我把報告濃縮成四頁簡報，用顏色區分情境：綠色是新訂位，藍色是修改，紅色是取消，黃色是例外。',
-'A new booking in seven steps.':'新訂位的七個步驟。',
-'Changing or cancelling a booking.':'修改或取消訂位。',
-'When to hand the call to staff.':'什麼時候轉接真人。',
-'Open questions for the hotel, each backed by call data.':'待飯店確認的問題，每一題都附上通話數據。',
 '**Note:** Percentages are keyword-based estimates. Staff and client names are removed.':'**備註**：比例是依關鍵字偵測的估計值。客服人員與客戶名稱已移除。',
 'Two exhibition backdrops that explain an AI voice service in one look':'兩面展覽背板，一眼看懂 AI 語音服務',
 'Key Visual · Information Design':'主視覺 · 資訊設計',
