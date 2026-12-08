@@ -306,9 +306,9 @@ dh('circle',{cx,cy:cy+R-rs[1],r:on||ST_RM?rs[1]:0,fill:'none',stroke:'rgba(255,2
 dh('circle',{cx,cy:cy+R-rs[2],r:on||ST_RM?rs[2]:0,fill:DK.or,style:{transition:'r .9s ease .3s'}}),
 s.stats.map((x,i)=>dh('text',{key:i,x:cx+(i?rs[i]:rs[0]*.72)+10,y:i?cy+R-rs[i]+5:cy-rs[0]*.72,fill:i===2?DK.or:'#fff',fontSize:14,fontWeight:800,fontFamily:"'Albert Sans','Noto Sans TC',sans-serif",opacity:on||ST_RM?1:0,style:{transition:'opacity .5s ease .9s'}},x[0].toLocaleString('en-US')+' '+window.t(x[1])))));}
 function DSummary({s}){const [ref,on]=useInView();const phone=window.__csPhone;
-return dh('div',null,dh(DHead,{s}),dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat(3,minmax(0,1fr))',marginTop:48}},s.items.map((x,i)=>dh('div',{key:i,style:{padding:phone?'24px 0':'0 36px 0 '+(i?36:0)+'px',borderLeft:!phone&&i?'1px solid '+DK.line:'none',borderTop:phone&&i?'1px solid '+DK.line:'none'}},
+return dh('div',null,dh(DHead,{s}),dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.items.length+',minmax(0,1fr))',marginTop:48}},s.items.map((x,i)=>dh('div',{key:i,style:{padding:phone?'24px 0':'0 '+(s.items.length>3?24:36)+'px 0 '+(i?(s.items.length>3?24:36):0)+'px',minWidth:0,borderLeft:!phone&&i?'1px solid '+DK.line:'none',borderTop:phone&&i?'1px solid '+DK.line:'none'}},
 dh('div',{style:{fontSize:14,fontWeight:800,color:DK.g2,letterSpacing:'.1em'}},'0'+(i+1)),
-dh('div',{style:{...dNum('clamp(64px,8vw,110px)',x.hl?DK.or:DK.ink),margin:'14px 0 10px'}},dh(CountUp,{to:x.n,on,suffix:x.suffix||'',dur:1100})),
+dh('div',{style:{...dNum(s.items.length>3?'clamp(44px,5vw,72px)':'clamp(64px,8vw,110px)',x.hl?DK.or:DK.ink),margin:'14px 0 10px',whiteSpace:'nowrap'}},x.prefix||'',dh(CountUp,{to:x.n,on,suffix:x.suffix||'',dur:1100})),
 dh('div',{style:{fontSize:22,fontWeight:800,marginBottom:12,color:DK.ink}},window.t(x.unit)),
 dh('div',{style:{fontSize:16,lineHeight:1.7,color:DK.mut}},window.t(x.text))))));}
 function DBars({s}){const [ref,on]=useInView();const max=s.rows[0].value;const phone=window.__csPhone;
@@ -386,7 +386,7 @@ return dh('div',null,dh(DHead,{s}),
 dh('ol',{style:{listStyle:'none',padding:0,margin:'40px 0 0',display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.steps.length+',minmax(0,1fr))',gap:phone?10:0}},s.steps.map((x,i)=>dh(Reveal,{key:i,as:'li',style:{position:'relative',padding:phone?'0 0 0 44px':'0 14px 0 0'}},
 dh('div',{style:{display:'flex',alignItems:'center',gap:0,marginBottom:phone?0:16,position:phone?'absolute':'relative',left:0,top:0}},dh('span',{style:{width:30,height:30,borderRadius:'50%',background:DK.ink,color:'#fff',fontSize:13,fontWeight:800,display:'flex',alignItems:'center',justifyContent:'center',flexShrink:0}},i+1),!phone&&i<s.steps.length-1&&dh('span',{style:{flex:1,height:2,background:DK.g1,marginLeft:10}})),
 dh('div',{style:{fontSize:16,fontWeight:700,lineHeight:1.5,color:DK.ink,paddingTop:phone?4:0}},window.t(x))))),
-s.roles&&dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat(3,minmax(0,1fr))',gap:20,marginTop:48}},s.roles.map((r,i)=>dh(Reveal,{key:i,style:{background:i===0?DK.ink:'#fff',color:i===0?'#fff':DK.ink,padding:'26px 26px'}},
+s.roles&&dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.roles.length+',minmax(0,1fr))',gap:20,marginTop:48}},s.roles.map((r,i)=>dh(Reveal,{key:i,style:{background:i===0?DK.ink:'#fff',color:i===0?'#fff':DK.ink,padding:'26px 26px'}},
 dh('div',{style:{display:'flex',alignItems:'center',gap:12,marginBottom:14}},dh(DIcon,{n:r.icon,size:30,color:i===0?DK.or:DK.ink}),dh('span',{style:{fontSize:20,fontWeight:900}},window.t(r.title))),
 dh('div',{style:{fontSize:16,lineHeight:1.75,color:i===0?'rgba(255,255,255,.72)':DK.mut}},window.t(r.text))))),
 s.imgs&&s.imgs.map((x,i)=>dh('div',{key:i,style:{marginTop:28,overflow:'hidden',borderRadius:8}},dh('image-slot',{id:'block-'+x,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'}))));}
@@ -395,7 +395,23 @@ function DClosing({s}){const phone=window.__csPhone;
 return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.5fr) minmax(0,1fr)',gap:phone?32:64,alignItems:'end'}},
 dh(Reveal,null,dh('div',{style:{fontSize:15,fontWeight:800,letterSpacing:'.16em',color:DK.or,marginBottom:20}},window.t(s.kicker)),dh('h2',{style:{fontSize:'clamp(30px,4.2vw,54px)',lineHeight:1.22,fontWeight:900,margin:0,color:'#fff',textWrap:'balance'}},dhl(s.title))),
 dh(Reveal,{style:{borderTop:'3px solid '+DK.or,paddingTop:20}},dh('div',{style:{fontSize:18,fontWeight:900,color:'#fff',marginBottom:10}},window.t(s.nextTitle)),dh('div',{style:{fontSize:16,lineHeight:1.75,color:'rgba(255,255,255,.72)'}},window.t(s.next))));}
-const DTYPES={cover:DCover,summary:DSummary,bars:DBars,chapter:DChapter,steps:DSteps,rings:DRings,compare:DCompare,dots:DDots,tiles:DTiles,questions:DQuestions,cols:DCols,images:DImages,list:DList,shift:DShift,cards:DCards,decisions:DDecisions,process:DProcess,block:DBlock,closing:DClosing};
+function DCase({s}){const phone=window.__csPhone;const [ref,on]=useInView();
+const cell=(lab,txt,hl)=>txt?dh(Reveal,{key:lab,style:{background:'#fff',padding:'20px 22px',borderLeft:'3px solid '+(hl?DK.or:DK.g1)}},dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.1em',color:hl?DK.or:DK.g2,marginBottom:8}},window.t(lab)),dh('div',{style:{fontSize:16,lineHeight:1.75,color:hl?DK.ink:DK.mut}},window.t(txt))):null;
+const cells=[cell('Problem',s.problem),cell('Decision',s.decision,true),cell('Trade-off',s.tradeoff),cell('Solution',s.solution)].filter(Boolean);
+return dh('div',null,
+dh('div',{style:{display:'flex',alignItems:'baseline',gap:16,marginBottom:14}},dh('span',{style:dNum('clamp(48px,6vw,80px)',DK.or)},s.num),dh('span',{style:{fontSize:15,fontWeight:800,letterSpacing:'.14em',color:DK.g2}},window.t(s.tag))),
+dh('h2',{style:{fontSize:'clamp(26px,3.4vw,42px)',lineHeight:1.25,fontWeight:900,margin:0,color:DK.ink,textWrap:'balance'}},dhl(s.title)),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat(2,minmax(0,1fr))',gap:14,marginTop:32}},cells),
+dh('div',{ref,style:{display:'flex',flexDirection:phone?'column':'row',alignItems:phone?'flex-start':'center',gap:phone?10:28,background:DK.ink,color:'#fff',padding:'clamp(22px,2.6vw,32px)',marginTop:14}},
+dh('div',{style:{display:'flex',alignItems:'baseline',gap:10,flexShrink:0}},dh('span',{style:dNum('clamp(40px,4.6vw,58px)',DK.or)},s.statPrefix||'',typeof s.stat==='number'?dh(CountUp,{to:s.stat,on,suffix:s.statSuffix||'',dur:1100}):s.stat),s.statUnit&&dh('span',{style:{fontSize:16,fontWeight:800}},window.t(s.statUnit))),
+dh('div',{style:{fontSize:16,lineHeight:1.7,color:'rgba(255,255,255,.78)',borderLeft:phone?'none':'1px solid rgba(255,255,255,.2)',paddingLeft:phone?0:28}},dh('span',{style:{fontWeight:800,color:'#fff'}},window.t('Result')+'　'),window.t(s.result))),
+(s.imgs||[]).map((x,i)=>dh('div',{key:i,style:{marginTop:24,overflow:'hidden',borderRadius:8}},dh('image-slot',{id:'block-'+x,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'}))),
+s.block&&dh('div',{style:{marginTop:28}},CaseBlock(s.block,0,'deck')));}
+function DQuote({s}){return dh(Reveal,{style:{maxWidth:900}},
+dh('div',{style:dNum(120,DK.or),'aria-hidden':true},'“'),
+dh('blockquote',{style:{margin:'-40px 0 0',fontSize:'clamp(22px,2.6vw,32px)',lineHeight:1.55,fontWeight:700,color:DK.ink,textWrap:'pretty'}},window.t(s.quote)),
+dh('div',{style:{marginTop:22,fontSize:16,fontWeight:800,color:DK.mut}},'— '+window.t(s.by)));}
+const DTYPES={cover:DCover,summary:DSummary,bars:DBars,chapter:DChapter,steps:DSteps,rings:DRings,compare:DCompare,dots:DDots,tiles:DTiles,questions:DQuestions,cols:DCols,images:DImages,list:DList,shift:DShift,cards:DCards,decisions:DDecisions,process:DProcess,block:DBlock,closing:DClosing,case:DCase,quote:DQuote};
 function DeckSection({deck,narrow}){const phone=window.__csPhone;DK.or=deck.accent||'#F25C0A';
 return dh('div',{style:{fontFamily:"'Albert Sans','Noto Sans TC',sans-serif"}},deck.sections.map((s,i)=>{const dark=!!s.dark;const C=DTYPES[s.type];
 return dh('section',{key:i,style:{background:dark?DK.ink:(s.white?'#fff':DK.bg),color:dark?'#fff':DK.ink,position:'relative',borderTop:'1px solid '+(dark?DK.ink:'#E3DFDA')}},
