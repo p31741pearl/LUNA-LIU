@@ -373,14 +373,14 @@ dh('div',{style:{display:'flex',alignItems:'center',justifyContent:'space-betwee
 dh('div',{style:{fontSize:'clamp(19px,1.8vw,22px)',fontWeight:900,lineHeight:1.4,color:DK.ink,marginBottom:10}},window.t(x.title)),
 dh('div',{style:{fontSize:16,lineHeight:1.75,color:DK.mut}},window.t(x.text))))));}
 function DDecisions({s}){const phone=window.__csPhone;
-return dh('div',null,dh(DHead,{s}),s.items.map((x,i)=>{const img=!!x.img;
+return dh('div',null,dh(DHead,{s}),s.items.map((x,i)=>{const img=!!(x.img||x.media);
 return dh(Reveal,{key:i,style:{display:'grid',gridTemplateColumns:phone||!img?'1fr':'minmax(0,1fr) minmax(0,1.15fr)',gap:phone?24:48,alignItems:'center',padding:'44px 0',borderTop:'1px solid '+DK.line,marginTop:i?0:40}},
 dh('div',null,dh('div',{style:{display:'flex',alignItems:'baseline',gap:14,marginBottom:14}},dh('span',{style:dNum(28,DK.or)},'0'+(i+1)),dh('span',{style:{fontSize:13,fontWeight:800,letterSpacing:'.14em',color:DK.g2}},window.t('DECISION'))),
 dh('div',{style:{fontSize:'clamp(22px,2.3vw,28px)',fontWeight:900,lineHeight:1.35,color:DK.ink,marginBottom:20,textWrap:'balance'}},window.t(x.title)),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone||img?'1fr':'1fr 1fr',gap:14}},
 dh('div',{style:{background:'#fff',padding:'18px 20px',borderLeft:'3px solid '+DK.or}},dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.1em',color:DK.or,marginBottom:6}},window.t('What I decided')),dh('div',{style:{fontSize:16,lineHeight:1.7,color:DK.ink}},window.t(x.decision))),
 dh('div',{style:{background:'#fff',padding:'18px 20px',borderLeft:'3px solid '+DK.g1}},dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.1em',color:DK.g2,marginBottom:6}},window.t('What it cost')),dh('div',{style:{fontSize:16,lineHeight:1.7,color:DK.mut}},window.t(x.tradeoff))))),
-img&&dh('div',{style:{overflow:'hidden',borderRadius:8}},dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'})));}));}
+img&&(x.media?dh('div',{style:{overflow:'hidden',borderRadius:8,aspectRatio:x.mediaRatio||'16/9',background:'#F4F4F6'}},dh(LazyVideo,{src:x.media,poster:x.poster,label:window.t(x.title)})):dh('div',{style:{overflow:'hidden',borderRadius:8}},dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:'contain','natural-ratio':'',placeholder:'Add illustration'}))));}));}
 function DProcess({s}){const phone=window.__csPhone;
 return dh('div',null,dh(DHead,{s}),
 dh('ol',{style:{listStyle:'none',padding:0,margin:'40px 0 0',display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.steps.length+',minmax(0,1fr))',gap:phone?10:0}},s.steps.map((x,i)=>dh(Reveal,{key:i,as:'li',style:{position:'relative',padding:phone?'0 0 0 44px':'0 14px 0 0'}},
