@@ -6,6 +6,8 @@ window.SITE_LANG=new URLSearchParams(window.location.search).get('lang')==='zh'?
 window.ZH_TEXT={
 // ---- Site variant (data.js) ----
 // ?focus=visual variant, plus the beeinventor, twycc, ava-festive and dugu projects
+'**The situation:** A hotel client wanted an AI agent to take restaurant bookings. First, we needed to know how human staff handle the calls.\n\n**My role:** I used AI to detect each call’s steps, decided how the report presents them, then rewrote the internal report as the story below.':'**情境**：飯店客戶想讓 AI 接手餐廳訂位，我們要先知道真人客服怎麼接電話。\n\n**我的角色**：用 AI 逐通偵測步驟，決定報告的呈現方式，再把內部報告改寫成下方這篇報導。',
+'I turned 11,100 calls to a hotel’s reservation line into a report for the team, then into a story anyone can read.':'我把飯店訂位專線的 11,100 通電話，整理成給團隊的報告，再改寫成人人都看得懂的報導。',
 'Changed bookings are the easiest to get wrong, yet staff read them back the least':'修改訂位最容易出錯，真人客服卻最少覆述',
 'When guests call about an existing booking, the first steps are the same whether they want to change, cancel or confirm it: give a name or number, wait while staff look it up, and hear the booking read out. So the AI agent doesn’t need three separate flows. It shares one “find the booking” step, then branches by what the guest wants. The meeting slides draw it this way.':'已經有訂位的客人打來，不論要修改、取消還是確認，前幾步都一樣：報上姓名或電話、等客服查詢、聽客服說明訂位內容。所以 AI 不用做三套流程，前段共用「查詢訂位」，之後再依客人的來意分岔。會議簡報就是這樣畫的。',
 'The difference is in the last step. When a booking changes, the date, time or number of guests is new, so it most needs to be read back. Yet staff read it back in only 20% of change calls, half as often as when guests simply confirm.':'差別在最後一步。修改訂位時，日期、時間或人數都換了，最需要再唸一次給客人確認。但真人客服只有 20% 會覆述，只有確認訂位時的一半。',
@@ -82,10 +84,8 @@ window.ZH_TEXT={
 'Data Visualization':'數據視覺化',
 'Hotel Reservation Call Analysis':'飯店訂位專線通話分析',
 'Turning 11,100 phone calls into charts a team can act on':'把 11,100 通電話，變成團隊能直接討論的圖表',
-'A hotel client wanted an AI voice agent to take restaurant bookings. I turned its reservation line’s calls into a report and slides that show how real staff handle a booking, step by step and by the numbers.':'飯店客戶想讓 AI 語音客服接手餐廳訂位。我把訂位專線的通話整理成報告和簡報，用步驟和數字呈現真人客服實際上怎麼完成一筆訂位。',
 '• Decided how the HTML report presents the information, and at what level of detail\n• Designed the report: steps, percentages and comparisons\n• Designed the slides presented in meetings with the hotel\n• Used AI to detect steps and situations in each call':'• 決定資訊在 HTML 報告上的呈現方式與顆粒度\n• 設計報告的步驟、比例與比較圖表\n• 設計和飯店開會時報告的簡報\n• 用 AI 偵測每通電話出現的步驟與情境',
 'PM · LLM engineers · Hotel team':'PM · LLM 工程師 · 飯店團隊',
-'**The situation:** Before the AI agent could take bookings, the team needed to know how human staff actually handle them, and which rules the hotel still had to confirm.\n\n**My approach:** I used AI to detect, call by call, which steps and situations appeared. I decided how to present the information in the HTML report and at what level of detail, so the PM, engineers and the hotel could read it at a glance.\n\n**The result:** An interactive report and a short deck, used in meetings with the hotel to agree on the booking flow and the open questions.':'**情境**：讓 AI 接手訂位之前，團隊要先知道真人客服實際上怎麼處理訂位，以及哪些規則還需要飯店確認。\n\n**做法**：我用 AI 逐通偵測每通電話出現了哪些步驟和情境。資訊在 HTML 報告上要怎麼呈現、細到什麼程度，則由我決定，讓 PM、工程師和飯店一眼就看得懂。\n\n**結果**：一份互動式報告和一份精簡簡報，用在和飯店的會議上，確認訂位流程和待決定的問題。',
 'calls':'通',
 'Two exhibition backdrops that explain an AI voice service in one look':'兩面展覽背板，一眼看懂 AI 語音服務',
 'Key Visual · Information Design':'主視覺 · 資訊設計',

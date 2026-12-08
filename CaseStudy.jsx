@@ -298,8 +298,8 @@ const dark=!!project.dark;window.__csDark=dark;
 const narrow=vw<820;
 const {Button}=window.LunaLiuDesignSystem_29754e;
 return React.createElement('div',{ref:rootRef,style:dark?{...CASE_DARK_VARS,background:'var(--surface)',color:'var(--text)',colorScheme:'dark',minHeight:'100%'}:undefined},
-React.createElement('section',{style:{padding:narrow?'32px 20px 72px':'56px 48px 96px',maxWidth:1120,margin:'0 auto',display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'240px minmax(0,1fr)',gap:narrow?32:56,alignItems:'start',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
-React.createElement('div',{style:{position:narrow?'static':'sticky',top:56,minHeight:narrow?0:'calc(100vh - 112px)',display:'flex',flexDirection:'column',gap:narrow?12:20}},
+React.createElement('section',{style:{padding:narrow?(project.story?'32px 20px 40px':'32px 20px 72px'):(project.story?'56px 48px 48px':'56px 48px 96px'),maxWidth:1120,margin:'0 auto',display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'240px minmax(0,1fr)',gap:narrow?32:56,alignItems:'start',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
+React.createElement('div',{style:{position:narrow?'static':'sticky',top:56,minHeight:(narrow||project.story)?0:'calc(100vh - 112px)',display:'flex',flexDirection:'column',gap:narrow?12:20}},
 React.createElement('div',{style:{fontSize:26,fontWeight:600,letterSpacing:'-0.02em',color:'var(--ink-900)',lineHeight:1.3}},project.title),
 SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
 project.timelineFirst?SideItem('Timeline',project.timeline):SideItem('Platform',project.platform),
