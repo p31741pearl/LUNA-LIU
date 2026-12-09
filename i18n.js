@@ -524,7 +524,7 @@ window.ZH_TEXT={
 'More than 15 page designs, from About and Products to Technology and the blog.':'超過 15 頁的設計稿，從關於我們、產品到技術和部落格。',
 'Color scales and button specs, with five states and two sizes, so engineers build every page the same way.':'色階和按鈕規範，包含五種狀態和兩種尺寸，讓工程師每一頁都照同一套標準做。',
 'Storyboards':'分鏡',
-'Before animating, I drew every scene by hand, with the narration above and the camera and motion notes below.':'動畫開始前，我先手繪每一個畫面，上方寫旁白，下方寫鏡頭和動態的說明。',
+'Before animating, I drew every scene by hand, with the narration above and the camera and motion notes below. The storyboards also let me align with the client contact on how the video would look, before any animation was made.':'動畫開始前，我先手繪每一個畫面，上方寫旁白，下方寫鏡頭和動態的說明。畫出分鏡也是為了先和客戶窗口對齊想像，確認方向後再開始做動畫。',
 'DasLoop storyboard: it opens with a site manager’s question, walks through each feature, then shows an alert stopping a worker from entering a danger zone.':'DasLoop 分鏡：先拋出工地管理者的疑問，再逐一呈現每項功能，最後用警報阻止工人走進危險區域。',
 'DasTrack storyboard: a near-collision on site, then the warning that prevents it.':'DasTrack 分鏡：先呈現工地差點發生的碰撞，再說明警示怎麼避免它。',
 'DasPower storyboard: data travels from the clamp to the cloud, then becomes charts.':'DasPower 分鏡：數據從電流計傳到雲端，最後變成圖表。',
