@@ -119,8 +119,8 @@ window.ZH_TEXT={
 'A card beside the speaker shows guests which phrase to say.':'音箱旁的桌卡，告訴房客要說哪一句話。',
 'HOLIDAY ANIMATIONS':'節慶動畫',
 'A different theme __for every holiday__':'每個節慶，__一個專屬主題__',
-'MEDITATION ANIMATION':'冥想動畫',
-'A slower pace __for relaxing__':'放慢節奏，__陪房客放鬆__',
+
+
 'WHAT TIES THEM TOGETHER':'串起它們的關鍵',
 'The card invites guests to speak, __and the animation rewards them.__':'桌卡邀請房客開口，__動畫回饋他們的那一句話。__',
 'Animated in After Effects.':'動畫用 After Effects 製作。',
@@ -128,6 +128,9 @@ window.ZH_TEXT={
 'A flyer on __AI outbound calling__':'一張說明 __AI 外撥__的傳單',
 'For visitors who want the details, the flyer explains AI outbound calling for clinics: five use cases at the top, and the four steps of how it works below.':'給想了解更多的參觀者。傳單說明醫療院所的 AI 外撥服務：上方是五種應用情境，下方是 AI 外撥的四個步驟。',
 'Flyer: AI outbound calling for hospitals and clinics.':'傳單：醫療院所的 AI 外撥應用。',
+'EVERYDAY MOMENTS':'日常情境',
+'Beyond holidays, __animations for everyday moments__':'除了節慶，__也為日常情境設計動畫__',
+'I also designed animations for everyday situations in the room, such as a guided meditation that helps guests unwind.':'我也針對房間裡的日常情境設計體驗動畫，例如陪房客放鬆的冥想引導。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',

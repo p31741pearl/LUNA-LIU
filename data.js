@@ -159,7 +159,7 @@ oneLiner:'For the AVA in-room smart speaker, I designed holiday animations that 
 deck:{accent:'#F0642D',bg:'#F5F5F7',sections:[
 {type:'cols',dark:true,side:'OVERVIEW',kicker:'THE BRIEF',title:'A holiday story __in a few seconds__',cols:[['How it works','A guest says a phrase, such as “Hello AI, set off fireworks”, and the speaker plays a holiday animation.'],['The challenge','Each animation has to tell its story in a few seconds on a small screen.'],['The table card','A card beside the speaker shows guests which phrase to say.']]},
 {type:'block',white:true,side:'HOLIDAYS',kicker:'HOLIDAY ANIMATIONS',title:'A different theme __for every holiday__',block:{type:'text-image',items:[{pairIds:['ai-butler-festive-anim','ai-butler-festive-anim-2','ai-butler-festive-anim-3','ai-butler-festive-anim-4'],caption:'Moon Festival, fireworks, Songkran and afternoon tea.'}]}},
-{type:'block',side:'CALM',kicker:'MEDITATION ANIMATION',title:'A slower pace __for relaxing__',block:{type:'text-image',items:[{imgId:'ai-butler-wellness-video',natural:true,caption:'Meditation animation for the AVA smart speaker.'}]}},
+{type:'block',side:'EVERYDAY',kicker:'EVERYDAY MOMENTS',title:'Beyond holidays, __animations for everyday moments__',text:'I also designed animations for everyday situations in the room, such as a guided meditation that helps guests unwind.',block:{type:'text-image',items:[{imgId:'ai-butler-wellness-video',natural:true,caption:'Meditation animation for the AVA smart speaker.'}]}},
 {type:'closing',dark:true,side:'THE CHANGE',kicker:'WHAT TIES THEM TOGETHER',title:'The card invites guests to speak, __and the animation rewards them.__',nextTitle:'Tools',next:'Animated in After Effects.'}
 ]},
 blocks:[]},
