@@ -28,7 +28,7 @@ window.ZH_TEXT={
 'Animate in After Effects':'用 After Effects 做動畫',
 'Everything, from the script and storyboard to the final animation, for all three videos.':'三支影片從腳本、分鏡到最後的動畫，全部由我負責。',
 'IN ONE LINE':'一句話總結',
-'Technology viewers can’t see, __shown one picture at a time.__':'觀眾看不見的技術，__一個畫面一個畫面地講清楚。__',
+'Visuals that simplify, __turning dry technology into information anyone can follow.__':'用⁠視⁠覺⁠化⁠繁⁠為⁠簡，__把⁠生⁠硬⁠的⁠技⁠術轉⁠譯⁠成⁠易⁠懂⁠的⁠資⁠訊。__',
 'Illustrator for the visuals, After Effects for the animation.':'畫面用 Illustrator，動畫用 After Effects。',
 'THE BRIEF':'任務',
 'A climate march, __explained card by card__':'一場氣候遊行，__一張圖卡一張圖卡地說清楚__',
