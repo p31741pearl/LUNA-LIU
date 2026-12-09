@@ -49,7 +49,7 @@ window.ZH_TEXT={
 'Laying out long copy __as explainer cards that are easy to read__':'用⁠排⁠版⁠把⁠長⁠篇⁠文⁠案，__做⁠成⁠好⁠讀⁠好⁠懂⁠的懶⁠人⁠包⁠圖⁠卡__',
 'ASSETS BY PLATFORM':'各平台素材',
 'Visuals made to fit __each social platform__':'針⁠對⁠不⁠同⁠社⁠群⁠平⁠台，__製⁠作⁠合⁠適⁠的⁠視⁠覺⁠素⁠材__',
-'Demands, data and a call to action, __all reading as one series.__':'訴求、數據和行動呼籲，__看起來都是同一個系列。__',
+'Easy to read, __and consistent across the whole series.__':'兼⁠顧⁠易⁠讀⁠性，__也⁠維⁠持⁠整⁠個⁠系⁠列⁠的視⁠覺⁠一⁠致⁠性⁠。__',
 'Volunteer designer for the cards and illustrations, 2021.':'2021 年，擔任圖卡和插圖的志工設計師。',
 'RESULTS':'成效',
 'One video reached __16,000 views__ in three weeks':'一支影片三週內__觀看 1.6 萬次__',
