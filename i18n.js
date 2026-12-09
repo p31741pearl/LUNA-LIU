@@ -131,6 +131,18 @@ window.ZH_TEXT={
 'EVERYDAY MOMENTS':'日常情境',
 'Beyond holidays, __animations for everyday moments__':'除了節慶，__也為日常情境設計動畫__',
 'I also designed animations for everyday situations in the room, such as a guided meditation that helps guests unwind.':'我也針對房間裡的日常情境設計體驗動畫，例如陪房客放鬆的冥想引導。',
+'Turn data into charts people read at a glance':'把數據變成一眼看懂的圖表',
+'Call Analysis':'通話分析',
+'Turned 11,100 booking calls into an interactive report and a data story page, deciding which questions to answer and which charts to use':'把 11,100 通訂位電話整理成互動報告和數據報告網頁，決定要回答哪些問題、用哪種圖表',
+'From script and storyboard to animation':'從腳本、分鏡做到動畫',
+'Made three product explainers on my own, turning sensing and data viewers can’t see into pictures':'獨立完成三支產品介紹動畫，把看不見的感測和數據變成畫面',
+'Key Visuals & Series':'主視覺與系列設計',
+'Carry one visual system across a whole series':'用一套視覺系統做出整個系列',
+'Turned a climate march’s demands, data and call to action into one series of social cards and a story template':'把氣候遊行的訴求、數據和行動呼籲，做成一整個系列的社群圖卡和限動模板',
+'Science Communication & AI':'科普內容與 AI',
+'Explain a topic in two minutes, made faster with AI':'用兩分鐘講清楚一個主題，並用 AI 加快製作',
+'Dugu':'度菇',
+'Started a channel from zero; one video reached 16,000 views in three weeks, with visuals built using Claude':'從零開始經營頻道，一支影片三週觀看 1.6 萬次，畫面用 Claude 製作',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
