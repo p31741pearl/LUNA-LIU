@@ -11,4 +11,4 @@ React.createElement('a',{href:'mailto:pearl880517@gmail.com',style:{...link,colo
 )
 );
 }
-window.Contact=Contact;
+window.SiteContact=Contact;
