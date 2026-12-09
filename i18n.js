@@ -536,7 +536,7 @@ window.ZH_TEXT={
 'Series Key Visual':'系列主視覺',
 'Illustration':'插畫',
 'TWYCC Youth Climate March Social Cards':'TWYCC 青年氣候遊行社群圖卡',
-'Making a climate march’s message clear, one card at a time':'一張一張，把氣候遊行的訊息講清楚',
+'Balancing words and images to get a climate march’s demands across':'調⁠配⁠圖⁠文⁠比⁠例，把⁠氣⁠候⁠遊⁠行⁠的⁠訴⁠求⁠說⁠清⁠楚',
 'As a volunteer designer for the Taiwan Youth Climate Coalition, I turned the march’s copy into social cards and illustrations, from series covers to demands, data and a story template people could fill in.':'我以志工身分為台灣青年氣候聯盟設計社群圖卡和插畫，把遊行的文案變成系列封面、訴求、數據圖卡，以及讓大家自己填寫的限時動態模板。',
 '• Designed the social cards and illustrations\n• Decided how to present each piece of copy visually\n• Kept every card within one visual system':'• 設計社群圖卡與插畫\n• 從文案思考每一則內容要怎麼呈現\n• 讓每張圖卡維持同一套視覺系統',
 'Taiwan Youth Climate Coalition (volunteer)':'台灣青年氣候聯盟（志工）',
