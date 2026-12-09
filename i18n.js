@@ -13,7 +13,7 @@ window.ZH_TEXT={
 'person, start to finish':'個人從頭做到尾',
 'Script, storyboard, visuals and animation, all made on my own.':'腳本、分鏡、畫面和動畫，全部自己完成。',
 'THREE VIDEOS':'三支影片',
-'One device per video, __one idea per line of narration__':'一支影片講一個設備，__每句旁白配一個畫面__',
+'One video per product, __from use case to features__':'一支影片，講完一個產⁠品的__使用情境與功能__',
 'Turning invisible technology __into pictures__':'把看不見的技術，__變成畫面__',
 'I planned one visual idea for each line of narration.':'我替每一句旁白，規劃一個畫面。',
 'Opens with a site manager’s question, then shows an alert stopping a worker from entering a danger zone.':'從工地主任的提問開場，最後用警示攔下要走進危險區的工人。',
