@@ -56,7 +56,7 @@ window.ZH_TEXT={
 'The channel started from zero a little over a month ago. Most views came from YouTube recommending the videos to people who didn’t follow the channel yet.':'頻道從零開始，經營才一個多月。大部分觀看來自 YouTube 把影片推薦給還沒訂閱的人。',
 'Start from a question __viewers already have__':'從觀眾__本來就有的疑問__開始',
 'Many people walk past birds every day without knowing what they are. Each video answers one question in about two minutes.':'很多人每天經過鳥，卻不知道牠們是誰。每支影片用大約兩分鐘，回答一個問題。',
-'Three videos, __three questions__':'三支影片，__三個問題__',
+'Starting with birds people see __right outside their door__':'從⁠出⁠門⁠最⁠常⁠見⁠的⁠鳥⁠講⁠起，__讓⁠觀⁠眾⁠更⁠有⁠共⁠鳴__',
 'A channel I run __on my own, with AI__':'一個人經營的頻道，__搭配 AI 完成__',
 'Pick a question viewers have':'挑一個觀眾有的疑問',
 'Plan the story':'規劃故事',
