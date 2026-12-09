@@ -31,7 +31,7 @@ window.ZH_TEXT={
 'Visuals that simplify, __turning dry technology into information anyone can follow.__':'用⁠視⁠覺⁠化⁠繁⁠為⁠簡，__把⁠生⁠硬⁠的⁠技⁠術轉⁠譯⁠成⁠易⁠懂⁠的⁠資⁠訊。__',
 'Illustrator for the visuals, After Effects for the animation.':'畫面用 Illustrator，動畫用 After Effects。',
 'THE BRIEF':'任務',
-'A climate march, __explained card by card__':'一場氣候遊行，__一張圖卡一張圖卡地說清楚__',
+'Building on the “graduation” theme, __a clear visual frame for every message__':'用⁠「⁠畢⁠業⁠典⁠禮⁠」⁠主⁠題，__建⁠立⁠清⁠楚⁠的⁠資⁠訊⁠視⁠覺⁠框⁠架__',
 'The march':'遊行',
 'The second Youth Climate March, on September 25, 2021, themed as a graduation ceremony for high-carbon industries.':'2021 年 9 月 25 日的第二屆青年氣候大遊行，主題是高碳產業的畢業典禮。',
 'The job':'要做的事',
