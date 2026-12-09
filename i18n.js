@@ -20,7 +20,7 @@ window.ZH_TEXT={
 'Opens on a near-collision on site, then shows how the warning prevents it.':'從工地差點發生的碰撞開場，再呈現警示怎麼避免它。',
 'Data travels from the clamp to the gateway and the cloud, then turns into charts.':'數據從電流鉤表傳到閘道器和雲端，最後變成圖表。',
 'HAND-DRAWN STORYBOARDS':'手繪分鏡',
-'Every scene __drawn by hand first__':'每一幕，__先用手畫出來__',
+'Sketch every scene first, __to check the transitions flow__':'先⁠畫⁠出⁠每⁠一⁠幕，__確⁠認⁠銜⁠接⁠是⁠否⁠流⁠暢__',
 'From script __to final animation__':'從腳本，__到完成的動畫__',
 'Write the script':'寫腳本',
 'Draw the storyboard':'畫分鏡',
