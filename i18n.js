@@ -143,6 +143,7 @@ window.ZH_TEXT={
 'Design responsive pages and hand them off to engineers':'設計響應式網頁，並交付工程師實作',
 'Designed 15+ pages, component specs and diagrams that explain voice AI, for both desktop and mobile':'設計 15 頁以上的版面、元件規範和解釋語音 AI 的圖解，涵蓋桌機和手機',
 'Aiello Website':'Aiello 官網',
+'Turning insights from 11,100 real booking calls into information anyone can read':'把⁠ ⁠1⁠1⁠,⁠1⁠0⁠0⁠ ⁠通⁠真⁠實⁠通⁠話⁠的⁠洞⁠察，整⁠理⁠成⁠易⁠讀⁠好⁠懂⁠的⁠資⁠訊',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
@@ -487,7 +488,6 @@ window.ZH_TEXT={
 '• Decided how the HTML report presents the information, and at what level of detail\n• Designed the slides presented in meetings with the hotel\n• Decided the structure, message and chart type of every section in the web report\n• Used AI to detect steps in each call, and to design and build the web report':'• 決定資訊在 HTML 報告上的呈現方式與顆粒度\n• 設計和飯店開會時報告的簡報\n• 決定網頁報告每一段的結構、重點和圖表形式\n• 用 AI 偵測每通電話的步驟，並完成網頁報告的視覺設計與製作',
 '**The situation:** A hotel client wanted an AI agent to take restaurant bookings. First, we needed to find the patterns that repeat across human calls, so the AI could follow them.\n\n**My role:** I decided what the data should answer and how to present it. Then, as an experiment, I used AI for the whole visual execution: every chart, icon and layout in the report below.':'**情境**：飯店客戶想讓 AI 接手餐廳訂位，我們要先從真人通話中找出一再重複的模式，讓 AI 照著走。\n\n**我的角色**：決定數據要回答什麼、怎麼呈現。下方這份報告，則嘗試把視覺執行全部交給 AI，包括每一張圖表、icon 和版面。',
 'The interactive HTML report I gave the PM and engineers, and the four slides used in the meeting with the hotel.':'當時交給 PM 和工程師的互動式 HTML 報告，以及和飯店開會用的四頁簡報。',
-'How do we get an AI to handle a booking call as smoothly as human staff?':'如何讓 AI 像真人客服一樣，順利接完一通訂位電話？',
 'About the data':'關於這份資料',
 'Turned 11,100 reservation calls into a data report and slides the team and hotel could act on':'把 11,100 通訂位電話，整理成團隊和飯店能直接討論的數據報告與簡報',
 'Data Visualization':'數據視覺化',
