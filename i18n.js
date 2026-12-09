@@ -118,7 +118,7 @@ window.ZH_TEXT={
 'The table card':'桌卡',
 'A card beside the speaker shows guests which phrase to say.':'音箱旁的桌卡，告訴房客要說哪一句話。',
 'HOLIDAY ANIMATIONS':'節慶動畫',
-'Moon Festival, fireworks, __Songkran and afternoon tea__':'中秋、煙火、__潑水節和下午茶__',
+'A different theme __for every holiday__':'每個節慶，__一個專屬主題__',
 'MEDITATION ANIMATION':'冥想動畫',
 'A slower pace __for relaxing__':'放慢節奏，__陪房客放鬆__',
 'WHAT TIES THEM TOGETHER':'串起它們的關鍵',
