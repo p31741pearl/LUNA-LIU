@@ -46,7 +46,7 @@ window.ZH_TEXT={
 'Duotone photos':'雙色調照片',
 'SERIES COVERS':'系列封面',
 'Series covers and __the key visual__':'系列封面和__主視覺__',
-'Turning copy __into cards__':'把文案，__變成圖卡__',
+'Laying out long copy __as explainer cards that are easy to read__':'用⁠排⁠版⁠把⁠長⁠篇⁠文⁠案，__做⁠成⁠好⁠讀⁠好⁠懂⁠的懶⁠人⁠包⁠圖⁠卡__',
 'A TEMPLATE TO FILL IN':'填寫用的模板',
 'A story template __supporters fill in themselves__':'一張讓支持者__自己填寫__的限時動態模板',
 'Demands, data and a call to action, __all reading as one series.__':'訴求、數據和行動呼籲，__看起來都是同一個系列。__',
