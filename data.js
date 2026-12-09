@@ -268,7 +268,7 @@ career:{'Aiello':'Built design infrastructure for four hardware–software and S
 // ?focus=visual: BeeInventor explainers, TWYCC social cards, the bird science channel and AVA holiday animations, for motion / information design roles.
 if(focus==='visual') return {
 caps:'visual',
-order:['beeinventor','twycc','mhr-calls','dugu','aiello-web','aiello-expo','ava-festive'],
+order:['beeinventor','mhr-calls','aiello-web','aiello-expo','ava-festive','twycc','dugu'],
 pairs:true,
 contactLine:'Open to motion graphics and information design roles. Happy to walk through any project in detail.',
 headline:'Making complex\ninformation clear.',
