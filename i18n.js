@@ -97,7 +97,6 @@ window.ZH_TEXT={
 'Visitors walk past a booth in seconds, so the backdrop has to explain the service before anyone asks.':'參觀者經過攤位只有幾秒，背板要在有人開口問之前，就說清楚這項服務。',
 'My approach':'我的做法',
 'A headline readable from a distance, grouped details up close, then the numbers at the bottom.':'遠處看得到的大標題，靠近後的分組細節，最後是底部的數字。',
-'The results figures came from the company. The illustrations were adapted from stock assets.':'成效數字由公司提供。插圖以素材修改而成。',
 'READING ORDER':'閱讀順序',
 'Three distances, __three layers of information__':'三種距離，__三層資訊__',
 'A headline you can read from afar':'遠處就看得到的標題',
