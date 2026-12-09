@@ -139,10 +139,10 @@ window.ZH_TEXT={
 'Key Visuals & Series':'主視覺與系列設計',
 'Carry one visual system across a whole series':'用一套視覺系統做出整個系列',
 'Turned a climate march’s demands, data and call to action into one series of social cards and a story template':'把氣候遊行的訴求、數據和行動呼籲，做成一整個系列的社群圖卡和限動模板',
-'Science Communication & AI':'科普內容與 AI',
-'Explain a topic in two minutes, made faster with AI':'用兩分鐘講清楚一個主題，並用 AI 加快製作',
-'Dugu':'度菇',
-'Started a channel from zero; one video reached 16,000 views in three weeks, with visuals built using Claude':'從零開始經營頻道，一支影片三週觀看 1.6 萬次，畫面用 Claude 製作',
+'Web & UI/UX Design':'網頁與 UI/UX 設計',
+'Design responsive pages and hand them off to engineers':'設計響應式網頁，並交付工程師實作',
+'Designed 15+ pages, component specs and diagrams that explain voice AI, for both desktop and mobile':'設計 15 頁以上的版面、元件規範和解釋語音 AI 的圖解，涵蓋桌機和手機',
+'Aiello Website':'Aiello 官網',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
