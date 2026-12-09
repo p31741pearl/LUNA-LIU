@@ -121,7 +121,7 @@ window.ZH_TEXT={
 
 
 'WHAT TIES THEM TOGETHER':'串起它們的關鍵',
-'The card invites guests to speak, __and the animation rewards them.__':'桌卡邀請房客開口，__動畫回饋他們的那一句話。__',
+'Holiday or meditation, __every animation gives guests clear feedback.__':'無⁠論⁠節⁠慶⁠或⁠冥⁠想，__動⁠畫⁠都⁠要⁠給⁠房⁠客清⁠晰⁠的⁠回⁠饋⁠。__',
 'Animated in After Effects.':'動畫用 After Effects 製作。',
 'TAKEAWAY FLYER':'帶走的傳單',
 'A flyer on __AI outbound calling__':'一張說明 __AI 外撥__的傳單',
