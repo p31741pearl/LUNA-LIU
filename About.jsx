@@ -31,12 +31,12 @@ React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans
 React.createElement('div',{style:{fontSize:16,lineHeight:1.6,color:'var(--text)',textWrap:'pretty'}},React.createElement('span',{style:{fontWeight:600,display:'block',marginBottom:2}},c.co),window.t((window.SITE_VARIANT.career||{})[c.co]||c.d))
 ))),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:'var(--text-muted)',marginBottom:12}},window.t('Tools')),
-React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:28}},tools.map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:12}},t))),
+React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:28}},(window.SITE_VARIANT.aboutTools||tools).map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:12}},t))),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:'var(--text-muted)',marginBottom:12}},window.t('Languages')),
 React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:64}},languages.map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:12}},window.t(t)))),
 
 React.createElement('h2',{style:{fontSize:20,fontWeight:600,letterSpacing:'-0.01em',marginBottom:28}},window.t('How I Work')),
-React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:20,marginBottom:64}},steps.map(s=>React.createElement('div',{key:s.n,style:{display:'flex',gap:20}},
+React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:20,marginBottom:64}},(window.SITE_VARIANT.aboutSteps||steps).map(s=>React.createElement('div',{key:s.n,style:{display:'flex',gap:20}},
 React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:14,color:'var(--primary-strong)',flexShrink:0,paddingTop:1}},s.n),
 React.createElement('div',null,
 React.createElement('div',{style:{fontSize:16,fontWeight:600,marginBottom:4}},window.t(s.title)),
