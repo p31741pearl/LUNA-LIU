@@ -393,7 +393,7 @@ s.imgs&&s.imgs.map((x,i)=>dh('div',{key:i,style:{marginTop:28,overflow:'hidden',
 function DBlock({s}){return dh('div',null,dh(DHead,{s}),dh('div',{style:{marginTop:s.title?32:0}},CaseBlock(s.block,0,'deck')));}
 function DClosing({s}){const phone=window.__csPhone;
 return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.5fr) minmax(0,1fr)',gap:phone?32:64,alignItems:'end'}},
-dh(Reveal,null,dh('div',{style:{fontSize:15,fontWeight:800,letterSpacing:'.16em',color:DK.or,marginBottom:20}},window.t(s.kicker)),dh('h2',{style:{fontSize:'clamp(30px,4.2vw,54px)',lineHeight:1.22,fontWeight:900,margin:0,color:'#fff',textWrap:'balance'}},dhl(s.title))),
+dh(Reveal,null,s.kicker&&dh('div',{style:{fontSize:15,fontWeight:800,letterSpacing:'.16em',color:DK.or,marginBottom:20}},window.t(s.kicker)),dh('h2',{style:{fontSize:'clamp(30px,4.2vw,54px)',lineHeight:1.22,fontWeight:900,margin:0,color:'#fff',textWrap:'balance'}},dhl(s.title))),
 dh(Reveal,{style:{borderTop:'3px solid '+DK.or,paddingTop:20}},dh('div',{style:{fontSize:18,fontWeight:900,color:'#fff',marginBottom:10}},window.t(s.nextTitle)),dh('div',{style:{fontSize:16,lineHeight:1.75,color:'rgba(255,255,255,.72)'}},window.t(s.next))));}
 function DCase({s}){const phone=window.__csPhone;const [ref,on]=useInView();
 const cell=(lab,txt,hl)=>txt?dh(Reveal,{key:lab,style:{background:'#fff',padding:'20px 22px',borderLeft:'3px solid '+(hl?DK.or:DK.g1)}},dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.1em',color:hl?DK.or:DK.g2,marginBottom:8}},window.t(lab)),dh('div',{style:{fontSize:16,lineHeight:1.75,color:hl?DK.ink:DK.mut}},window.t(txt))):null;
