@@ -154,6 +154,8 @@ window.ZH_TEXT={
 'Use viewer data to adjust how I plan each piece, and AI to make production faster. For example, tracking retention in the first 30 seconds of each bird video, and building the visuals with Claude.':'用觀眾數據調整內容規劃，用 AI 加快製作。例如追蹤鳥類影片前 30 秒的留存率，並用 Claude 製作畫面。',
 'A B2B hotel back office, covering reports, room status and task management, and a CMS':'B⁠2⁠B⁠ ⁠飯⁠店⁠後⁠台⁠系⁠統，涵⁠蓋⁠報⁠表⁠分⁠析、房⁠況⁠與⁠任⁠務⁠管⁠理⁠和⁠ ⁠C⁠M⁠S',
 'I designed the interface of the whole back office. I audited the components in the live product, built a design system defined by usage scenarios, then turned it into a tokenized component library with Figma MCP and Claude Code.':'我負責整套後台的介面設計。從線上產品盤點元件，建立依使用情境定義的設計系統，再用 Figma MCP 和 Claude Code 轉成 Token 化的元件庫。',
+'Voice user interface (VUI) design for an AI agent that takes hotel in-room dining orders':'V⁠U⁠I⁠ ⁠語⁠音⁠介⁠面⁠設⁠計，讓⁠ ⁠A⁠I⁠ ⁠接⁠手⁠飯⁠店⁠客⁠房⁠點⁠餐',
+'I own the UX of the AI voice flow: I analyze real call data for insights, then design the conversation flow, the AI’s service rules and the test scenarios.':'我負責 AI 語音流程的 UX，從真實通話資料分析出洞察，再設計對話流程、AI 的服務規則和測試情境。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
@@ -894,7 +896,6 @@ window.ZH_TEXT={
 '2 weeks → 1 day':'2 週 → 1 天',
 // AI voice agent rewrite (2026-11)
 'I redesigned the AI’s ordering conversations from real call data. Orders completed without a transfer rose from 0% to 95%, taking real work off hotel staff.':'我從真實通話資料重新設計 AI 的點餐對話，讓不用轉接真人就完成的訂單從 0% 提升到 95%，真正減輕飯店客服的負擔。',
-'Letting the AI finish in-room dining orders, instead of transferring every one to staff':'讓 AI 自己完成客房點餐，不再一聽到點餐就轉接真人',
 'Redesigned the AI voice agent’s ordering flow; orders completed without a transfer rose from 0% to 95%':'重新設計 AI 語音客服的點餐流程，不用轉接真人就完成的訂單從 0% 提升到 95%',
 'PM · Data analyst · Backend & LLM engineers · Sales':'PM · 數據分析師 · 後端與 LLM 工程師 · 業務',
 '• Led the ordering conversation design, defining the AI’s scope from real call data\n• Decided which cases the AI handles and which go to staff, and gave the PM the reasoning to convince hotels\n• Turned conversation issues into rules the AI follows and specs engineers build from\n• Built a validation method, using a Claude Skill to check what each AI reply was based on':'• 主導點餐對話流程設計，從真實通話資料定義 AI 的服務範圍\n• 決定哪些情境由 AI 完成、哪些交給真人，並整理理由讓 PM 說服飯店\n• 把對話問題轉成 AI 能執行的服務規則，以及工程能直接實作的規格\n• 建立驗證方法，用 Claude Skill 加快檢查 AI 回覆的依據',
