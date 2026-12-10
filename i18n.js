@@ -152,6 +152,8 @@ window.ZH_TEXT={
 'Decide whether the information works best as a chart, a motion sequence or a series of cards. For example, turning 11,100 calls into charts, or giving each line of narration its own scene.':'判斷資訊適合做成圖表、動畫，還是一系列圖卡。例如把 11,100 通電話做成圖表，或替每一句旁白規劃一個畫面。',
 'Build one visual frame, so every card, chart and spin-off reads as part of the same series. For example, carrying the “graduation” theme across all of the climate march cards.':'建立一套視覺框架，讓每張圖卡、圖表和衍生素材都像同一個系列。例如把「畢業典禮」主題延伸到氣候遊行的每一張圖卡。',
 'Use viewer data to adjust how I plan each piece, and AI to make production faster. For example, tracking retention in the first 30 seconds of each bird video, and building the visuals with Claude.':'用觀眾數據調整內容規劃，用 AI 加快製作。例如追蹤鳥類影片前 30 秒的留存率，並用 Claude 製作畫面。',
+'A B2B hotel back office, covering reports, room status and task management, and a CMS':'B⁠2⁠B⁠ ⁠飯⁠店⁠後⁠台⁠系⁠統，涵⁠蓋⁠報⁠表⁠分⁠析、房⁠況⁠與⁠任⁠務⁠管⁠理⁠和⁠ ⁠C⁠M⁠S',
+'I designed the interface of the whole back office. I audited the components in the live product, built a design system defined by usage scenarios, then turned it into a tokenized component library with Figma MCP and Claude Code.':'我負責整套後台的介面設計。從線上產品盤點元件，建立依使用情境定義的設計系統，再用 Figma MCP 和 Claude Code 轉成 Token 化的元件庫。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
@@ -801,7 +803,6 @@ window.ZH_TEXT={
 'Flagship Project':'代表作品',
 'AVA Smart Speaker Interaction System':'AVA 智慧音箱互動系統',
 // TMS case rewrite v2 (2026-11)
-'An interactive AI-built prototype in one week, helping sales win a Japanese listed group':'一週用 AI 做出可互動的提案原型，協助業務拿下日本上市金融集團',
 'I first turned a back office without standards into a design system and component library, then used it to build an interactive proposal prototype in one week, with a solution that met the client’s need without losing the product’s focus.':'我先把缺乏規範的後台整理成設計系統和元件庫，再用它在一週內做出可互動的提案原型，並提出兼顧客戶需求與產品定位的解法。',
 'Built an interactive AI prototype in one week on top of a new design system, helping sales win a Japanese listed group':'以新建立的設計系統為基礎，一週用 AI 做出可互動的原型，協助業務拿下日本上市金融集團',
 '• Reframed the client’s request with the PM and sales, proposing a solution that kept the product’s focus\n• Planned the prototype flow and limited the AI to building with the existing component library\n• Audited components from the live product and built a design system defined by usage scenarios\n• Turned the specs into design tokens and an HTML component library with Figma MCP and Claude Code':'• 和 PM、業務一起重新定義客戶需求，提出兼顧產品定位的折衷方案\n• 規劃原型的流程，並限定 AI 只能用既有的元件庫製作\n• 從線上產品盤點元件，建立以使用情境定義的設計系統\n• 用 Figma MCP 和 Claude Code，把規格轉成設計 token 和 HTML 元件庫',
