@@ -152,6 +152,12 @@ window.ZH_TEXT={
 'Decide whether the information works best as a chart, a motion sequence or a series of cards. For example, turning 11,100 calls into charts, or giving each line of narration its own scene.':'判斷資訊適合做成圖表、動畫，還是一系列圖卡。例如把 11,100 通電話做成圖表，或替每一句旁白規劃一個畫面。',
 'Build one visual frame, so every card, chart and spin-off reads as part of the same series. For example, carrying the “graduation” theme across all of the climate march cards.':'建立一套視覺框架，讓每張圖卡、圖表和衍生素材都像同一個系列。例如把「畢業典禮」主題延伸到氣候遊行的每一張圖卡。',
 'Use viewer data to adjust how I plan each piece, and AI to make production faster. For example, tracking retention in the first 30 seconds of each bird video, and building the visuals with Claude.':'用觀眾數據調整內容規劃，用 AI 加快製作。例如追蹤鳥類影片前 30 秒的留存率，並用 Claude 製作畫面。',
+'A B2B hotel back office, covering reports, room status and task management, and a CMS':'B⁠2⁠B⁠ ⁠飯⁠店⁠後⁠台⁠系⁠統，涵⁠蓋⁠報⁠表⁠分⁠析、房⁠況⁠與⁠任⁠務⁠管⁠理⁠和⁠ ⁠C⁠M⁠S',
+'I designed the interface of the whole back office. I audited the components in the live product, built a design system defined by usage scenarios, then turned it into a tokenized component library with Figma MCP and Claude Code.':'我負責整套後台的介面設計。從線上產品盤點元件，建立依使用情境定義的設計系統，再用 Figma MCP 和 Claude Code 轉成 Token 化的元件庫。',
+'Voice user interface (VUI) design for an AI agent that takes hotel in-room dining orders':'V⁠U⁠I⁠ ⁠語⁠音⁠介⁠面⁠設⁠計，讓⁠ ⁠A⁠I⁠ ⁠接⁠手⁠飯⁠店⁠客⁠房⁠點⁠餐',
+'I own the UX of the AI voice flow: I analyze real call data for insights, then design the conversation flow, the AI’s service rules and the test scenarios.':'我負責 AI 語音流程的 UX，從真實通話資料分析出洞察，再設計對話流程、AI 的服務規則和測試情境。',
+'A guest-facing hotel web app and a B2B CMS content editor, built from 0 to 1':'C⁠ ⁠端⁠飯⁠店⁠網⁠頁與⁠ ⁠B⁠ ⁠端⁠ ⁠C⁠M⁠S⁠ ⁠內⁠容⁠編⁠輯⁠器，從⁠ ⁠0⁠ ⁠到⁠ ⁠1⁠ ⁠打⁠造',
+'I owned the research, features and specs from 0 to 1: competitive analysis and interviews, the guest web page opened from an in-room QR code, and the back office where hotel staff build and edit their own pages.':'我負責從 0 到 1 的調研、產品功能與規格，包含競品分析與訪談、房客掃 QR code 開啟的飯店網頁，以及飯店人員自行搭建與編輯網頁的後台。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
@@ -801,7 +807,6 @@ window.ZH_TEXT={
 'Flagship Project':'代表作品',
 'AVA Smart Speaker Interaction System':'AVA 智慧音箱互動系統',
 // TMS case rewrite v2 (2026-11)
-'An interactive AI-built prototype in one week, helping sales win a Japanese listed group':'一週用 AI 做出可互動的提案原型，協助業務拿下日本上市金融集團',
 'I first turned a back office without standards into a design system and component library, then used it to build an interactive proposal prototype in one week, with a solution that met the client’s need without losing the product’s focus.':'我先把缺乏規範的後台整理成設計系統和元件庫，再用它在一週內做出可互動的提案原型，並提出兼顧客戶需求與產品定位的解法。',
 'Built an interactive AI prototype in one week on top of a new design system, helping sales win a Japanese listed group':'以新建立的設計系統為基礎，一週用 AI 做出可互動的原型，協助業務拿下日本上市金融集團',
 '• Reframed the client’s request with the PM and sales, proposing a solution that kept the product’s focus\n• Planned the prototype flow and limited the AI to building with the existing component library\n• Audited components from the live product and built a design system defined by usage scenarios\n• Turned the specs into design tokens and an HTML component library with Figma MCP and Claude Code':'• 和 PM、業務一起重新定義客戶需求，提出兼顧產品定位的折衷方案\n• 規劃原型的流程，並限定 AI 只能用既有的元件庫製作\n• 從線上產品盤點元件，建立以使用情境定義的設計系統\n• 用 Figma MCP 和 Claude Code，把規格轉成設計 token 和 HTML 元件庫',
@@ -862,7 +867,6 @@ window.ZH_TEXT={
 'new client':'新客戶',
 '**What I would do next:** Track how often guests repeat themselves or interrupt the device after launch, to measure how much the clearer states helped.\n\n**The biggest change:** Guests can read the AI from across the room, and the home screen became space that works for the hotel’s business.':'**下一步**：追蹤上線後房客重複講話或打斷裝置的次數，量化清楚的狀態到底幫了多少。\n\n**最大的改變**：房客隔著距離也能看懂 AI，首頁也變成能幫飯店做生意的版位。',
 // GuestWeb case rewrite v2 (2026-11)
-'Building a hotel guest web page from 0 to 1, cutting new-client deployment from 2 weeks to 1 day':'從 0 到 1 打造飯店數位接待網頁，讓新客戶部署從 2 週縮短到 1 天',
 'I planned the QR-code web page guests open in their room, and built a multi-brand design system and a back office hotels can use themselves, so every hotel can launch a page in its own brand style without engineering work.':'我規劃房客掃 QR code 開啟的飯店網頁，建立多品牌設計系統和飯店自己就能操作的後台，讓每家飯店不用工程開發，也能快速上線自己品牌的網頁。',
 'Built a multi-brand design system and a self-serve back office; new-client deployment went from 2 weeks to 1 day':'建立多品牌設計系統和飯店自助後台，新客戶部署從 2 週縮短到 1 天',
 'PM · Frontend & backend engineers · Sales · Hotel brand contacts':'PM · 前後端工程師 · 業務 · 飯店品牌窗口',
@@ -893,7 +897,6 @@ window.ZH_TEXT={
 '2 weeks → 1 day':'2 週 → 1 天',
 // AI voice agent rewrite (2026-11)
 'I redesigned the AI’s ordering conversations from real call data. Orders completed without a transfer rose from 0% to 95%, taking real work off hotel staff.':'我從真實通話資料重新設計 AI 的點餐對話，讓不用轉接真人就完成的訂單從 0% 提升到 95%，真正減輕飯店客服的負擔。',
-'Letting the AI finish in-room dining orders, instead of transferring every one to staff':'讓 AI 自己完成客房點餐，不再一聽到點餐就轉接真人',
 'Redesigned the AI voice agent’s ordering flow; orders completed without a transfer rose from 0% to 95%':'重新設計 AI 語音客服的點餐流程，不用轉接真人就完成的訂單從 0% 提升到 95%',
 'PM · Data analyst · Backend & LLM engineers · Sales':'PM · 數據分析師 · 後端與 LLM 工程師 · 業務',
 '• Led the ordering conversation design, defining the AI’s scope from real call data\n• Decided which cases the AI handles and which go to staff, and gave the PM the reasoning to convince hotels\n• Turned conversation issues into rules the AI follows and specs engineers build from\n• Built a validation method, using a Claude Skill to check what each AI reply was based on':'• 主導點餐對話流程設計，從真實通話資料定義 AI 的服務範圍\n• 決定哪些情境由 AI 完成、哪些交給真人，並整理理由讓 PM 說服飯店\n• 把對話問題轉成 AI 能執行的服務規則，以及工程能直接實作的規格\n• 建立驗證方法，用 Claude Skill 加快檢查 AI 回覆的依據',
