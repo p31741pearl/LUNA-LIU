@@ -265,8 +265,21 @@ heroLine:'I’m Luna, a UI/UX designer with 5 years of experience. I build desig
 aboutIntro:'UI/UX designer with 5 years of experience in hardware–software AI products, B2B back offices and design systems. I’m not only a designer but someone who solves problems with AI. I treat the design system as the team’s design infrastructure, keeping multiple product lines consistent with design tokens and scenario-based component specs. When a workflow slows the team down, I build the tool myself: a Figma plugin that imports live components, a crawler that audits the live product, and a Claude Skill that checks what each AI reply was based on in seconds. When a client’s need is unclear, I clarify it and write it straight into the AI agent’s rules, flows and test scenarios.',
 career:{'Aiello':'Built design infrastructure for four hardware–software and SaaS product lines, made AI tools that speed up the team’s workflow, and wrote the rules, flows and test scenarios the AI voice agent follows'}
 };
-// ?focus=visual: BeeInventor explainers, TWYCC social cards, the bird science channel and AVA holiday animations, for motion / information design roles.
-if(focus==='visual') return {
+// ?focus=sports: hardware–software, mobile app and 0-to-1 work, for sports-device and app roles.
+if(focus==='sports') return {
+order:['ai-butler','guestweb','aca-ai','tms-ds','nexus'],
+pairs:true,
+headline:'Designing devices\nthat fit real use.',
+tagline:'Luna・UI/UX Designer・Hardware–Software & 0-to-1 Products',
+heroLine:'I’m Luna, a UI/UX designer with 5 years of experience in hardware–software products and apps, from research and design metrics to launch.',
+careerHeading:'Working at the intersection of hardware and software',
+aboutIntro:'UI/UX designer with 5 years of experience in hardware–software products, mobile apps and 0-to-1 product design. I’ve designed an AI smart speaker’s on-device interface, a guest-facing web app and its CMS, and a live-streaming controller’s touchscreen and lighting. I start from the context people use a device in, set design metrics, and validate them with data after launch. Outside work, I love riding and often go on long rides with friends.',
+career:{'Aiello':'Sole designer for an AI smart speaker’s Android interface, a guest web app and CMS built from 0 to 1, an AI voice agent, and a hotel back office'},
+aboutSteps:[{n:'01',title:'Start from the real usage context',desc:'Interview users and observe on site to find where they actually get stuck. For example, finding that hotel guests couldn’t turn off a bright screen in a dark room, then adding a screen-off control on the hardware buttons and a dim sleep mode.'},{n:'02',title:'Set design metrics and validate with data',desc:'Define what success looks like, then check it after launch. For example, orders the AI completed without a transfer rose from 0% to 95% after the conversation redesign.'},{n:'03',title:'Write the words as part of the design',desc:'Treat UX writing as part of the interface. For example, writing the AI’s service rules and the status text that tells guests when they can speak.'},{n:'04',title:'Prototype fast and keep one standard',desc:'Build working prototypes to test ideas early, and keep every screen on one design system. For example, an interactive proposal prototype in one week, built only from the existing component library.'}],
+aboutTools:['Figma','Illustrator','After Effects','Claude Code','HTML / CSS'],
+contactLine:'Open to UI/UX and product design roles for hardware–software and sports products. Happy to walk through any project in detail.'
+};
+const visualV=()=>({
 caps:'visual',
 order:['beeinventor','mhr-calls','aiello-web','aiello-expo','ava-festive','twycc','dugu'],
 pairs:true,
@@ -278,7 +291,18 @@ aboutIntro:'Designer with 5 years of experience in information design, motion gr
 career:{'Aiello':'Data reports, the company website, exhibition backdrops and flyers, and the AVA smart speaker’s interface and animations'},
 aboutSteps:[{n:'01',title:'Find what the audience needs first',desc:'Work out the one point the audience must take away, then decide the order everything else appears in. For example, the expo backdrops: a headline for people far away, grouped details up close, and the results at the bottom.'},{n:'02',title:'Choose the clearest form',desc:'Decide whether the information works best as a chart, a motion sequence or a series of cards. For example, turning 11,100 calls into charts, or giving each line of narration its own scene.'},{n:'03',title:'Keep one visual system',desc:'Build one visual frame, so every card, chart and spin-off reads as part of the same series. For example, carrying the “graduation” theme across all of the climate march cards.'},{n:'04',title:'Refine with data and AI',desc:'Use viewer data to adjust how I plan each piece, and AI to make production faster. For example, tracking retention in the first 30 seconds of each bird video, and building the visuals with Claude.'}],
 aboutTools:['Figma','Illustrator','After Effects','Claude Code','HTML / CSS']
+});
+// ?focus=sustain: UI/UX work first, then visual and exhibition work, with TWYCC and Dugu in a separate side-project section.
+if(focus==='sustain') return {
+...visualV(),
+order:['guestweb','tms-ds','aiello-web','mhr-calls','aiello-expo','beeinventor','ai-butler','ava-festive'],
+sideOrder:['twycc','dugu'],
+tagline:'Luna・Designer・UI/UX & Visual Design',
+heroLine:'I’m Luna, a designer with 5 years of experience in UI/UX and visual design. I make complex information clear at a glance.',
+contactLine:'Open to UI/UX and visual design roles. Happy to walk through any project in detail.'
 };
+// ?focus=visual: BeeInventor explainers, TWYCC social cards, the bird science channel and AVA holiday animations, for motion / information design roles.
+if(focus==='visual') return visualV();
 // ?focus=prototype: leads with rapid prototyping, research-driven AI work and multi-role tools, for enterprise / internal-product UX roles.
 if(focus==='prototype') return {
 order:['tms-ds','aca-ai','guestweb','ai-butler'],
