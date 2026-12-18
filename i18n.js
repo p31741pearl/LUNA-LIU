@@ -171,6 +171,11 @@ window.ZH_TEXT={
 'Luna・UI/UX Designer・Hardware–Software & 0-to-1 Products':'Luna・UI/UX 設計師・軟硬體整合與 0 到 1 產品',
 'I’m Luna, a UI/UX designer with 5 years of experience in hardware–software products and apps, from research and design metrics to launch.':'我是 Luna，5 年經驗的 UI/UX 設計師，專長是軟硬體整合與 App，從研究、設計指標到上線。',
 'Open to UI/UX and product design roles for hardware–software and sports products. Happy to walk through any project in detail.':'正在尋找軟硬體整合與運動產品的 UI/UX 設計機會，很樂意深入說明任何一個專案。',
+'Side Projects':'生活中的專案',
+'Projects outside work: volunteering and a channel I run on my own.':'工作之外的專案：志工設計，以及我自己經營的頻道。',
+'Luna・Designer・UI/UX & Visual Design':'Luna・設計師・UI/UX 與視覺設計',
+'I’m Luna, a designer with 5 years of experience in UI/UX and visual design. I make complex information clear at a glance.':'我是 Luna，5 年經驗的設計師，專長是 UI/UX 與視覺設計。\n我把複雜的資訊，做成一看就懂的介面與視覺。',
+'Open to UI/UX and visual design roles. Happy to walk through any project in detail.':'正在尋找 UI/UX 與視覺設計的機會，很樂意深入說明任何一個專案。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',

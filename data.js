@@ -279,8 +279,7 @@ aboutSteps:[{n:'01',title:'Start from the real usage context',desc:'Interview us
 aboutTools:['Figma','Illustrator','After Effects','Claude Code','HTML / CSS'],
 contactLine:'Open to UI/UX and product design roles for hardware–software and sports products. Happy to walk through any project in detail.'
 };
-// ?focus=visual: BeeInventor explainers, TWYCC social cards, the bird science channel and AVA holiday animations, for motion / information design roles.
-if(focus==='visual') return {
+const visualV=()=>({
 caps:'visual',
 order:['beeinventor','mhr-calls','aiello-web','aiello-expo','ava-festive','twycc','dugu'],
 pairs:true,
@@ -292,7 +291,18 @@ aboutIntro:'Designer with 5 years of experience in information design, motion gr
 career:{'Aiello':'Data reports, the company website, exhibition backdrops and flyers, and the AVA smart speaker’s interface and animations'},
 aboutSteps:[{n:'01',title:'Find what the audience needs first',desc:'Work out the one point the audience must take away, then decide the order everything else appears in. For example, the expo backdrops: a headline for people far away, grouped details up close, and the results at the bottom.'},{n:'02',title:'Choose the clearest form',desc:'Decide whether the information works best as a chart, a motion sequence or a series of cards. For example, turning 11,100 calls into charts, or giving each line of narration its own scene.'},{n:'03',title:'Keep one visual system',desc:'Build one visual frame, so every card, chart and spin-off reads as part of the same series. For example, carrying the “graduation” theme across all of the climate march cards.'},{n:'04',title:'Refine with data and AI',desc:'Use viewer data to adjust how I plan each piece, and AI to make production faster. For example, tracking retention in the first 30 seconds of each bird video, and building the visuals with Claude.'}],
 aboutTools:['Figma','Illustrator','After Effects','Claude Code','HTML / CSS']
+});
+// ?focus=sustain: UI/UX work first, then visual and exhibition work, with TWYCC and Dugu in a separate side-project section.
+if(focus==='sustain') return {
+...visualV(),
+order:['guestweb','tms-ds','aiello-web','mhr-calls','aiello-expo','beeinventor','ai-butler','ava-festive'],
+sideOrder:['twycc','dugu'],
+tagline:'Luna・Designer・UI/UX & Visual Design',
+heroLine:'I’m Luna, a designer with 5 years of experience in UI/UX and visual design. I make complex information clear at a glance.',
+contactLine:'Open to UI/UX and visual design roles. Happy to walk through any project in detail.'
 };
+// ?focus=visual: BeeInventor explainers, TWYCC social cards, the bird science channel and AVA holiday animations, for motion / information design roles.
+if(focus==='visual') return visualV();
 // ?focus=prototype: leads with rapid prototyping, research-driven AI work and multi-role tools, for enterprise / internal-product UX roles.
 if(focus==='prototype') return {
 order:['tms-ds','aca-ai','guestweb','ai-butler'],
