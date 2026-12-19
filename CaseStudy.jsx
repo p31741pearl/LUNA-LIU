@@ -369,7 +369,7 @@ dh('div',{style:{display:'flex',alignItems:'center',justifyContent:phone?'center
 dh('div',{style:{display:'flex',flexDirection:'column'}},s.stats.map(stat))));}
 function DGlance({s}){const phone=window.__csPhone;const n=s.imgs.length;
 return dh('div',null,dh(DHead,{s}),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':s.imgs.map(x=>'minmax(0,'+(x.w||1)+'fr)').join(' '),gap:16,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i},
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+n+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i},
 dh('div',{style:{background:'#fff',height:phone?180:280,padding:x.bleed?0:12,boxSizing:'border-box',overflow:'hidden',borderRadius:4}},dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:x.fit||'contain',style:{display:'block',width:'100%',height:'100%',background:'#fff'},placeholder:'Add illustration'})),
 dh('div',{style:{fontSize:14,lineHeight:1.6,color:DK.mut,marginTop:10}},window.t(x.caption))))),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.facts.length+',minmax(0,1fr))',gap:phone?0:28,marginTop:48}},s.facts.map((x,i)=>dh(Reveal,{key:i,style:{borderTop:'2px solid '+(i===s.facts.length-1?DK.or:DK.ink),paddingTop:16,paddingBottom:phone?20:0}},
