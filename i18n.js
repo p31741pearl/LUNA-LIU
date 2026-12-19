@@ -267,6 +267,7 @@ window.ZH_TEXT={
 'Visitors walk past a booth in seconds':'參觀者經過攤位只有幾秒',
 'One look at the booth, __and visitors know what the AI does__':'看一眼攤位，__就知道 AI 能做什麼__',
 'Expo backdrops and a flyer, __read in seconds__':'展覽背板與傳單，__幾秒內看懂__',
+'Guest pages in each hotel’s style':'各飯店風格的房客網頁',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
