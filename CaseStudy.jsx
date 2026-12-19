@@ -367,13 +367,13 @@ return dh('div',null,dh(DHead,{s}),
 dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.2fr) minmax(0,1fr)',gap:phone?40:64,alignItems:'center',marginTop:44}},
 dh('div',{style:{display:'flex',alignItems:'center',justifyContent:phone?'center':'flex-start',gap:phone?14:28}},ring(s.from,s.fromLabel,DK.ink,0),arrow,ring(s.to,s.toLabel,DK.or,1)),
 dh('div',{style:{display:'flex',flexDirection:'column'}},s.stats.map(stat))));}
-function DGlance({s}){const phone=window.__csPhone;const n=s.imgs.length;
+function DGlance({s}){const phone=window.__csPhone;const cols=s.facts.length;
 return dh('div',null,dh(DHead,{s}),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+n+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i},
-dh('div',{style:{background:'#fff',height:phone?180:280,padding:x.bleed?0:12,boxSizing:'border-box',overflow:'hidden',borderRadius:4}},dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:x.fit||'contain',style:{display:'block',width:'100%',height:'100%',background:'#fff'},placeholder:'Add illustration'})),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+cols+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i,style:{gridColumn:!phone&&x.span?'span '+x.span:undefined}},
+dh('div',{style:{background:x.dark?'#141414':'#fff',height:phone?180:280,padding:x.bleed?0:12,boxSizing:'border-box',overflow:'hidden',borderRadius:4}},x.src?dh('img',{src:x.src,alt:window.t(x.caption),loading:'lazy',style:{display:'block',width:'100%',height:'100%',objectFit:x.fit||'contain'}}):dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:x.fit||'contain',bare:'',style:{display:'block',width:'100%',height:'100%',background:x.dark?'#141414':'#fff'},placeholder:'Add illustration'})),
 dh('div',{style:{fontSize:14,lineHeight:1.6,color:DK.mut,marginTop:10}},window.t(x.caption))))),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.facts.length+',minmax(0,1fr))',gap:phone?0:28,marginTop:48}},s.facts.map((x,i)=>dh(Reveal,{key:i,style:{borderTop:'2px solid '+(i===s.facts.length-1?DK.or:DK.ink),paddingTop:16,paddingBottom:phone?20:0}},
-dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.12em',color:i===s.facts.length-1?DK.or:DK.g2,marginBottom:8}},window.t(x[0])),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+cols+',minmax(0,1fr))',gap:phone?0:28,marginTop:48}},s.facts.map((x,i)=>dh(Reveal,{key:i,style:{borderTop:'2px solid '+(i===cols-1?DK.or:DK.ink),paddingTop:16,paddingBottom:phone?20:0}},
+dh('div',{style:{fontSize:13,fontWeight:800,letterSpacing:'.12em',color:i===cols-1?DK.or:DK.g2,marginBottom:8}},window.t(x[0])),
 dh('div',{style:{fontSize:'clamp(17px,1.6vw,20px)',fontWeight:700,lineHeight:1.55,color:DK.ink}},dhl(x[1]))))));}
 function DCards({s}){const phone=window.__csPhone;
 return dh('div',null,dh(DHead,{s}),dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:20,marginTop:40}},s.items.map((x,i)=>dh(Reveal,{key:i,style:{background:'#fff',padding:'clamp(24px,2.6vw,34px)',borderTop:'3px solid '+DK.or}},
