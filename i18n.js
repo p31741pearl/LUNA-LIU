@@ -313,6 +313,10 @@ window.ZH_TEXT={
 'AI phone agent driven by an end-to-end speech LLM':'End-to-End Speech LLM 驅動的電話 AI 客服',
 'Hotel web platform with a 24-hour AI text assistant':'飯店網頁平台，搭配 24 小時 AI 文字助理',
 'Hotel operations and task management system':'旅宿業的營運與任務管理系統',
+'AVerMedia’s streaming controller and its companion software':'圓剛的直播控制器與搭配的電腦軟體',
+'Streamers and gamers':'直播主與遊戲玩家',
+'Mid-stream: switching sources, mixing audio and triggering hotkeys':'直播中切換訊號源、調整混音、觸發快捷鍵',
+'A mass-produced product (model AX310) that works with OBS and Twitch':'量產上市的產品（型號 AX310），串接 OBS、Twitch 等平台',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
