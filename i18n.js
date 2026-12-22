@@ -317,7 +317,6 @@ window.ZH_TEXT={
 'Streamers and gamers':'直播主與遊戲玩家',
 'Mid-stream: switching sources, mixing audio and triggering hotkeys':'直播中切換訊號源、調整混音、觸發快捷鍵',
 'A mass-produced product (model AX310) that works with OBS and Twitch':'量產上市的產品（型號 AX310），串接 OBS、Twitch 等平台',
-'Fireworks, recorded on the real speaker':'煙火（音箱實機錄影）',
 'MORE ON TMS':'其他 TMS 設計',
 'Beyond the design system, __everyday features too__':'設計系統之外，__也負責日常功能__',
 'Room status, before':'房態總覽：改版前',
@@ -327,6 +326,7 @@ window.ZH_TEXT={
 'KMS groups the questions guests asked that the knowledge base had no answer for. Each issue shows how often it was asked, the related calls and chats, and a suggested fix hotel staff can submit.':'KMS 把房客問了、但知識庫沒有答案的問題整理成清單。每一項都會顯示被問的次數、相關的通話和訊息紀錄，以及飯店人員可以直接送出的補充建議。',
 'KMS: the list of knowledge coverage issues.':'KMS 的知識缺口清單。',
 'MORE ON AI':'其他 AI 設計',
+'Repair scenario, from spotting a fault to re-inspection':'維修報修的 Scenario，從發現異常到複查',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
