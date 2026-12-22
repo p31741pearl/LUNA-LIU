@@ -323,7 +323,7 @@ window.ZH_TEXT={
 'Room status, after: in the words and colors housekeeping uses':'房態總覽：改版後，用房務熟悉的詞彙和顏色',
 'User flow for uploading videos, with every error path':'影片上傳的 User flow，含各種錯誤處理',
 'Also on AI: a knowledge base back office that __finds what the AI can’t answer__':'AI 知識庫後台，__找⁠出 AI 答不出來的問題__',
-'KMS groups the questions guests asked that the knowledge base had no answer for. Each issue shows how often it was asked, the related calls and chats, and a suggested fix hotel staff can submit.':'KMS 把房客問了、但知識庫沒有答案的問題整理成清單。每一項都會顯示被問的次數、相關的通話和訊息紀錄，以及飯店人員可以直接送出的補充建議。',
+'KMS lists the questions guests asked that the knowledge base couldn’t answer, with how often each was asked, the related conversations and a suggested fix. My rule was to show only what the user can act on next: when a person decides the fix, the screen shows sources as evidence; when the AI updates the knowledge base itself, it reports which entries changed and links to where they can be undone.':'KMS 把房客問了、但知識庫答不出來的問題整理成清單，附上被問次數、相關對話和補充建議。我的設計原則是只顯示使用者下一步用得到的資訊：由人決定怎麼改時，提供來源當證據；由 AI 自動更新時，改成通知更新了哪幾筆，並附上可以撤銷的入口。',
 'KMS: the list of knowledge coverage issues.':'KMS 的知識缺口清單。',
 'MORE ON AI':'其他 AI 設計',
 'Repair scenario, from spotting a fault to re-inspection':'維修報修的 Scenario，從發現異常到複查',
