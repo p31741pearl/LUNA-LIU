@@ -106,6 +106,13 @@ class Component extends DCLogic {
   };
   stopPropagation = (e) => { e.stopPropagation(); };
   openProject = (p) => { this.lockScroll(); this.setState({ project: p, closing: false }); };
+  componentDidMount() {
+    if (this.__deepLinked) return; this.__deepLinked = true;
+    const id = new URLSearchParams(window.location.search).get('p');
+    if (!id) return;
+    const tryOpen = (n) => { const p = (window.PROJECTS_DATA || []).find(x => x.id === id); if (p) this.openProject(p); else if (n > 0) setTimeout(() => tryOpen(n - 1), 150); };
+    setTimeout(() => tryOpen(20), 200);
+  }
   backToWork = () => {
     this.setState({ closing: true });
     setTimeout(() => {
