@@ -254,7 +254,7 @@ window.ZH_TEXT={
 'Steps detected in each call':'每通電話的訂位步驟',
 'Slides for the hotel meeting':'和飯店開會用的簡報',
 'Information designer':'資訊設計',
-'Decided the report’s structure, messages and charts, and built it with AI':'決定報告的架構、訊息和圖表，用 AI 製作',
+'Used an AI workflow to analyze and sort the calls, then decided the report’s structure, messages and charts':'用 AI 工作流協助分析整理通話，再決定報告的架構、訊息和圖表',
 'Too much call data for the team and the hotel to act on':'通話資料太多，團隊和飯店無從下手',
 'A web report and slides __the team and hotel could act on__':'__團隊和飯店都能直接使用__的網頁報告與簡報',
 '11,100 booking calls, __turned into a report people can use__':'11,100 通訂位電話，__整理成看得懂的報告__',
