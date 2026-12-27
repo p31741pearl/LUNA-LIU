@@ -19,7 +19,7 @@ const languages=['Mandarin','English'];
 const [narrow,setNarrow]=React.useState(window.innerWidth<860);
 React.useEffect(()=>{const f=()=>setNarrow(window.innerWidth<860);window.addEventListener('resize',f);return()=>window.removeEventListener('resize',f);},[]);
 const title=React.createElement('h2',{style:{fontSize:32,fontWeight:600,letterSpacing:'-0.03em',marginBottom:narrow?0:28,position:'relative',isolation:'isolate',display:'inline-block'}},React.createElement('span',{'aria-hidden':true,style:{position:'absolute',left:-28,top:'50%',width:96,height:96,transform:'translateY(-50%)',borderRadius:'50%',background:'radial-gradient(38% 22% at 50% 6%, rgba(176,150,226,0.8), rgba(176,150,226,0) 100%), linear-gradient(195deg, #F0642D 0%, #F27A4C 28%, #F5967A 55%, #F8B6A0 80%, #FBD0C1 100%)',filter:'blur(10px)',opacity:0.75,zIndex:-1,pointerEvents:'none'}}),'Luna Liu');
-const photoEl=React.createElement('div',{style:{aspectRatio:'4 / 5',flexShrink:0,width:narrow?112:'100%',borderRadius:16,overflow:'hidden'}},React.createElement('image-slot',{id:'about-photo',hires:'',placeholder:'Profile photo',style:{display:'block',width:'100%',height:'100%'}}));
+const photoEl=React.createElement('div',{style:{aspectRatio:'4 / 5',flexShrink:0,width:narrow?112:'100%',borderRadius:0,overflow:'hidden'}},React.createElement('image-slot',{id:'about-photo',hires:'',placeholder:'Profile photo',style:{display:'block',width:'100%',height:'100%'}}));
 return React.createElement('section',{style:{padding:narrow?'64px 24px':'80px 48px',maxWidth:1120,margin:'0 auto',display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'200px minmax(0,640px)',justifyContent:'center',gap:narrow?28:64,alignItems:'start'}},
 narrow?React.createElement('div',{style:{display:'flex',alignItems:'center',justifyContent:'space-between',gap:24}},title,photoEl):photoEl,
 React.createElement('div',{style:{minWidth:0}},
@@ -27,17 +27,17 @@ narrow?null:title,
 React.createElement('p',{style:{margin:'0 0 36px',fontSize:17,lineHeight:1.7,color:'var(--text)',textWrap:'pretty'}},window.t(window.SITE_VARIANT.aboutIntro||'5 years of UI/UX experience across design systems, back offices and AI products. I take projects end to end on my own, from research to launch, and bring AI into my daily workflow to get from idea to prototype faster.')),
 React.createElement('h3',{style:{fontSize:20,fontWeight:600,letterSpacing:'-0.01em',margin:'0 0 20px'}},window.t(window.SITE_VARIANT.careerHeading||'Experience')),
 React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:20,marginBottom:48}},career.map(c=>React.createElement('div',{key:c.co,style:{display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'96px minmax(0,1fr)',gap:narrow?4:20}},
-React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:14,color:'#F0642D',paddingTop:2}},window.t(c.y)),
+React.createElement('div',{style:{fontFamily:'var(--font-sans)',fontSize:14,color:'#F0642D',paddingTop:2}},window.t(c.y)),
 React.createElement('div',{style:{fontSize:16,lineHeight:1.6,color:'var(--text)',textWrap:'pretty'}},React.createElement('span',{style:{fontWeight:600,display:'block',marginBottom:2}},c.co),window.t((window.SITE_VARIANT.career||{})[c.co]||c.d))
 ))),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:'var(--text-muted)',marginBottom:12}},window.t('Tools')),
-React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:28}},(window.SITE_VARIANT.aboutTools||tools).map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:12}},t))),
+React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:28}},(window.SITE_VARIANT.aboutTools||tools).map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:'var(--font-sans)',fontSize:12}},t))),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:'var(--text-muted)',marginBottom:12}},window.t('Languages')),
-React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:64}},languages.map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:12}},window.t(t)))),
+React.createElement('div',{style:{display:'flex',gap:10,flexWrap:'wrap',marginBottom:64}},languages.map(t=>React.createElement(Badge,{key:t,variant:'outline',style:{fontFamily:'var(--font-sans)',fontSize:12}},window.t(t)))),
 
 React.createElement('h2',{style:{fontSize:20,fontWeight:600,letterSpacing:'-0.01em',marginBottom:28}},window.t('How I Work')),
 React.createElement('div',{style:{display:'flex',flexDirection:'column',gap:20,marginBottom:64}},(window.SITE_VARIANT.aboutSteps||steps).map(s=>React.createElement('div',{key:s.n,style:{display:'flex',gap:20}},
-React.createElement('div',{style:{fontFamily:"'Albert Sans',var(--font-sans,sans-serif)",fontSize:14,color:'var(--primary-strong)',flexShrink:0,paddingTop:1}},s.n),
+React.createElement('div',{style:{fontFamily:'var(--font-sans)',fontSize:14,color:'var(--primary-strong)',flexShrink:0,paddingTop:1}},s.n),
 React.createElement('div',null,
 React.createElement('div',{style:{fontSize:16,fontWeight:600,marginBottom:4}},window.t(s.title)),
 React.createElement('div',{style:{fontSize:14,lineHeight:1.6,color:'var(--text-muted)'}},window.t(s.desc))

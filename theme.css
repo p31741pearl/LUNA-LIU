@@ -1,0 +1,22 @@
+html:root{
+--paper:#E0E1E5;--card:#F3F4F6;--line:#C9CACF;--ink:#141414;--orange:#F0642D;
+--paper-bg:linear-gradient(90deg,transparent calc(50% - 560.5px),var(--line) calc(50% - 560.5px),var(--line) calc(50% - 559.5px),transparent calc(50% - 559.5px),transparent calc(50% - 187.2px),var(--line) calc(50% - 187.2px),var(--line) calc(50% - 186.2px),transparent calc(50% - 186.2px),transparent calc(50% + 186.2px),var(--line) calc(50% + 186.2px),var(--line) calc(50% + 187.2px),transparent calc(50% + 187.2px),transparent calc(50% + 559.5px),var(--line) calc(50% + 559.5px),var(--line) calc(50% + 560.5px),transparent calc(50% + 560.5px)),url(slot-assets/theme-paper.webp) center top/1000px auto repeat,#E0E1E5;
+--paper-flat:url(slot-assets/theme-paper.webp) center top/1000px auto repeat,#E0E1E5;
+--tex-orange:url(slot-assets/theme-orange.webp) center/cover,#F0642D;
+--tex-black:url(slot-assets/theme-black.webp) center/cover,#1D1D1F;
+--font-sans:'Space Grotesk','Noto Sans TC',system-ui,sans-serif;
+--font-mono:'Space Grotesk','Noto Sans TC',sans-serif;
+--radius-sm:0px;--radius-md:0px;--radius-lg:0px;
+}
+html,body{background:var(--paper-bg)!important}
+body{font-family:var(--font-sans)}
+.th-tag{position:absolute;left:0;top:0;z-index:3;background:#1D1D1F;color:#F3F4F6;font-size:13px;font-weight:500;line-height:1;padding:8px 12px;font-family:'Noto Sans TC',var(--font-sans)}
+.th-sec{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.th-sec h2{position:relative;padding-left:30px}
+.th-sec h2::before{content:"";position:absolute;left:0;top:.56em;transform:translateY(-50%);width:0;height:0;border-left:15px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.th-deco{display:flex;align-items:stretch;height:28px;flex:none}
+.th-deco>i{display:block}
+.th-spark{position:absolute;width:56px;height:56px;pointer-events:none;z-index:2;transform:translate(-50%,-50%)}
+@media (max-width:860px){.th-deco{display:none}.th-spark{display:none}}
+@media (max-width:1180px){html:root{--paper-bg:var(--paper-flat)}}
+@media (max-width:1180px){.th-ruler,.th-nodes{display:none}}
