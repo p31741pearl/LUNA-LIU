@@ -19,3 +19,4 @@ body{font-family:var(--font-sans)}
 .th-spark{position:absolute;width:56px;height:56px;pointer-events:none;z-index:2;transform:translate(-50%,-50%)}
 @media (max-width:860px){.th-deco{display:none}.th-spark{display:none}}
 @media (max-width:1180px){html:root{--paper-bg:var(--paper-flat)}}
+@media (max-width:1180px){.th-ruler,.th-nodes{display:none}}

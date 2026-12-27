@@ -38,7 +38,7 @@ React.createElement('div',{'aria-hidden':true,style:{position:'absolute',right:n
 React.createElement('div',{style:{position:'absolute',left:'50%',top:'50%',width:narrow?96:150,height:narrow?96:150,transform:'translate(-50%,-50%)'}},React.createElement('image-slot',{id:'cap-icon-'+(it.iconId||it.n),fetchpriority:'low',bare:'',hires:'',fit:'contain',placeholder:'Icon',style:{display:'block',width:'100%',height:'100%',filter:'hue-rotate(-24deg) saturate(1.15)'}}))
 ),
 React.createElement('div',{style:{position:'relative',maxWidth:narrow?'100%':'60%',display:'flex',flexDirection:'column',flex:1}},
-React.createElement('div',{style:{alignSelf:'flex-start',fontSize:13,fontWeight:500,color:'#F3F4F6',background:'#1D1D1F',padding:'6px 10px',lineHeight:1,marginBottom:narrow?18:22}},it.n),
+React.createElement('div',{style:{position:'absolute',left:narrow?-22:-32,top:narrow?-24:-30,fontSize:13,fontWeight:500,color:'#F3F4F6',background:'#1D1D1F',padding:'8px 12px',lineHeight:1}},it.n),React.createElement('div',{style:{height:narrow?26:32}}),
 React.createElement('div',{style:{fontSize:narrow?21:24,fontWeight:500,lineHeight:1.25,letterSpacing:'-0.01em',color:'var(--ink-900)',marginBottom:12,paddingRight:narrow?120:0}},window.t(it.title)),
 React.createElement('div',{style:{fontSize:14,lineHeight:1.6,color:'var(--text-muted)',marginBottom:12,paddingRight:narrow?100:0}},window.t(it.desc)),
 React.createElement('div',{style:{fontSize:13.5,lineHeight:1.65,color:'#3B4657'}},window.t(it.proof)),
