@@ -51,12 +51,12 @@
 <x-import component-from-global-scope="SiteHeader" from="./Header.jsx?v=20261227a" active="{{screen}}" onNav="{{nav}}" hint-size="100%,64px"></x-import>
 <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
 <x-import component-from-global-scope="PortfolioHero" from="./Hero.jsx?v=20261227c" onNav="{{nav}}" hint-size="100%,480px"></x-import>
-<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261227a" onOpen="{{openProject}}" compact="1" hint-size="100%,700px"></x-import>
+<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261227d" onOpen="{{openProject}}" compact="1" hint-size="100%,700px"></x-import>
 <x-import component-from-global-scope="WhatIBring" from="./WhatIBring.jsx?v=20261227e" onOpen="{{openProject}}" hint-size="100%,260px"></x-import>
 <x-import component-from-global-scope="SiteContact" from="./Contact.jsx?v=20261227b" hint-size="100%,320px"></x-import>
 </sc-if>
 <sc-if value="{{isWork}}" hint-placeholder-val="{{false}}">
-<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261227a" onOpen="{{openProject}}" hint-size="100%,700px"></x-import>
+<x-import component-from-global-scope="LunaProjectGrid" from="./ProjectGrid.jsx?v=20261227d" onOpen="{{openProject}}" hint-size="100%,700px"></x-import>
 </sc-if>
 <sc-if value="{{isCase}}" hint-placeholder-val="{{false}}">
 <div style="position:fixed;inset:0;z-index:1100;overscroll-behavior:none;background:rgba(20,20,22,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:{{backdropAnim}}" onClick="{{backToWork}}">
@@ -66,7 +66,7 @@
 </div>
 </sc-if>
 <sc-if value="{{isAbout}}" hint-placeholder-val="{{false}}">
-<x-import component-from-global-scope="SiteAbout" from="./About.jsx?v=20261227a" hint-size="100%,500px"></x-import>
+<x-import component-from-global-scope="SiteAbout" from="./About.jsx?v=20261227f" hint-size="100%,500px"></x-import>
 </sc-if>
 <x-import component-from-global-scope="SiteFooter" from="./Footer.jsx?v=20261227a" hint-size="100%,72px"></x-import>
 </div>
