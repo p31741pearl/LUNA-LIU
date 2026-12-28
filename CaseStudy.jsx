@@ -476,22 +476,22 @@ const dark=!!project.dark;window.__csDark=dark;
 const narrow=vw<820;
 const {Button}=window.LunaLiuDesignSystem_29754e;
 return React.createElement('div',{ref:rootRef,style:dark?{...CASE_DARK_VARS,background:'var(--surface)',color:'var(--text)',colorScheme:'dark',minHeight:'100%'}:undefined},
-React.createElement('section',{style:{padding:narrow?((project.story||project.deck)?'32px 20px 40px':'32px 20px 72px'):((project.story||project.deck)?'56px 48px 48px':'56px 48px 96px'),maxWidth:1120,margin:'0 auto',display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'240px minmax(0,1fr)',gap:narrow?32:56,alignItems:'start',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
-React.createElement('div',{style:{position:narrow?'static':'sticky',top:56,minHeight:(narrow||project.story||project.deck)?0:'calc(100vh - 112px)',display:'flex',flexDirection:'column',gap:narrow?12:20}},
-React.createElement('div',{style:{fontSize:26,fontWeight:600,letterSpacing:'-0.02em',color:'var(--ink-900)',lineHeight:1.3}},project.title),
-SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
-project.timelineFirst?SideItem('Timeline',project.timeline):SideItem('Platform',project.platform),
-project.timelineFirst?SideItem('Platform',project.platform):SideItem('Timeline',project.timeline),
-SideItem('Collaborators',project.collaborators),
-SideItem('My Role',project.scope),
-!narrow&&(dark?React.createElement(DarkBackButton,{onClick:onBack,style:{alignSelf:'flex-start',padding:'10px 14px',marginTop:'auto',marginBottom:16}}):React.createElement(Button,{variant:'ghost',size:'sm',onClick:onBack,style:{alignSelf:'flex-start',padding:'10px 14px',marginTop:'auto',marginBottom:16}},window.t('← Back to all work')))
-),
+React.createElement('section',{style:{padding:narrow?((project.story||project.deck)?'24px 20px 40px':'24px 20px 72px'):((project.story||project.deck)?'40px 48px 48px':'40px 48px 96px'),maxWidth:1120,margin:'0 auto',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
 React.createElement('div',{style:{minWidth:0}},
-!hideCover&&React.createElement('div',{style:{position:'relative',width:'100%',height:(project.coverNatural||project.coverRatio||narrow)?'auto':(project.id==='guestweb'?'clamp(340px,58vh,580px)':'clamp(280px,44vh,440px)'),aspectRatio:narrow?undefined:(project.coverRatio||undefined),overflow:'hidden',borderRadius:0,marginBottom:40,opacity:0,animation:'caseImgSlideIn 0.6s cubic-bezier(0.16,1,0.3,1) both'}},
+dark?React.createElement(DarkBackButton,{onClick:onBack,style:{padding:'10px 14px',marginLeft:-14,marginBottom:20}}):React.createElement(Button,{variant:'ghost',size:'sm',onClick:onBack,style:{padding:'10px 14px',marginLeft:-14,marginBottom:20}},window.t('← Back to all work')),
+!hideCover&&React.createElement('div',{style:{position:'relative',width:'100%',height:(project.coverNatural||project.coverRatio||narrow)?'auto':(project.id==='guestweb'?'clamp(340px,58vh,580px)':'clamp(280px,44vh,440px)'),aspectRatio:narrow?undefined:(project.coverRatio||undefined),overflow:'hidden',borderRadius:0,border:dark?'none':'1px solid var(--line)',marginBottom:36,opacity:0,animation:'caseImgSlideIn 0.6s cubic-bezier(0.16,1,0.3,1) both'}},
 React.createElement('image-slot',{key:'cv'+(narrow?1:0),id:'modal-cover-'+project.id,shape:'rect','natural-ratio':(project.coverNatural||narrow)?'':undefined,placeholder:'Add a lifestyle photo for '+project.title})
 ),
-project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,36px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginTop:-8,marginBottom:40,textWrap:'pretty'}},project.coverHeadline),
-project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginTop:-28,marginBottom:40,maxWidth:760}},project.coverSub),
+React.createElement('div',{style:{fontSize:14,fontWeight:500,color:dark?'#F47A4C':'#F0642D',marginBottom:12}},project.title),
+project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,38px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginBottom:16,textWrap:'pretty',maxWidth:900}},project.coverHeadline),
+project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginBottom:36,maxWidth:820}},project.coverSub),
+React.createElement('div',{style:{display:'grid',gridTemplateColumns:narrow?'repeat(2,minmax(0,1fr))':'repeat(4,minmax(0,1fr))',gap:narrow?'16px 20px':'0 32px',padding:'20px 0',borderTop:'1px solid '+(dark?'#2C2C31':'var(--line)'),borderBottom:'1px solid '+(dark?'#2C2C31':'var(--line)'),marginBottom:project.scope?20:40}},
+SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
+SideItem('Timeline',project.timeline),
+SideItem('Platform',project.platform),
+SideItem('Collaborators',project.collaborators)
+),
+project.scope&&React.createElement('div',{style:{marginBottom:40,maxWidth:820}},SideItem('My Role',project.scope)),
 // Results and the finished product come first, so the page opens on outcomes and visuals before the story.
 project.blocks.map((b,i)=>[b,i]).sort((x,y)=>((x[0].pin||9)-(y[0].pin||9))||(x[1]-y[1])).map(([b,i])=>CaseBlock(b,i,project.id)),
 !project.story&&!project.deck&&KeepReading(project,onOpenOther)
