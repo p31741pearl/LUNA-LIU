@@ -332,6 +332,8 @@ window.ZH_TEXT={
 'People + AI Guidebook (Google PAIR)':'People + AI Guidebook（Google PAIR）',
 'Actionability':'可行動性原則',
 'Shift of locus of control':'控制點轉移',
+'An AI phone agent driven by an end-to-end speech LLM, used by guests and customers who call in, for example to order room service. Our clients span hospitality, insurance and healthcare. Since 2026 I have led its UX design and data analysis, working with the PM, a data analyst, backend and LLM engineers, and sales.':'這是一個由 End-to-End Speech LLM 驅動的電話 AI 客服，服務打電話進來的房客與客戶，例如客房點餐，合作客戶橫跨旅宿、保險和醫療業。我從 2026 年起負責它的 UX 設計與數據分析，和 PM、數據分析師、後端與 LLM 工程師以及業務合作。',
+'About the project':'專案簡介',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',

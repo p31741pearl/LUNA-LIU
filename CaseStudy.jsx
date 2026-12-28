@@ -374,6 +374,9 @@ const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,white
 if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),val(x[1]))));
 const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
 const rows=s.items.concat(meta);
+if(mode==='para'&&P.contextLine){return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
+P.scope&&dh('div',null,dh('div',{style:{paddingBottom:8}},lab('My Role')),val(P.scope)),
+dh('div',null,dh('div',{style:{paddingBottom:8}},lab('About the project')),val(P.contextLine,{fontSize:16,lineHeight:1.8})));}
 if(mode==='table'){
 const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:i===0?'0 0 12px':'12px 0',borderTop:i===0?'none':'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
 return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
