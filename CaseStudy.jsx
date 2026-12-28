@@ -380,11 +380,11 @@ dh('div',{style:{fontSize:15,lineHeight:1.75,color:DK.mut}},window.t(d.text)))))
 s.result&&dh('div',{style:{marginTop:32}},ctxHd('Outcome'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,borderLeft:'3px solid '+DK.or,padding:phone?'18px 18px':'20px 24px',fontSize:16,lineHeight:1.8,color:DK.ink}},window.t(s.result))));}
 function ctxPara(P){const phone=window.__csPhone;const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));const hd=ctxHd;const _unused=t=>dh('div',{style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,padding:'8px 14px',background:DK.card,border:'1px solid '+DK.bd,position:'relative',zIndex:1,marginBottom:-1}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
 return dh('div',null,
-hd('My Role'),
+hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8})),
+dh('div',{style:{marginTop:32}},hd('My Role'),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:1,background:DK.bd,border:'1px solid '+DK.bd}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,padding:'36px 16px 14px',gridColumn:(phone&&roles.length%2&&k===roles.length-1)?'1 / -1':undefined}},
 dh('div',{style:{position:'absolute',left:0,top:0,background:DK.ink,color:DK.card,fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
-val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
-dh('div',{style:{marginTop:32}},hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8}))));}
+val(r,{fontSize:15,fontWeight:500,lineHeight:1.5}))))));}
 function DContext({s}){const phone=window.__csPhone;const P=window.__csProject;const mode=P&&P.metaInContext;
 const lab=t=>dh('div',{style:{fontSize:12,fontWeight:700,letterSpacing:'.08em',color:DK.g2}},window.t(t));
 const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));
