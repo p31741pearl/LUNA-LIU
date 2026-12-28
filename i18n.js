@@ -346,7 +346,7 @@ window.ZH_TEXT={
 '• Designed bill details and the donation page\n• Designed the card-binding flow\n• Designed the widget and loading animation\n• Drew the flowcharts\n• Maintained the Design Guideline':'• 設計帳單明細與捐款頁\n• 設計綁卡流程\n• 設計 Widget 和 loading 動畫\n• 繪製流程圖\n• 維護 Design Guideline',
 '1177 Tech’s back office for small merchants. From 2021 to 2023 I led its redesign and set a new design guideline, which company leadership later adopted across every product line. I worked with company leadership, the product manager and frontend engineers.':'這是 1177 科技給小型商家用的管理後台。2021 到 2023 年我負責它的改版，訂出新的設計規範，後來公司主管把這套規範用在所有產品線上。我和公司主管、產品經理以及前端工程師合作。',
 '• Proposed the redesign\n• Designed the layout and interactions\n• Set the Design Guideline\n• Made wireframes and mockups, and handed them off':'• 提出改版方案\n• 設計版面與互動\n• 訂出 Design Guideline\n• 製作 Wireframe、Mockup 並交付',
-'BeeInventor is an IoT startup that makes smart construction devices. In 2022, as a freelance designer, I made three Japanese product explainer videos for them, from script and storyboard to animation, on my own.':'BeeInventor 是做智慧工地設備的 IoT 新創。2022 年我以接案設計師的身分，為他們製作三支日文產品介紹影片，從腳本、分鏡到動畫都由我一個人完成。',
+
 '• Wrote the scripts\n• Drew the storyboards\n• Designed the visuals in Illustrator\n• Animated in After Effects':'• 撰寫腳本\n• 繪製分鏡\n• 用 Illustrator 設計畫面\n• 用 After Effects 製作動畫',
 'Holiday animations on the AVA in-room smart speaker, which play when guests say a set phrase. Table cards beside the speaker tell guests what to say, in Chinese, English and Japanese. I have designed them since 2023, eight animations in all.':'這是 AVA 客房智慧音箱上的節慶動畫，房客說出指定的話就會播放。音箱旁的桌卡告訴房客該說什麼，有中、英、日三種語言。我從 2023 年起負責設計，共做了 8 支動畫。',
 '• Designed and animated the holiday animations\n• Designed the meditation animation\n• Designed the trilingual table cards':'• 設計並製作節慶動畫\n• 設計冥想動畫\n• 設計三語桌卡',
@@ -463,6 +463,16 @@ window.ZH_TEXT={
 'Guests read the card, __say one phrase, and the animation plays__':'房客照著桌卡說一句話，__螢幕就播放動畫__',
 'The card shows the phrase to say in Chinese, English and Japanese.':'桌卡用中、英、日三種語言寫出要說的那句話。',
 'Recorded on the device: following the table card to set off the fireworks animation.':'實機錄影：照著桌卡說話，觸發煙火動畫。',
+'BeeInventor is an IoT startup that makes smart construction devices. In 2022, as a freelance designer, I made three Japanese product explainer videos for them, to be shown at trade shows. The challenge: the products’ value lies in sensing and data that can’t be seen, and visitors at a trade show can’t always get close to the screen.':'BeeInventor 是做智慧工地設備的 IoT 新創。2022 年我以接案設計師的身分，為他們製作三支日文產品介紹影片，要在展覽上播放。難的地方是：產品的價值在看不見的感測和數據，展場的觀眾也不一定能走近看。',
+'KEY 01':'關鍵 01',
+'Every video opens __on a scene from the site__':'每支影片，__都從一個工地場景開場__',
+'Viewers see the problem first, then understand why the product exists.':'觀眾先看到工地會發生的問題，才懂產品為什麼存在。',
+'KEY 02':'關鍵 02',
+'Images that read at a glance, __even from a distance__':'一眼看得懂的圖像，__站遠也看得懂__',
+'Each concept is shown with a clear image rather than detail or small text. Before animating, I drew the storyboards by hand and agreed the direction with the client.':'每個概念都用明顯的圖像表達，不靠細節或小字。動畫開始前，我先手繪分鏡，和客戶確認方向。',
+'THE OUTCOME':'成果',
+'Three videos the client __keeps showing at trade shows in Japan__':'三支影片，__客戶持續在日本展覽播放__',
+'The goals were agreed with the client from the start, so the videos needed few revisions.':'一開始就和客戶確定好目標，所以影片很少修改。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
