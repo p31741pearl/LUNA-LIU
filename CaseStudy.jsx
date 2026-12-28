@@ -506,8 +506,7 @@ dark?React.createElement(DarkBackButton,{onClick:onBack,style:{padding:'10px 14p
 React.createElement('image-slot',{key:'cv'+(narrow?1:0),id:'modal-cover-'+project.id,shape:'rect','natural-ratio':(project.coverNatural||narrow)?'':undefined,placeholder:'Add a lifestyle photo for '+project.title})
 ),
 React.createElement('div',{style:{fontSize:14,fontWeight:500,color:dark?'#F47A4C':'#F0642D',marginBottom:12}},project.title),
-project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,38px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginBottom:16,textWrap:'pretty',maxWidth:900}},project.coverHeadline),
-project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginBottom:36,maxWidth:820}},project.coverSub),
+project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,38px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginBottom:36,textWrap:'pretty',maxWidth:900}},project.coverHeadline),
 !project.metaInContext&&React.createElement('div',{style:{display:'grid',gridTemplateColumns:narrow?'repeat(2,minmax(0,1fr))':'repeat(4,minmax(0,1fr))',gap:narrow?'16px 20px':'0 32px',padding:'20px 0',borderTop:'1px solid '+(dark?'#2C2C31':'var(--line)'),borderBottom:'1px solid '+(dark?'#2C2C31':'var(--line)'),marginBottom:project.scope?20:40}},
 SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
 SideItem('Timeline',project.timeline),
