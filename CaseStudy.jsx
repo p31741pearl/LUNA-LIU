@@ -375,10 +375,10 @@ if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1
 const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
 const rows=s.items.concat(meta);
 if(mode==='table'){
-const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:'12px 0',borderTop:'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
-return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1.1fr) minmax(0,1fr)',gap:phone?28:56}},
-dh('div',{style:{borderBottom:'1px solid '+DK.line}},rows.map(row)),
-P.scope&&dh('div',null,dh('div',{style:{padding:'12px 0',borderTop:'1px solid '+DK.line}},lab('My Role')),val(P.scope,{paddingTop:4})));}
+const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:i===0?'0 0 12px':'12px 0',borderTop:i===0?'none':'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
+return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
+P.scope&&dh('div',null,dh('div',{style:{paddingBottom:8}},lab('My Role')),val(P.scope)),
+dh('div',null,rows.map(row)));}
 // 'split': context as 4 cards, then one quiet meta line, then role
 return dh('div',null,
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?10:14}},s.items.map((x,i)=>dh('div',{key:i,style:{background:DK.card,border:'1px solid '+DK.bd,padding:'16px 18px'}},dh('div',{style:{marginBottom:6}},lab(x[0])),val(x[1],{fontSize:15,fontWeight:500})))),
