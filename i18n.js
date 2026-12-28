@@ -453,6 +453,16 @@ window.ZH_TEXT={
 'Each section makes one point: rings for shares, dots for rankings, side-by-side panels for comparisons.':'每一段只講一個發現：比例用圓環，排名用圓點，對照用左右並排。',
 'Same data, a different form for each reader':'同一份資料，給兩種讀者不同形式',
 'The team needed full detail to fix the AI’s flow, so they got an interactive HTML report. The hotel only needed to know what to change, so they got a four-page deck.':'團隊要完整細節才能修 AI 的流程，所以給互動式 HTML 報告。飯店只想知道自己要配合什麼，所以給四頁簡報。',
+'DECISION 01':'決定 01',
+'Every video opens __on a scene from the site__':'每支影片，__都從一個工地場景開場__',
+'DECISION 02':'決定 02',
+'The finished __product explainers__':'完成的__三支產品影片__',
+'DECISION 02 · BACKDROP ONE':'決定 02 · 背板一',
+'DECISION 02 · BACKDROP TWO':'決定 02 · 背板二',
+'A story in a few seconds, __one theme per holiday__':'幾秒鐘說完一個故事，__每個節慶一個主題__',
+'Guests read the card, __say one phrase, and the animation plays__':'房客照著桌卡說一句話，__螢幕就播放動畫__',
+'The card shows the phrase to say in Chinese, English and Japanese.':'桌卡用中、英、日三種語言寫出要說的那句話。',
+'Recorded on the device: following the table card to set off the fireworks animation.':'實機錄影：照著桌卡說話，觸發煙火動畫。',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
