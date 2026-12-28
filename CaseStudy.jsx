@@ -374,10 +374,10 @@ const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,white
 if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),val(x[1]))));
 const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
 const rows=s.items.concat(meta);
-if(mode==='para'&&P.contextLine){const hd=t=>dh('div',{style:{display:'flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,paddingBottom:10,marginBottom:14,borderBottom:'1px solid '+DK.line}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
+if(mode==='para'&&P.contextLine){const hd=t=>dh('div',{style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,padding:'8px 14px',background:DK.card,border:'1px solid '+DK.bd,borderBottom:'none',position:'relative',zIndex:1,marginBottom:-1}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
 return dh('div',null,
 hd('My Role'),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:phone?10:14}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,border:'1px solid '+DK.bd,padding:'36px 16px 14px'}},
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:1,background:DK.bd,border:'1px solid '+DK.bd}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,padding:'36px 16px 14px',gridColumn:(phone&&roles.length%2&&k===roles.length-1)?'1 / -1':undefined}},
 dh('div',{style:{position:'absolute',left:0,top:0,background:'#1D1D1F',color:'#F3F4F6',fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
 val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
 dh('div',{style:{marginTop:32}},hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8}))));}
