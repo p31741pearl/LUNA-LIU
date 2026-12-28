@@ -368,8 +368,23 @@ return dh('div',null,dh(DHead,{s}),
 dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.2fr) minmax(0,1fr)',gap:phone?40:64,alignItems:'center',marginTop:44}},
 dh('div',{style:{display:'flex',alignItems:'center',justifyContent:phone?'center':'flex-start',gap:phone?14:28}},ring(s.from,s.fromLabel,DK.ink,0),arrow,ring(s.to,s.toLabel,DK.or,1)),
 dh('div',{style:{display:'flex',flexDirection:'column'}},s.stats.map(stat))));}
-function DContext({s}){const phone=window.__csPhone;const P=window.__csProject;const merge=P&&P.metaInContext;const items=merge?s.items.concat([['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1])):s.items;const cols=merge?4:s.items.length;
-return dh('div',null,dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+cols+',minmax(0,1fr))',gap:phone?16:'24px 28px'}},items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line'}},window.t(x[1]))))),merge&&P.scope&&dh('div',{style:{marginTop:24,paddingTop:20,borderTop:'1px solid '+DK.line}},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t('My Role')),dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line'}},P.scope)));}
+function DContext({s}){const phone=window.__csPhone;const P=window.__csProject;const mode=P&&P.metaInContext;
+const lab=t=>dh('div',{style:{fontSize:12,fontWeight:700,letterSpacing:'.08em',color:DK.g2}},window.t(t));
+const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));
+if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),val(x[1]))));
+const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
+const rows=s.items.concat(meta);
+if(mode==='table'){
+const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:'12px 0',borderTop:'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
+return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1.1fr) minmax(0,1fr)',gap:phone?28:56}},
+dh('div',{style:{borderBottom:'1px solid '+DK.line}},rows.map(row)),
+P.scope&&dh('div',null,dh('div',{style:{padding:'12px 0',borderTop:'1px solid '+DK.line}},lab('My Role')),val(P.scope,{paddingTop:4})));}
+// 'split': context as 4 cards, then one quiet meta line, then role
+return dh('div',null,
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?10:14}},s.items.map((x,i)=>dh('div',{key:i,style:{background:DK.card,border:'1px solid '+DK.bd,padding:'16px 18px'}},dh('div',{style:{marginBottom:6}},lab(x[0])),val(x[1],{fontSize:15,fontWeight:500})))),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.4fr)',gap:phone?20:56,marginTop:28}},
+dh('div',{style:{display:'flex',flexDirection:'column',gap:14}},meta.map((x,i)=>dh('div',{key:i},dh('div',{style:{marginBottom:2}},lab(x[0])),val(x[1],{fontSize:14})))),
+P.scope&&dh('div',null,dh('div',{style:{marginBottom:6}},lab('My Role')),val(P.scope,{fontSize:14,lineHeight:1.8}))));}
 function DGlance({s}){const phone=window.__csPhone;const facts=s.facts||[];const cols=s.cols||facts.length;
 return dh('div',null,dh(DHead,{s}),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+cols+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i,style:{gridColumn:!phone&&x.span?'span '+x.span:undefined}},
