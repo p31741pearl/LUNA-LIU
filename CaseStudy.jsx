@@ -368,8 +368,31 @@ return dh('div',null,dh(DHead,{s}),
 dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.2fr) minmax(0,1fr)',gap:phone?40:64,alignItems:'center',marginTop:44}},
 dh('div',{style:{display:'flex',alignItems:'center',justifyContent:phone?'center':'flex-start',gap:phone?14:28}},ring(s.from,s.fromLabel,DK.ink,0),arrow,ring(s.to,s.toLabel,DK.or,1)),
 dh('div',{style:{display:'flex',flexDirection:'column'}},s.stats.map(stat))));}
-function DContext({s}){const phone=window.__csPhone;
-return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink}},window.t(x[1])))));}
+function ctxPara(P){const phone=window.__csPhone;const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));const hd=t=>dh('div',{style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,padding:'8px 14px',background:DK.card,border:'1px solid '+DK.bd,position:'relative',zIndex:1,marginBottom:-1}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
+return dh('div',null,
+hd('My Role'),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:1,background:DK.bd,border:'1px solid '+DK.bd}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,padding:'36px 16px 14px',gridColumn:(phone&&roles.length%2&&k===roles.length-1)?'1 / -1':undefined}},
+dh('div',{style:{position:'absolute',left:0,top:0,background:DK.ink,color:DK.card,fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
+val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
+dh('div',{style:{marginTop:32}},hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8}))));}
+function DContext({s}){const phone=window.__csPhone;const P=window.__csProject;const mode=P&&P.metaInContext;
+const lab=t=>dh('div',{style:{fontSize:12,fontWeight:700,letterSpacing:'.08em',color:DK.g2}},window.t(t));
+const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));
+if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),val(x[1]))));
+const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
+const rows=s.items.concat(meta);
+if(mode==='para'&&P.contextLine)return ctxPara(P);
+if(mode==='table'){
+const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:i===0?'0 0 12px':'12px 0',borderTop:i===0?'none':'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
+return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
+P.scope&&dh('div',null,dh('div',{style:{paddingBottom:8}},lab('My Role')),val(P.scope)),
+dh('div',null,rows.map(row)));}
+// 'split': context as 4 cards, then one quiet meta line, then role
+return dh('div',null,
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?10:14}},s.items.map((x,i)=>dh('div',{key:i,style:{background:DK.card,border:'1px solid '+DK.bd,padding:'16px 18px'}},dh('div',{style:{marginBottom:6}},lab(x[0])),val(x[1],{fontSize:15,fontWeight:500})))),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.4fr)',gap:phone?20:56,marginTop:28}},
+dh('div',{style:{display:'flex',flexDirection:'column',gap:14}},meta.map((x,i)=>dh('div',{key:i},dh('div',{style:{marginBottom:2}},lab(x[0])),val(x[1],{fontSize:14})))),
+P.scope&&dh('div',null,dh('div',{style:{marginBottom:6}},lab('My Role')),val(P.scope,{fontSize:14,lineHeight:1.8}))));}
 function DGlance({s}){const phone=window.__csPhone;const facts=s.facts||[];const cols=s.cols||facts.length;
 return dh('div',null,dh(DHead,{s}),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+cols+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i,style:{gridColumn:!phone&&x.span?'span '+x.span:undefined}},
@@ -472,26 +495,27 @@ const [vw,setVw]=React.useState(window.innerWidth);
 React.useEffect(()=>{const f=()=>setVw(window.innerWidth);window.addEventListener('resize',f);return ()=>window.removeEventListener('resize',f);},[]);
 window.__csNarrow=vw<820;window.__csPhone=vw<560;window.__csWide=vw>=1100;
 if(!project)return null;
-const dark=!!project.dark;window.__csDark=dark;
+const dark=!!project.dark;window.__csDark=dark;window.__csProject=project;
 const narrow=vw<820;
 const {Button}=window.LunaLiuDesignSystem_29754e;
 return React.createElement('div',{ref:rootRef,style:dark?{...CASE_DARK_VARS,background:'var(--surface)',color:'var(--text)',colorScheme:'dark',minHeight:'100%'}:undefined},
-React.createElement('section',{style:{padding:narrow?((project.story||project.deck)?'32px 20px 40px':'32px 20px 72px'):((project.story||project.deck)?'56px 48px 48px':'56px 48px 96px'),maxWidth:1120,margin:'0 auto',display:'grid',gridTemplateColumns:narrow?'minmax(0,1fr)':'240px minmax(0,1fr)',gap:narrow?32:56,alignItems:'start',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
-React.createElement('div',{style:{position:narrow?'static':'sticky',top:56,minHeight:(narrow||project.story||project.deck)?0:'calc(100vh - 112px)',display:'flex',flexDirection:'column',gap:narrow?12:20}},
-React.createElement('div',{style:{fontSize:26,fontWeight:600,letterSpacing:'-0.02em',color:'var(--ink-900)',lineHeight:1.3}},project.title),
-SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
-project.timelineFirst?SideItem('Timeline',project.timeline):SideItem('Platform',project.platform),
-project.timelineFirst?SideItem('Platform',project.platform):SideItem('Timeline',project.timeline),
-SideItem('Collaborators',project.collaborators),
-SideItem('My Role',project.scope),
-!narrow&&(dark?React.createElement(DarkBackButton,{onClick:onBack,style:{alignSelf:'flex-start',padding:'10px 14px',marginTop:'auto',marginBottom:16}}):React.createElement(Button,{variant:'ghost',size:'sm',onClick:onBack,style:{alignSelf:'flex-start',padding:'10px 14px',marginTop:'auto',marginBottom:16}},window.t('← Back to all work')))
-),
+React.createElement('section',{style:{padding:narrow?((project.story||project.deck)?'24px 20px 40px':'24px 20px 72px'):((project.story||project.deck)?'40px 48px 48px':'40px 48px 96px'),maxWidth:1120,margin:'0 auto',animation:'caseTextFadeIn 0.5s ease-in-out 0.15s both'}},
 React.createElement('div',{style:{minWidth:0}},
-!hideCover&&React.createElement('div',{style:{position:'relative',width:'100%',height:(project.coverNatural||project.coverRatio||narrow)?'auto':(project.id==='guestweb'?'clamp(340px,58vh,580px)':'clamp(280px,44vh,440px)'),aspectRatio:narrow?undefined:(project.coverRatio||undefined),overflow:'hidden',borderRadius:0,marginBottom:40,opacity:0,animation:'caseImgSlideIn 0.6s cubic-bezier(0.16,1,0.3,1) both'}},
+dark?React.createElement(DarkBackButton,{onClick:onBack,style:{padding:'10px 14px',marginLeft:-14,marginBottom:20}}):React.createElement(Button,{variant:'ghost',size:'sm',onClick:onBack,style:{padding:'10px 14px',marginLeft:-14,marginBottom:20}},window.t('← Back to all work')),
+!hideCover&&React.createElement('div',{style:{position:'relative',width:'100%',height:(project.coverNatural||project.coverRatio||narrow)?'auto':(project.id==='guestweb'?'clamp(340px,58vh,580px)':'clamp(280px,44vh,440px)'),aspectRatio:narrow?undefined:(project.coverRatio||undefined),overflow:'hidden',borderRadius:0,border:dark?'none':'1px solid var(--line)',marginBottom:36,opacity:0,animation:'caseImgSlideIn 0.6s cubic-bezier(0.16,1,0.3,1) both'}},
 React.createElement('image-slot',{key:'cv'+(narrow?1:0),id:'modal-cover-'+project.id,shape:'rect','natural-ratio':(project.coverNatural||narrow)?'':undefined,placeholder:'Add a lifestyle photo for '+project.title})
 ),
-project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,36px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginTop:-8,marginBottom:40,textWrap:'pretty'}},project.coverHeadline),
-project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginTop:-28,marginBottom:40,maxWidth:760}},project.coverSub),
+React.createElement('div',{style:{fontSize:14,fontWeight:500,color:dark?'#F47A4C':'#F0642D',marginBottom:12}},project.title),
+project.coverHeadline&&React.createElement('div',{style:{fontSize:'clamp(26px,3vw,38px)',fontWeight:600,letterSpacing:'-0.03em',lineHeight:1.25,color:'var(--ink-900)',marginBottom:16,textWrap:'pretty',maxWidth:900}},project.coverHeadline),
+project.coverSub&&React.createElement('div',{style:{fontSize:17,lineHeight:1.7,color:'var(--text-muted)',marginBottom:36,maxWidth:820}},project.coverSub),
+!project.metaInContext&&React.createElement('div',{style:{display:'grid',gridTemplateColumns:narrow?'repeat(2,minmax(0,1fr))':'repeat(4,minmax(0,1fr))',gap:narrow?'16px 20px':'0 32px',padding:'20px 0',borderTop:'1px solid '+(dark?'#2C2C31':'var(--line)'),borderBottom:'1px solid '+(dark?'#2C2C31':'var(--line)'),marginBottom:project.scope?20:40}},
+SideItem('Project Type',project.projectType||'UX Design · Data Analysis'),
+SideItem('Timeline',project.timeline),
+SideItem('Platform',project.platform),
+SideItem('Collaborators',project.collaborators)
+),
+!project.metaInContext&&project.scope&&React.createElement('div',{style:{marginBottom:40,maxWidth:820}},SideItem('My Role',project.scope)),
+project.metaInContext&&!project.deck&&!project.story&&project.contextLine&&(Object.assign(DK,{ink:'#141414',card:'#F3F4F6',bd:'#C9CACF'}),React.createElement('div',{style:{marginBottom:48}},ctxPara(project))),
 // Results and the finished product come first, so the page opens on outcomes and visuals before the story.
 project.blocks.map((b,i)=>[b,i]).sort((x,y)=>((x[0].pin||9)-(y[0].pin||9))||(x[1]-y[1])).map(([b,i])=>CaseBlock(b,i,project.id)),
 !project.story&&!project.deck&&KeepReading(project,onOpenOther)
