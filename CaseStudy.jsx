@@ -377,10 +377,10 @@ const rows=s.items.concat(meta);
 if(mode==='para'&&P.contextLine){const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
 return dh('div',null,
 dh('div',{style:{paddingBottom:12}},lab('My Role')),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:phone?10:14}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,border:'1px solid '+DK.bd,padding:'40px 16px 18px',minHeight:phone?0:100}},
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:phone?10:14}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,border:'1px solid '+DK.bd,padding:'36px 16px 14px'}},
 dh('div',{style:{position:'absolute',left:0,top:0,background:'#1D1D1F',color:'#F3F4F6',fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
 val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
-dh('div',{style:{marginTop:32,display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'160px minmax(0,1fr)',gap:phone?8:24,alignItems:'baseline'}},lab('About the project'),val(P.contextLine,{fontSize:16,lineHeight:1.8,maxWidth:820})));}
+dh('div',{style:{marginTop:32}},dh('div',{style:{paddingBottom:12}},lab('About the project')),val(P.contextLine,{fontSize:16,lineHeight:1.8,maxWidth:900})));}
 if(mode==='table'){
 const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:i===0?'0 0 12px':'12px 0',borderTop:i===0?'none':'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
 return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
