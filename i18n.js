@@ -1075,7 +1075,7 @@ window.ZH_TEXT={
 'I redesigned the AI’s ordering conversations from real call data. Orders completed without a transfer rose from 0% to 95%, taking real work off hotel staff.':'我從真實通話資料重新設計 AI 的點餐對話，讓不用轉接真人就完成的訂單從 0% 提升到 95%，真正減輕飯店客服的負擔。',
 'Redesigned the AI voice agent’s ordering flow; orders completed without a transfer rose from 0% to 95%':'重新設計 AI 語音客服的點餐流程，不用轉接真人就完成的訂單從 0% 提升到 95%',
 'PM · Data analyst · Backend & LLM engineers · Sales':'PM · 數據分析師 · 後端與 LLM 工程師 · 業務',
-'• Led the ordering conversation design, defining the AI’s scope from real call data\n• Decided which cases the AI handles and which go to staff, and gave the PM the reasoning to convince hotels\n• Turned conversation issues into rules the AI follows and specs engineers build from\n• Built a validation method, using a Claude Skill to check what each AI reply was based on':'• 主導點餐對話流程設計，從真實通話資料定義 AI 的服務範圍\n• 決定哪些情境由 AI 完成、哪些交給真人，並整理理由讓 PM 說服飯店\n• 把對話問題轉成 AI 能執行的服務規則，以及工程能直接實作的規格\n• 建立驗證方法，用 Claude Skill 加快檢查 AI 回覆的依據',
+'• Defined the AI’s scope from real calls\n• Designed the ordering conversation flow\n• Split the work between the AI and staff\n• Wrote AI rules and engineering specs\n• Checked AI replies with a Claude Skill':'• 從真實通話定義 AI 的服務範圍\n• 設計點餐對話流程\n• 決定 AI 和真人的分工\n• 寫成 AI 規則和工程規格\n• 用 Claude Skill 檢查 AI 回覆',
 'Overview':'概覽',
 'Challenge':'挑戰',
 'Discovery':'研究發現',
