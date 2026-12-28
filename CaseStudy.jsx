@@ -393,7 +393,7 @@ dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.4fr)',gap:phone?20:56,marginTop:28}},
 dh('div',{style:{display:'flex',flexDirection:'column',gap:14}},meta.map((x,i)=>dh('div',{key:i},dh('div',{style:{marginBottom:2}},lab(x[0])),val(x[1],{fontSize:14})))),
 P.scope&&dh('div',null,dh('div',{style:{marginBottom:6}},lab('My Role')),val(P.scope,{fontSize:14,lineHeight:1.8}))));}
-function DGlance({s}){const phone=window.__csPhone;const facts=s.facts||[];const cols=s.cols||facts.length;
+function DGlance({s}){const phone=window.__csPhone;const facts=s.facts||[];const cols=s.cols||facts.length||4;
 return dh('div',null,dh(DHead,{s}),
 dh('div',{style:{display:'grid',gridTemplateColumns:phone?'repeat(2,minmax(0,1fr))':'repeat('+cols+',minmax(0,1fr))',gap:phone?16:28,marginTop:36}},s.imgs.map((x,i)=>dh(Reveal,{key:i,style:{gridColumn:!phone&&x.span?'span '+x.span:undefined}},
 dh('div',{style:{background:x.dark?'#141414':'#fff',height:phone?180:(x.h||280),padding:x.bleed?0:12,boxSizing:'border-box',overflow:'hidden',borderRadius:0}},x.media?dh(LazyVideo,{src:x.media,poster:x.poster,label:window.t(x.caption)}):x.src?dh('img',{src:x.src,alt:window.t(x.caption),loading:'lazy',style:{display:'block',width:'100%',height:'100%',objectFit:x.fit||'contain'}}):dh('image-slot',{id:'block-'+x.img,shape:'rect',fit:x.fit||'contain',bare:'',style:{display:'block',width:'100%',height:'100%',background:x.dark?'#141414':'#fff'},placeholder:'Add illustration'})),
