@@ -334,6 +334,32 @@ window.ZH_TEXT={
 'Shift of locus of control':'控制點轉移',
 'An AI phone agent driven by an end-to-end speech LLM, used by guests and customers who call in, for example to order room service. Our clients span hospitality, insurance and healthcare. Since 2026 I have led its UX design and data analysis, working with the PM, a data analyst, backend and LLM engineers, and sales.':'這是一個由 End-to-End Speech LLM 驅動的電話 AI 客服，服務打電話進來的房客與客戶，例如客房點餐，合作客戶橫跨旅宿、保險和醫療業。我從 2026 年起負責它的 UX 設計與數據分析，和 PM、數據分析師、後端與 LLM 工程師以及業務合作。',
 'About the project':'專案簡介',
+'An AI smart speaker in hotel guest rooms, which guests use by voice, screen or buttons. The hotel groups that use it are in Taiwan, Singapore, Japan and the US. Since 2023 I have led its interface redesign, working with the PM, frontend and backend engineers, LLM engineers and the Japanese sales team.':'這是一台放在飯店客房裡的 AI 智慧音箱，房客可以用語音、螢幕或實體按鈕操作。使用它的飯店集團分布在台灣、新加坡、日本和美國。我從 2023 年起負責它的介面改版，和 PM、前後端工程師、LLM 工程師以及日本業務團隊合作。',
+'• Found the problems through surveys and usability tests\n• Hinted the AI’s state with text and animation\n• Redesigned the home screen from usage data\n• Unified each TV vendor’s controls\n• Made every interaction and holiday animation':'• 從問卷和易用性測試找出問題\n• 用文字和動畫提示 AI 狀態\n• 用使用數據改版首頁\n• 整合各家電視的控制邏輯\n• 製作所有互動與節慶動畫',
+'A hotel web platform with a 24-hour AI text assistant. Guests open it by scanning a QR code in the room, and hotel staff edit the pages themselves in the back office. Hotels from luxury to business use it; one saw 4,150 scans in its first 62 days. Since 2024 I have owned its research, features and specs from 0 to 1, working with the PM, frontend and backend engineers, sales and hotel brand contacts.':'這是一個飯店網頁平台，搭配 24 小時 AI 文字助理。房客在客房掃 QR code 就能開啟，飯店人員則在後台自己編輯網頁。從奢華到商務飯店都在用，其中一家飯店上線 62 天被掃描 4,150 次。我從 2024 年起負責從 0 到 1 的研究、功能和規格，和 PM、前後端工程師、業務以及飯店品牌窗口合作。',
+'• Ran competitive analysis and interviews\n• Built a multi-brand design system\n• Designed a back office for building pages\n• Planned the in-room dining menu structure\n• Proposed customization at the component level':'• 做競品分析與質性訪談\n• 建立多品牌設計系統\n• 設計飯店自建網頁的後台\n• 規劃客房點餐的菜單架構\n• 從元件層提出客製方案',
+'A hotel operations and task management back office. Housekeeping, front desk and maintenance staff use it during shifts to assign tasks and check room status. The hotel groups that use it are in Taiwan, Japan, Singapore and the US. Since 2024 I have designed the interface of the whole back office, working with the PM, frontend engineers and sales.':'這是一套飯店的營運與任務管理後台，房務、櫃檯和工務人員在值班時用它派工、查看房態。使用它的飯店集團分布在台灣、日本、新加坡和美國。我從 2024 年起負責整個後台的介面設計，和 PM、前端工程師以及業務合作。',
+'• Reframed the request with the PM and sales\n• Planned the AI prototype flow\n• Audited components and built a design system\n• Built a component library with Figma MCP and Claude Code':'• 和 PM、業務重新定義需求\n• 規劃 AI 原型的流程\n• 盤點元件並建立設計系統\n• 用 Figma MCP 和 Claude Code 做成元件庫',
+'AVerMedia’s streaming controller (model AX310) and its companion software. Streamers and gamers use it mid-stream to switch sources, mix audio and trigger hotkeys, and it works with OBS, Twitch and other platforms. I worked on its design as an intern in 2020, and it shipped in 2021.':'這是圓剛的直播控制器（型號 AX310）和搭配的電腦軟體。直播主和遊戲玩家在直播中用它切換訊號源、調整混音和觸發快捷鍵，並串接 OBS、Twitch 等平台。2020 年我在圓剛實習時參與設計，產品在 2021 年量產上市。',
+'• Designed dynamic UI for the panel and software\n• Designed the boot animation\n• Wrote the lighting scripts\n• Built the icon library\n• Translated the UI strings':'• 設計面板與軟體的動態 UI\n• 設計開機動畫\n• 撰寫燈光腳本\n• 建立 icon library\n• 翻譯介面字串',
+'A consumer mobile payment app for paying bills, donating and linking credit cards. From 2021 to 2023 at 1177 Tech, I improved these flows, working with the PO and other designers.':'這是一款消費者用的行動支付 App，可以繳帳單、捐款和綁定信用卡。2021 到 2023 年我在 1177 科技負責改善這些流程，和 PO 以及其他設計師合作。',
+'• Designed bill details and the donation page\n• Designed the card-binding flow\n• Designed the widget and loading animation\n• Drew the flowcharts\n• Maintained the Design Guideline':'• 設計帳單明細與捐款頁\n• 設計綁卡流程\n• 設計 Widget 和 loading 動畫\n• 繪製流程圖\n• 維護 Design Guideline',
+'1177 Tech’s back office for small merchants. From 2021 to 2023 I led its redesign and set a new design guideline, which company leadership later adopted across every product line. I worked with company leadership, the product manager and frontend engineers.':'這是 1177 科技給小型商家用的管理後台。2021 到 2023 年我負責它的改版，訂出新的設計規範，後來公司主管把這套規範用在所有產品線上。我和公司主管、產品經理以及前端工程師合作。',
+'• Proposed the redesign\n• Designed the layout and interactions\n• Set the Design Guideline\n• Made wireframes and mockups, and handed them off':'• 提出改版方案\n• 設計版面與互動\n• 訂出 Design Guideline\n• 製作 Wireframe、Mockup 並交付',
+'BeeInventor is an IoT startup that makes smart construction devices. In 2022, as a freelance designer, I made three Japanese product explainer videos for them, from script and storyboard to animation, on my own.':'BeeInventor 是做智慧工地設備的 IoT 新創。2022 年我以接案設計師的身分，為他們製作三支日文產品介紹影片，從腳本、分鏡到動畫都由我一個人完成。',
+'• Wrote the scripts\n• Drew the storyboards\n• Designed the visuals in Illustrator\n• Animated in After Effects':'• 撰寫腳本\n• 繪製分鏡\n• 用 Illustrator 設計畫面\n• 用 After Effects 製作動畫',
+'Holiday animations on the AVA in-room smart speaker, which play when guests say a set phrase. Table cards beside the speaker tell guests what to say, in Chinese, English and Japanese. I have designed them since 2023, eight animations in all.':'這是 AVA 客房智慧音箱上的節慶動畫，房客說出指定的話就會播放。音箱旁的桌卡告訴房客該說什麼，有中、英、日三種語言。我從 2023 年起負責設計，共做了 8 支動畫。',
+'• Designed and animated the holiday animations\n• Designed the meditation animation\n• Designed the trilingual table cards':'• 設計並製作節慶動畫\n• 設計冥想動畫\n• 設計三語桌卡',
+'The Taiwan Youth Climate Coalition held a climate march in 2021. As a volunteer designer, I turned the march’s demands, data and call to action into a series of Facebook and Instagram cards and illustrations.':'台灣青年氣候聯盟在 2021 年舉辦氣候遊行。我以志工設計師的身分，把遊行的訴求、數據和行動呼籲做成一系列 Facebook 和 Instagram 的社群圖卡與插畫。',
+'• Designed the social cards and illustrations\n• Decided how to present each piece of copy\n• Kept one visual system across the series':'• 設計社群圖卡與插畫\n• 決定每則文案的呈現方式\n• 維持同一套視覺系統',
+'Aiello’s company website, meant to help anyone understand voice AI technology. In 2025 I designed the desktop and mobile versions in Figma, including 15+ page layouts, component specs and diagrams that explain the AI, then handed them to engineers to build.':'這是 Aiello 的公司官網，要讓一般人也看懂語音 AI 技術。2025 年我用 Figma 設計桌機和手機版，包含 15 頁以上的版面、元件規範和解釋 AI 的圖解，再交給工程師實作。',
+'• Designed 15+ page layouts\n• Built component specs and color scales\n• Designed diagrams that explain the AI\n• Planned the responsive layout and handed it off':'• 設計 15 頁以上的版面\n• 建立元件規範與色階\n• 設計解釋 AI 的圖解\n• 規劃響應式版面並交付',
+'An analysis of a hotel’s reservation line. In 2026 I turned 11,100 real booking calls into a report for the team and slides for meetings with the hotel, then made it into an infographic web report entirely with AI. I worked with the PM, LLM engineers and the hotel team.':'這是一份飯店訂位專線的通話分析。2026 年我把 11,100 通真實訂位電話整理成給團隊看的報告，以及和飯店開會用的簡報，再完全用 AI 做成一份資訊圖表網頁報告。我和 PM、LLM 工程師以及飯店團隊合作。',
+'• Decided how the report presents information, and in how much detail\n• Designed the slides for hotel meetings\n• Decided each section’s structure, message and chart\n• Used an AI workflow to analyze and sort the calls':'• 決定報告的呈現方式與顆粒度\n• 設計和飯店開會的簡報\n• 決定每段的結構、重點和圖表\n• 用 AI 工作流分析整理通話',
+'Aiello’s booth at a healthcare technology expo in October 2026. I designed two backdrops and a flyer that put what the AI does, how it is deployed and its results into a clear reading order, so people walking past get it at a glance. I worked with Aiello’s marketing and sales.':'這是 Aiello 在 2026 年 10 月一場醫療科技展的攤位設計。我設計了兩面背板和一張傳單，把 AI 能做什麼、怎麼部署和成效排成清楚的閱讀順序，讓路過的人一眼看懂。我和 Aiello 的行銷與業務合作。',
+'• Designed both backdrops\n• Set the reading order of the information\n• Designed a flyer on AI outbound calling\n• Adapted stock illustrations':'• 設計兩面背板\n• 安排資訊的閱讀順序\n• 設計 AI 外撥的傳單\n• 修改插畫素材',
+'My own YouTube bird science channel, explaining Taiwan’s common birds in two-minute videos. Each video starts from a question viewers already have, then answers it with visuals and captions. I started the channel in 2026, and one video reached 19,000 views in three weeks.':'這是我自己經營的 YouTube 鳥類科普頻道「度菇鳥類科普」，用兩分鐘的影片介紹台灣常見的鳥。每支影片從觀眾本來就有的疑問出發，再用畫面和字幕回答。頻道從 2026 年開始，其中一支影片三週累積 1.9 萬次觀看。',
+'• Planned the videos and recorded the voiceover\n• Built the visuals and animation with Claude\n• Wrote the video titles\n• Adjusted content from viewer data':'• 規劃影片並錄製配音\n• 用 Claude 製作畫面與動畫\n• 撰寫影片標題\n• 從觀眾數據調整內容',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
@@ -675,7 +701,7 @@ window.ZH_TEXT={
 'Data Visualization · Information Design · AI Workflow':'數據視覺化 · 資訊設計 · AI 工作流程',
 'Interactive HTML report + web data report':'互動式 HTML 報告＋網頁數據報告',
 'I turned 11,100 calls to a hotel’s reservation line into a report for the team, then into an infographic web report made entirely with AI.':'我把飯店訂位專線的 11,100 通電話，整理成給團隊的報告，再用 AI 做成一份資訊圖表網頁報告。',
-'• Decided how the HTML report presents the information, and at what level of detail\n• Designed the slides presented in meetings with the hotel\n• Decided the structure, message and chart type of every section in the web report\n• Used AI to detect steps in each call, and to design and build the web report':'• 決定資訊在 HTML 報告上的呈現方式與顆粒度\n• 設計和飯店開會時報告的簡報\n• 決定網頁報告每一段的結構、重點和圖表形式\n• 用 AI 偵測每通電話的步驟，並完成網頁報告的視覺設計與製作',
+
 '**The situation:** A hotel client wanted an AI agent to take restaurant bookings. First, we needed to find the patterns that repeat across human calls, so the AI could follow them.\n\n**My role:** I decided what the data should answer and how to present it. Then, as an experiment, I used AI for the whole visual execution: every chart, icon and layout in the report below.':'**情境**：飯店客戶想讓 AI 接手餐廳訂位，我們要先從真人通話中找出一再重複的模式，讓 AI 照著走。\n\n**我的角色**：決定數據要回答什麼、怎麼呈現。下方這份報告，則嘗試把視覺執行全部交給 AI，包括每一張圖表、icon 和版面。',
 'The interactive HTML report I gave the PM and engineers, and the four slides used in the meeting with the hotel.':'當時交給 PM 和工程師的互動式 HTML 報告，以及和飯店開會用的四頁簡報。',
 'About the data':'關於這份資料',
@@ -689,7 +715,7 @@ window.ZH_TEXT={
 'Aiello Expo Backdrops':'Aiello 展覽背板',
 'Explaining an AI voice service to people walking past a booth':'讓走過攤位的人，也看得懂 AI 語音服務',
 'For a healthcare technology expo in October 2026, I designed the booth’s backdrops, turning what the AI does, how it is deployed and its results into a clear visual hierarchy.':'我為 2026 年 10 月的醫療科技展設計攤位背板，把 AI 能做什麼、怎麼部署、導入成效，整理成清楚的視覺階層。',
-'• Designed both backdrops and their layout\n• Organized the use cases, deployment options and results into a reading order\n• Designed a flyer on AI outbound calling for clinics\n• Adapted illustrations from stock assets':'• 設計兩面背板與版面\n• 把使用情境、部署方式與成效整理成閱讀順序\n• 設計醫療院所 AI 外撥應用的傳單\n• 以插畫素材修改使用',
+
 'Aiello marketing and sales':'Aiello 行銷與業務',
 '**The situation:** Visitors walk past a booth in seconds. The backdrops had to say what the AI voice service does before anyone stops to ask.\n\n**My approach:** A big headline readable from a distance, then grouped details for people who come closer, then the numbers at the bottom.\n\n**Note:** The results figures were provided by the company. The illustrations were adapted from stock assets.':'**情境**：參觀者經過攤位只有幾秒鐘。背板要在有人停下來詢問之前，就說清楚 AI 語音服務在做什麼。\n\n**做法**：遠遠就看得到的大標題，走近後才看的分類細節，最下面放成效數字。\n\n**備註**：成效數字由公司提供，插畫以素材修改使用。',
 'Backdrop 1: What the AI Answers':'背板一：AI 能回答什麼',
@@ -704,7 +730,7 @@ window.ZH_TEXT={
 'Aiello Company Website':'Aiello 官方網站',
 'Explaining voice AI technology on a website anyone can follow':'用一個人人看得懂的網站，解釋語音 AI 技術',
 'I designed Aiello’s company website in Figma, including the layout, visuals, component specs and diagrams that explain how the AI works, for both desktop and mobile, then handed it to engineers to build.':'我用 Figma 設計 Aiello 的官方網站，包括版面、視覺、元件規範和解釋 AI 運作方式的圖解，同時考慮電腦版與手機版，再交付給工程師開發。',
-'• Designed the layout and visuals of 15+ pages\n• Built the component specs and color scales\n• Designed diagrams that explain the AI technology\n• Planned the responsive layout and handed it off to engineers':'• 設計 15 頁以上的版面與視覺\n• 建立元件規範與色階\n• 設計解釋 AI 技術的圖解\n• 規劃響應式版面，並交付給工程師',
+
 'Aiello engineers':'Aiello 工程師',
 '**What it is:** The company website for Aiello, a voice AI startup. It introduces the company, its products, its technology and its blog.\n\n**My role:** I designed the layout, visuals, component specs and technology diagrams in Figma, planned how each page adapts from desktop to mobile, and handed the design to engineers to build.\n\n**Note:** The live site was later fine-tuned, so some pages differ from the design shown here.':'**內容**：語音 AI 新創 Aiello 的官方網站，介紹公司、產品、技術和部落格。\n\n**我的角色**：我用 Figma 設計版面、視覺、元件規範和技術圖解，規劃每一頁從電腦版到手機版的呈現方式，再交付給工程師開發。\n\n**備註**：官網上線後經過微調，部分頁面和這裡的設計稿不完全相同。',
 'Desktop & Mobile':'電腦版與手機版',
@@ -729,7 +755,7 @@ window.ZH_TEXT={
 'TWYCC Youth Climate March Social Cards':'TWYCC 青年氣候遊行社群圖卡',
 'Balancing words and images to get a climate march’s demands across':'調⁠配⁠圖⁠文⁠比⁠例，把⁠氣⁠候⁠遊⁠行⁠的⁠訴⁠求⁠說⁠清⁠楚',
 'As a volunteer designer for the Taiwan Youth Climate Coalition, I turned the march’s copy into social cards and illustrations, from series covers to demands, data and a story template people could fill in.':'我以志工身分為台灣青年氣候聯盟設計社群圖卡和插畫，把遊行的文案變成系列封面、訴求、數據圖卡，以及讓大家自己填寫的限時動態模板。',
-'• Designed the social cards and illustrations\n• Decided how to present each piece of copy visually\n• Kept every card within one visual system':'• 設計社群圖卡與插畫\n• 從文案思考每一則內容要怎麼呈現\n• 讓每張圖卡維持同一套視覺系統',
+
 'Taiwan Youth Climate Coalition (volunteer)':'台灣青年氣候聯盟（志工）',
 '**The situation:** The Taiwan Youth Climate Coalition (TWYCC) held its second Youth Climate March on September 25, 2021, themed as a graduation ceremony for high-carbon industries. The posts had to recap the previous march, explain the demands and invite people to join.\n\n**My role:** As a volunteer, I designed the cards and illustrations. For each piece of copy, I decided what to show first and how to present it.\n\n**The system:** A green chalkboard base, orange tape labels for the key point, chalk illustrations and duotone photos, so every card reads as part of one series.':'**情境**：台灣青年氣候聯盟（TWYCC）在 2021 年 9 月 25 日舉辦第二屆青年抗暖大遊行，主題是「高碳排產業的畢業典禮」。社群貼文要回顧前一年的遊行、說明訴求，並號召大家參加。\n\n**我的角色**：我以志工身分負責圖卡和插畫。每一則文案，我都先決定要讓人先看到什麼，再決定怎麼呈現。\n\n**視覺系統**：綠色黑板底、橘色膠帶標籤標出重點、粉筆風插畫和雙色調照片，讓每張圖卡一看就知道是同一個系列。',
 'Series Covers & Key Visual':'系列封面與主視覺',
@@ -742,7 +768,7 @@ window.ZH_TEXT={
 'A recap of the previous march, and the call to join this year.':'回顧前一年的遊行，並號召大家今年一起參加。',
 'A Story Template People Fill In':'讓大家自己填寫的限時動態模板',
 'An Instagram story template with To and From, so supporters could write their own wish to high-carbon industries and share it.':'有 To 和 From 的 Instagram 限時動態模板，讓支持者寫下自己給高碳排產業的祝福，再分享出去。',
-'• Planned every video, found the images and recorded the voiceover\n• Built the visuals and animation with Claude\n• Wrote the titles, and learned from the viewer data':'• 規劃每一支影片、找圖片並錄製配音\n• 用 Claude 製作畫面與動畫\n• 撰寫影片標題，並從觀眾數據中學習',
+
 'Pick a question viewers have → plan the story → find images → record the voiceover → build visuals and animation with Claude → publish and read the viewer data\n\n• **What AI did:** Built the visuals and animation, so I can make videos on my own.\n• **What I decided:** The topic, the question each video answers, the order of the story and the title.\n• **What I owned:** Planning, image research and the voiceover.':'找出觀眾的疑問 → 規劃故事 → 找圖片 → 錄製配音 → 用 Claude 製作畫面與動畫 → 發佈並看觀眾數據\n\n• **AI 做的事**：製作畫面與動畫，讓我一個人也能完成影片。\n• **我決定的事**：主題、每支影片要回答的問題、故事的順序和標題。\n• **我負責的事**：企劃、找圖片和配音。',
 'Freelance client BeeInventor':'接案客戶 BeeInventor',
 'Open to motion graphics and information design roles. Happy to walk through any project in detail.':'正在尋找動態設計與資訊傳達設計的機會，很樂意深入說明任何一個專案。',
@@ -788,7 +814,7 @@ window.ZH_TEXT={
 'BeeInventor IoT Product Explainers':'BeeInventor IoT 產品介紹動畫',
 'Turning construction-site technology you can’t see into motion anyone can follow':'把工地裡看不見的技術，變成人人看得懂的動態',
 'As a freelancer, I made three Japanese-language explainers for BeeInventor’s smart construction devices, from script and storyboard to animation, on my own.':'我接案為 BeeInventor 的智慧工地設備製作三支日文產品介紹影片，從腳本、分鏡到動畫都由我獨立完成。',
-'• Wrote the scripts and drew the storyboards\n• Designed the visuals in Illustrator\n• Animated all three videos in After Effects':'• 撰寫腳本、繪製分鏡\n• 用 Illustrator 設計畫面\n• 用 After Effects 完成三支影片的動畫',
+
 '**The situation:** BeeInventor makes IoT devices for construction sites: a smart helmet, a collision detector and a smart ammeter. What makes them valuable is sensing and data that viewers can’t see.\n\n**My approach:** I planned one visual idea for each line of narration. For DasTrack, the video opens on a near-collision on site, then shows how the warning prevents it. For DasPower, data travels from the clamp to the gateway and the cloud, then turns into charts.\n\n**What I delivered:** Three Japanese-language product videos in 2022, from script and storyboard to animation, made on my own.':'**情境**：BeeInventor 製作工地用的 IoT 設備，包括智慧安全帽、碰撞偵測器和智慧電流計。這些產品的價值在於感測和數據，觀眾卻看不見。\n\n**做法**：我為每一句旁白規劃一個畫面。DasTrack 先呈現工地裡怪手差點撞到工人的瞬間，再說明警示怎麼避免碰撞。DasPower 則讓數據從電流計一路傳到閘道器和雲端，最後變成圖表。\n\n**成果**：2022 年完成三支日文產品影片，從腳本、分鏡到動畫都由我獨立完成。',
 'The Videos':'影片',
 'Script → storyboard → visuals in Illustrator → animation in After Effects\n\n• **What I owned:** Everything, from the script and storyboard to the final animation.':'腳本 → 分鏡 → 用 Illustrator 設計畫面 → 用 After Effects 製作動畫\n\n• **我負責的事**：全部，從腳本、分鏡到最後的動畫。',
@@ -800,7 +826,7 @@ window.ZH_TEXT={
 'AVA Holiday Animations':'AVA 節慶動畫',
 'Telling a holiday story in a few seconds on a small screen':'在小螢幕上，用幾秒鐘說完一個節慶故事',
 'For the AVA in-room smart speaker, I designed holiday animations that play when guests say a phrase, and the table cards that tell guests what to say.':'我為客房的 AVA 智慧音箱設計節慶動畫，房客說出指定的話就會播放，也設計了提示房客要說什麼的桌卡。',
-'• Designed and animated the holiday animations in After Effects\n• Designed the table cards beside the speaker\n• Designed the meditation animation':'• 用 After Effects 設計並製作節慶動畫\n• 設計放在音箱旁的桌卡\n• 設計冥想動畫',
+
 '**What it is:** A guest says a phrase, such as “Hello AI, set off fireworks”, and the speaker plays a holiday animation. A table card beside the speaker shows which phrase to say.\n\n**The challenge:** Each animation has to tell its story in a few seconds on a small screen, and guests need to know what to say before they can see it.':'**內容**：房客說出一句話，例如「小美犀，點燃煙火吧」，音箱就會播放節慶動畫。音箱旁的桌卡會告訴房客要說哪一句話。\n\n**挑戰**：每支動畫都要在小螢幕上，用幾秒鐘說完一個故事。房客也要先知道該說什麼，才看得到動畫。',
 'Holiday Animations & Table Cards':'節慶動畫與桌卡',
 'Moon Festival, fireworks, Songkran and afternoon tea.':'中秋節、煙火、潑水節和下午茶。',
@@ -985,7 +1011,7 @@ window.ZH_TEXT={
 // TMS case rewrite v2 (2026-11)
 'I first turned a back office without standards into a design system and component library, then used it to build an interactive proposal prototype in one week, with a solution that met the client’s need without losing the product’s focus.':'我先把缺乏規範的後台整理成設計系統和元件庫，再用它在一週內做出可互動的提案原型，並提出兼顧客戶需求與產品定位的解法。',
 'Built an interactive AI prototype in one week on top of a new design system, helping sales win a Japanese listed group':'以新建立的設計系統為基礎，一週用 AI 做出可互動的原型，協助業務拿下日本上市金融集團',
-'• Reframed the client’s request with the PM and sales, proposing a solution that kept the product’s focus\n• Planned the prototype flow and limited the AI to building with the existing component library\n• Audited components from the live product and built a design system defined by usage scenarios\n• Turned the specs into design tokens and an HTML component library with Figma MCP and Claude Code':'• 和 PM、業務一起重新定義客戶需求，提出兼顧產品定位的折衷方案\n• 規劃原型的流程，並限定 AI 只能用既有的元件庫製作\n• 從線上產品盤點元件，建立以使用情境定義的設計系統\n• 用 Figma MCP 和 Claude Code，把規格轉成設計 token 和 HTML 元件庫',
+
 '**The situation:** The hotel business of a Japanese listed financial group (10+ hotels, about 3,500 rooms) reported internally in Excel, and wanted to bring Excel’s views and workflow into our task management product. We had one week for the proposal.\n\n**The key decision:** Instead of turning the product into Excel, keep its task management focus: a default view, plus a switch to see full task details. Then use AI with our existing component library to build a working prototype in a week.\n\n**The result:** Sales shared the screen in the meeting and sent the link so the client could try it on the spot. The client agreed during the meeting, then signed and went live.':'**情境**：日本上市金融集團旗下的飯店事業（10 間以上、約 3,500 間客房），內部原本用 Excel 匯報資訊，希望把 Excel 的檢視方式和操作流程，搬進我們的任務管理系統。提案只有一週。\n\n**關鍵決策**：不把產品做成 Excel，維持任務管理系統的定位：保留預設檢視，再加上可以切換的完整任務資訊檢視。並用 AI 搭配既有的元件庫，一週內做出可實際操作的原型。\n\n**結果**：業務在會議中分享螢幕、傳連結，讓客戶當場操作。客戶在會議中同意這個方案，之後也簽約上線。',
 'We’re a SaaS product: one product serves many hotels. Building Excel-style views for one client could hurt the experience for existing hotels, and once we head toward Excel, we’d need many more features to avoid losing to Excel itself. And with one week, static mockups couldn’t show the client how the flow would actually feel.':'我們是 SaaS 產品，同一套產品服務很多飯店。如果為一家客戶把產品往 Excel 發展，不一定符合其他既有飯店的使用體驗；而且一旦往 Excel 的方向走，就得補上更多功能，才不會被 Excel 比下去。再加上只有一週，靜態畫面也沒辦法讓客戶感受實際的操作流程。',
 'Building exactly what the client asked for would have cost the SaaS product its focus':'照單全收做成 Excel，會讓 SaaS 產品失去自己的定位',
@@ -1021,7 +1047,7 @@ window.ZH_TEXT={
 'Helping guests understand the AI quickly; 7 hotels renewed or upgraded within a month':'讓房客快速理解 AI，上線一個月 7 家飯店續約或升級',
 'I led the redesign of an in-room AI smart speaker, so guests know what the AI is doing without a tutorial, and gave the most visible spot on the home screen to what hotels want to promote.':'我主導飯店房間 AI 智慧音箱的介面改版，讓房客不用教學也知道 AI 現在的狀態，並把首頁最顯眼的位置，讓給飯店想推的內容。',
 'Led the in-room smart speaker redesign; 7 hotels renewed or upgraded within a month of launch':'主導飯店 AI 智慧音箱改版，上線一個月內 7 家飯店續約或升級',
-'• Led the speaker’s interface redesign, finding the real problem through surveys, sales feedback and usability tests\n• Chose to hint the AI’s state with text and animation in the real flow, instead of a long tutorial\n• Redesigned the home screen from usage data across hotels, giving the most visible spot to hotel content\n• Unified each TV vendor’s control logic with engineers, the PM and the Japanese sales team\n• Produced every interaction, meditation and holiday animation from scratch in After Effects':'• 主導智慧音箱的介面改版，從問卷、業務回饋和易用性測試找出真正的問題\n• 決定在真實流程中用文字和動畫暗示 AI 的狀態，取代冗長的教學\n• 用多家飯店的使用數據改版首頁，把最顯眼的位置讓給飯店想推的內容\n• 和工程師、PM、日本業務一起，整合各家電視廠商的控制邏輯\n• 用 After Effects 從頭製作所有互動、冥想和節慶動畫',
+
 '**The situation:** Guests felt the AI “wasn’t smart enough”, but the real issue was that they couldn’t tell what state it was in. Hotels also reported that the home screen’s biggest tile, music, brought them no revenue.\n\n**The key decision:** No tutorial: hint the AI’s state with text and animation inside the real flow. On the home screen, keep the grid and give the most visible spot to hotel content.\n\n**The result:** 7 hotels renewed or upgraded within a month of launch. Clicks on promoted content grew 233% at Mitsui Garden Hotel, and marketing clicks grew 2.9× at Hotel Cham Cham.':'**情境**：房客覺得 AI 不夠聰明，但真正的問題是他們看不懂 AI 現在的狀態。飯店也在定期匯報時反應，首頁最大的一格是音樂，對營收沒有直接幫助。\n\n**關鍵決策**：不做教學，在真實流程中用文字和動畫暗示 AI 的狀態；首頁網格不變，把最顯眼的位置讓給飯店想推的內容。\n\n**結果**：上線一個月內，7 家飯店續約或升級。三井花園飯店的推薦內容點擊成長 233%，趣淘漫旅的行銷類點擊成長 2.9 倍。',
 'The speaker sits on the desk in every room, and it’s the product hotels see first. If guests can’t figure out how to talk to it, they stop using it, and hotels have no reason to renew. If the home screen only drives music, it adds no value to the hotel’s business.':'音箱放在每間客房的桌上，是飯店最先看到的產品。如果房客不知道怎麼跟它說話，就不會再用；飯店看不到價值，也就沒有理由續約。首頁如果只帶動音樂，對飯店的生意也沒有幫助。',
 'Before: the old interface. After: the refreshed interface, with clearer hierarchy and wording.':'Before：舊版介面。After：改版後的介面，層級和用語更清楚。',
@@ -1046,7 +1072,7 @@ window.ZH_TEXT={
 'I planned the QR-code web page guests open in their room, and built a multi-brand design system and a back office hotels can use themselves, so every hotel can launch a page in its own brand style without engineering work.':'我規劃房客掃 QR code 開啟的飯店網頁，建立多品牌設計系統和飯店自己就能操作的後台，讓每家飯店不用工程開發，也能快速上線自己品牌的網頁。',
 'Built a multi-brand design system and a self-serve back office; new-client deployment went from 2 weeks to 1 day':'建立多品牌設計系統和飯店自助後台，新客戶部署從 2 週縮短到 1 天',
 'PM · Frontend & backend engineers · Sales · Hotel brand contacts':'PM · 前後端工程師 · 業務 · 飯店品牌窗口',
-'• Planned the guest web page from 0 to 1, leading competitive analysis and qualitative interviews\n• Built a tokenized multi-brand design system, defining with frontend engineers what hotels can and can’t change\n• Designed a back office (CMS) hotel staff can build pages with, and the in-room dining menu structure\n• Balanced engineering effort against hotels’ custom requests, proposing customization at the component level':'• 從 0 到 1 規劃飯店數位接待網頁，主導競品分析與質性訪談\n• 建立 token 化的多品牌設計系統，和前端定義飯店可改與不可改的範圍\n• 設計飯店人員能自行搭建網頁的後台（CMS），以及客房點餐的菜單架構\n• 在工程開發量和飯店客製需求之間取捨，提出從元件層客製的方案',
+
 '**The situation:** Every hotel wanted a page that fit its brand. Luxury hotels wanted full-bleed images; Japanese hotels wanted dense icons and complete text. Each custom request meant engineering a new template, and deploying a new hotel took about 2 weeks.\n\n**The key decision:** Instead of building a new template for each hotel, put the flexibility into the components, and give hotels a back office they can run themselves.\n\n**The result:** New-client deployment dropped from about 2 weeks to 1 day. At Holiday Inn, the page brings in about 450 F&B orders and NT$270K in revenue a month.':'**情境**：每家飯店都想要符合自己品牌的網頁。精品飯店想要滿版大圖，日本飯店想要密集的 icon 和完整文字。每次客製都要工程開發新版型，部署一家新飯店大約要 2 週。\n\n**關鍵決策**：不為每家飯店開發新版型，而是把客製的彈性放進元件，再做一個飯店自己就能操作的後台。\n\n**結果**：新客戶部署時間從約 2 週縮短到 1 天。以 Holiday Inn 為例，手機網頁每月帶來約 450 筆餐飲訂單、約 NT$27 萬營收。',
 'This web page is the hotel’s face before, during and after a stay, and the entry point for F&B revenue. If every hotel needs custom development, the engineering load keeps growing and the company can’t sign new hotels quickly.':'這個網頁是旅客入住前、中、後都會接觸的飯店門面，也是餐飲營收的入口。如果每家飯店都要客製開發，工程團隊的負擔會越來越重，公司也很難快速簽下更多飯店。',
 'Before: the MVP had one default style. After: proposals that adapt to each hotel’s brand.':'Before：MVP 只有一種預設風格。After：依各飯店品牌調整的提案。',
@@ -1166,7 +1192,7 @@ window.ZH_TEXT={
 'Motion Design':'動態設計',
 'Luna・UI/UX Designer・Hardware–Software UI & Motion':'Luna・UI/UX 設計師・軟硬體介面 × 動態設計',
 'Live Streamer NEXUS':'Live Streamer NEXUS',
-'Dynamic UI components for the hardware panel and desktop software, boot animation, LED lighting scripts, icon library, UI string translation':'硬體面板與電腦軟體的動態 UI 元件、開機動畫、硬體燈光腳本、icon library、介面字串翻譯',
+
 'Before':'過去',
 'Mid-stream, streamers often had to open several programs and adjust audio levels and aspect ratios':'直播中常需要打開多個軟體，調整音訊大小與畫面比例',
 'With NEXUS':'使用 NEXUS',
@@ -1220,7 +1246,7 @@ window.ZH_TEXT={
 // 1177PAY
 '1177PAY Mobile Payment App':'1177PAY 行動支付 App',
 'Making bill payment quick and easy, starting from the very first payment.':'讓繳費方便又快速，從第一次付款就開始。',
-'Bill details, donation page, card-binding flow, widget, loading animation, flowcharts, Design Guideline maintenance':'帳單明細、捐款頁、綁卡流程、Widget、loading 動畫、流程圖、Design Guideline 維護',
+
 'PO · Other designers':'PO · 其他設計師',
 '1177PAY is a mobile payment app. Users link credit cards, bank accounts and e-invoice barcodes to pay quickly, and get bills and payment confirmations through push notifications.':'1177PAY 是行動支付 App。使用者綁定信用卡、帳戶與載具就能快速付款，並透過推播即時收到帳單與銷帳明細。',
 'Goal: make paying bills fast, and turn first-time users of the company’s payment services into loyal app members.':'產品目標：讓繳費更快速，並把初次使用公司金流服務的人轉成 App 忠誠會員。',
@@ -1256,7 +1282,7 @@ window.ZH_TEXT={
 // Merchant back office
 '1177 Tech Merchant Back Office':'壹壹柒柒科技商店管理後台',
 'Turning a templated back office into a clear, consistent system for small merchants.':'把套版後台，變成小商家一看就懂、一致的系統。',
-'Redesign proposal, layout and interaction design, Design Guideline, wireframes, mockups and handoff':'改版提案、版面與互動設計、Design Guideline、Wireframe、Mockup 與交付',
+
 'Company leadership · Product manager · Frontend engineers':'老闆 · 產品經理 · 前端工程師',
 'Small merchants needed a simpler way to accept payments':'小商家需要更簡單的收款方式',
 '1177 Tech provides third-party payment collection, letting merchants accept credit cards, convenience-store payments and virtual-account transfers on their own online store platforms.':'壹壹柒柒科技提供第三方代收服務，使商家能在自己的開店平台中讓客人使用信用卡、超商代收、虛擬帳號轉帳的服務。',

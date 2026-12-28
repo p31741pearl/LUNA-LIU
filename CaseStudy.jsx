@@ -368,19 +368,20 @@ return dh('div',null,dh(DHead,{s}),
 dh('div',{ref,style:{display:'grid',gridTemplateColumns:phone?'1fr':'minmax(0,1.2fr) minmax(0,1fr)',gap:phone?40:64,alignItems:'center',marginTop:44}},
 dh('div',{style:{display:'flex',alignItems:'center',justifyContent:phone?'center':'flex-start',gap:phone?14:28}},ring(s.from,s.fromLabel,DK.ink,0),arrow,ring(s.to,s.toLabel,DK.or,1)),
 dh('div',{style:{display:'flex',flexDirection:'column'}},s.stats.map(stat))));}
+function ctxPara(P){const phone=window.__csPhone;const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));const hd=t=>dh('div',{style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,padding:'8px 14px',background:DK.card,border:'1px solid '+DK.bd,position:'relative',zIndex:1,marginBottom:-1}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
+return dh('div',null,
+hd('My Role'),
+dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:1,background:DK.bd,border:'1px solid '+DK.bd}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,padding:'36px 16px 14px',gridColumn:(phone&&roles.length%2&&k===roles.length-1)?'1 / -1':undefined}},
+dh('div',{style:{position:'absolute',left:0,top:0,background:DK.ink,color:DK.card,fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
+val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
+dh('div',{style:{marginTop:32}},hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8}))));}
 function DContext({s}){const phone=window.__csPhone;const P=window.__csProject;const mode=P&&P.metaInContext;
 const lab=t=>dh('div',{style:{fontSize:12,fontWeight:700,letterSpacing:'.08em',color:DK.g2}},window.t(t));
 const val=(t,st)=>dh('div',{style:{fontSize:15,lineHeight:1.6,color:DK.ink,whiteSpace:'pre-line',...st}},window.t(t));
 if(!mode)return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'1fr 1fr':'repeat('+s.items.length+',minmax(0,1fr))',gap:phone?16:28}},s.items.map((x,i)=>dh('div',{key:i},dh('div',{style:{fontSize:12,fontWeight:800,letterSpacing:'.12em',color:DK.g2,marginBottom:4}},window.t(x[0])),val(x[1]))));
 const meta=[['Project Type',P.projectType],['Timeline',P.timeline],['Collaborators',P.collaborators]].filter(x=>x[1]);
 const rows=s.items.concat(meta);
-if(mode==='para'&&P.contextLine){const hd=t=>dh('div',{style:{display:'inline-flex',alignItems:'center',gap:8,fontSize:13,fontWeight:500,color:DK.ink,padding:'8px 14px',background:DK.card,border:'1px solid '+DK.bd,position:'relative',zIndex:1,marginBottom:-1}},dh('span',{style:{width:7,height:7,background:DK.ink,flex:'none'}}),window.t(t));const roles=(window.t(P.scope)||'').split('\n').map(x=>x.replace(/^[•\s]+/,'')).filter(Boolean);
-return dh('div',null,
-hd('My Role'),
-dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr) minmax(0,1fr)':'repeat('+Math.min(roles.length,5)+',minmax(0,1fr))',gap:1,background:DK.bd,border:'1px solid '+DK.bd}},roles.map((r,k)=>dh('div',{key:k,style:{position:'relative',background:DK.card,padding:'36px 16px 14px',gridColumn:(phone&&roles.length%2&&k===roles.length-1)?'1 / -1':undefined}},
-dh('div',{style:{position:'absolute',left:0,top:0,background:'#1D1D1F',color:'#F3F4F6',fontSize:12,fontWeight:500,lineHeight:1,padding:'7px 10px'}},String(k+1).padStart(2,'0')),
-val(r,{fontSize:15,fontWeight:500,lineHeight:1.5})))),
-dh('div',{style:{marginTop:32}},hd('About the project'),dh('div',{style:{background:DK.card,border:'1px solid '+DK.bd,padding:'18px 20px'}},val(P.contextLine,{fontSize:16,lineHeight:1.8}))));}
+if(mode==='para'&&P.contextLine)return ctxPara(P);
 if(mode==='table'){
 const row=(x,i)=>dh('div',{key:i,style:{display:'grid',gridTemplateColumns:'96px minmax(0,1fr)',gap:16,padding:i===0?'0 0 12px':'12px 0',borderTop:i===0?'none':'1px solid '+DK.line,alignItems:'baseline'}},lab(x[0]),val(x[1]));
 return dh('div',{style:{display:'grid',gridTemplateColumns:phone?'minmax(0,1fr)':'minmax(0,1fr) minmax(0,1.1fr)',gap:phone?28:56}},
@@ -514,6 +515,7 @@ SideItem('Platform',project.platform),
 SideItem('Collaborators',project.collaborators)
 ),
 !project.metaInContext&&project.scope&&React.createElement('div',{style:{marginBottom:40,maxWidth:820}},SideItem('My Role',project.scope)),
+project.metaInContext&&!project.deck&&!project.story&&project.contextLine&&(Object.assign(DK,{ink:'#141414',card:'#F3F4F6',bd:'#C9CACF'}),React.createElement('div',{style:{marginBottom:48}},ctxPara(project))),
 // Results and the finished product come first, so the page opens on outcomes and visuals before the story.
 project.blocks.map((b,i)=>[b,i]).sort((x,y)=>((x[0].pin||9)-(y[0].pin||9))||(x[1]-y[1])).map(([b,i])=>CaseBlock(b,i,project.id)),
 !project.story&&!project.deck&&KeepReading(project,onOpenOther)
