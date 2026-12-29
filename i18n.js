@@ -501,6 +501,8 @@ window.ZH_TEXT={
 'Same data, __a different form for each reader__':'同一份資料，__給兩種讀者不同形式__',
 'The team needed full detail to fix the AI’s flow, so they got an interactive HTML report. The hotel only needed to know what to change, so they got a four-page deck.':'團隊要完整細節才能修 AI 的流程，所以給互動式 HTML 報告。飯店只想知道自己要配合什麼，所以給四頁簡報。',
 'I turn the same topic into Shorts, Instagram posts and Reels. Within 20 hours, this Reel had 16,000 views, 1,389 likes and 733 shares. Another Reel got 98.6% of its views from non-followers.':'我把同一個主題改成 Shorts、IG 圖文和 Reels。這支 Reels 上線 20 小時就有 1.6 萬次觀看、1,389 個讚和 733 次分享。另外有一支 Reels，98.6% 的觀看來自非粉絲。',
+'THREE OUTCOMES':'三個成果',
+'FOUR OUTCOMES':'四個成果',
 // aca-ai deck
 // guestweb deck
 'Every hotel launches its own branded page __in a day__':'每家飯店，__一天就能上線__自己品牌的網頁',
