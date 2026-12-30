@@ -201,6 +201,9 @@
       .then(() => { loaded = true; subs.forEach((fn) => fn()); });
     return loadP;
   }
+  // Start fetching the sidecar as soon as this script runs, instead of
+  // waiting for the first <image-slot> to mount after the page renders.
+  load();
 
   // Serialize writes so two near-simultaneous drops on different slots
   // can't reorder at the backend and leave the sidecar with only the
